@@ -36,9 +36,9 @@ layout (see information shown on the import screen for details).
 
 A tournament day has one or multiple events (rounds) taking place on that day.
 
-#### Events / Rounds
+### Events / Rounds
 
-An event represents a round on a specific tournament day.
+An event represents a single round on a tournament day.
 
 You must define archers participating in the event, and then divide these archers into groups. 
 Group assignment can be done manually, or you can run automated, rule-based group assignment.
