@@ -41,9 +41,12 @@ A tournament day has one or multiple events (rounds) taking place on that day.
 An event represents a round on a specific tournament day.
 
 You must define archers participating in the event, and then divide these archers into groups. 
+Group assignment can be done manually, or you can run automated, rule-based group assignment.
+The app has one built-in rule which does arbitrary group assignment, but you can easily define
+your custom rule(s) for assigning archers to groups.
 
-Once shooting is over, you enter archer's score for the round and can eventually view the result
-for the round. 
+Once shooting is over, you enter archer scores, and eventually display the result
+of the round.
 
 
 
