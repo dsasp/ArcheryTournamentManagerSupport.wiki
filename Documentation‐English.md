@@ -141,13 +141,13 @@ The app supports two criteria (tie-breakers) to define how to deal with such sce
 
 A tie-breaker is a positive number. It is on you to define what the number means (e.g. number of misses
 , number of shots w/ highest possible score, etc.), and you have to ensure the value is
-somehow captured during the round. You usually have the tie-breakers to your scoring sheet.
+somehow captured for every archer during a round. You usually include tie-breakers on your scoring sheet.
 
 Tie-breaker values are entered on the scoring screen, i.e. you can enter them 
 when entering archer's points scored.
 
 You can set a name for each tie-breaker. Name length is limited to 6 character. 
-The name you set for a tie-breaker is shown on the scoring screen and in results.
+The name you set is shown on the scoring screen and in results.
 
 You must specify if a higher value is better (check the option), or if a lower
 value is better (uncheck the option). 
@@ -156,14 +156,13 @@ value is better (uncheck the option).
 ### Paper size
 
 Ensure the paper size is what is used in your printer.
-This parameter should be set automatically based on you system region setting, but you change it here if needed.
+The parameter should be set automatically based on you system region setting, but you change it here if needed.
 
 
 ### Organization
 
-Enter the organization name. The organization name will show on printed docs and other screens of the app.
-
-
+Enter an optional organization name.
+The organization name, if provided, will show on printed docs and other screens of the app.
 
 
 ## Printing
