@@ -36,7 +36,7 @@ layout (see information shown on the import screen for details).
 
 The app supports archer teams. You can create teams and add archers to these teams. An archer can be only be in one team at a time. Team members can be of any age or gender, and can use any bow type. 
 
-Event and overall tournament result will (optionally) include team results. Team score is the sum of the team member scores.
+Event and overall tournament result will include team results. The team score is the sum of the team member scores.
 
 ### Tournament day
 
@@ -104,7 +104,7 @@ The app does show IFAA bow types at first start. You can use these built-in bow 
 you likely want to create custom bow styles. You can delete some or all of the IFAA bow types if
 you do not use them.
 
-Bow styles names are limited to 8 characters in length and must be all uppercase. The app will
+Bow style name is limited to 8 characters in length and must be all uppercase. The app will
 automatically convert mixed / lowercase input to uppercase.
 
 <p>
@@ -121,7 +121,7 @@ The app comes with a set of built-in age groups. You can use these built-in age 
 you likely want to create custom age groups. You can delete some or all of built-in age groups
 if you do not use them.
 
-Age group names are limited to 12 characters.
+Age group name is limited to 12 characters. 
 
 <p>
 <b>Note:</b> if you plan to import registrations from a csv file you must ensure
