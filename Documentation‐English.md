@@ -94,8 +94,79 @@ If you have a multi-day / multi-event tournament you can
 <li>View overall result</li>
 </ul>
 
+## App settings
 
-#### Printing
+### Bow styles
+
+The bow types/styles used in a tournament.
+
+The app does show IFAA bow types at first start. You can use these built-in bow types, but
+you likely want to create custom bow styles. You can delete some or all of the IFAA bow types if
+you do not use them.
+
+Bow styles names are limited to 8 characters in length and must be all uppercase. The app will
+automatically convert mixed / lowercase input to uppercase.
+
+<p>
+<b>Note:</b> if you plan to import registrations from a csv file you must ensure
+values for bow style in the csv file are defined in settings before starting the import.
+</p>
+
+
+### Age groups
+
+The age groups used in a tournament. 
+
+The app comes with a set of built-in age groups. You can use these built-in age groups, but
+you likely want to create custom age groups. You can delete some or all of built-in age groups
+if you do not use them.
+
+Age group names are limited to 12 characters.
+
+<p>
+<b>Note:</b> if you plan to import registrations from a csv file you must ensure
+values for age group in the csv file are defined in settings before starting the import.
+</p>
+
+### Evaluation groups
+
+
+### Grouping rule
+
+
+### Tie-breaking
+
+There might be scenarios where multiple archers do have same number of points scored.
+The app supports two criteria (tie-breakers) to define how to deal with such scenarios.
+
+A tie-breaker is a positive number. It is on you to define what the number means (e.g. number of misses
+, number of shots w/ highest possible score, etc.), and you have to ensure the value is
+somehow captured during the round. You usually have the tie-breakers to your scoring sheet.
+
+Tie-breaker values are entered on the scoring screen, i.e. you can enter them 
+when entering archer's points scored.
+
+You can set a name for each tie-breaker. Name length is limited to 6 character. 
+The name you set for a tie-breaker is shown on the scoring screen and in results.
+
+You must specify if a higher value is better (check the option), or if a lower
+value is better (uncheck the option). 
+
+
+### Paper size
+
+Ensure the paper size is what is used in your printer.
+This parameter should be set automatically based on you system region setting, but you change it here if needed.
+
+
+### Organization
+
+Enter the organization name. The organization name will show on printed docs and other screens of the app.
+
+
+
+
+## Printing
 <p>
 Some data, like registrations, groups and results, can be printed or exported as PDF file via print dialog.
 Please check the paper size in settings before printing. Ensure paper size is what you use in your printer.
