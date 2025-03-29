@@ -54,7 +54,7 @@ your custom rule(s) for assigning archers to groups.
 Once shooting is over, you enter archer scores, and you can eventually view the result
 of the round.
 
-## Manage a tournament 
+## Steps to manage a tournament 
 
 The steps required to manage a tournament are:
 
