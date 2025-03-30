@@ -34,7 +34,7 @@ layout (see information shown on the import screen for details).
 
 ### Teams
 
-The app supports archer teams. You can create teams and add archers to these teams. An archer can be only be in one team at a time. Team members can be of any age or gender, and can use any bow type. 
+The app supports archer teams. You can create teams and add archers to these teams. An archer can only be in one team at a time. Team members can be of any age or gender, and can use any bow type. 
 
 Event and overall tournament result will include team results. The team score is the sum of the team member scores.
 
