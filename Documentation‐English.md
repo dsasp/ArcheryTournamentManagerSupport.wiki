@@ -72,7 +72,7 @@ The steps required to manage a tournament are:
   <ul>
   <li>Define custom bow styles and age groups, or use the built-in settings.</li>
   <li>Configure rule(s) for automated group assignment.</li>
-  <li>Configure rule(s) for score evaluation.</li>
+  <li>Configure rule(s) for score evaluation (evaluation groups).</li>
   <li>Define tie-break rules. Rules will be applied when archers have same score.</li>
   <li>Set 'organized by'. If set, the value will show in results, printouts and exported PDF documents.
   </ul>
@@ -111,7 +111,7 @@ App settings are accessible from the start screen and from various other screens
 
 The bow types/styles used in a tournament.
 
-The app does show IFAA bow types at first start. You can use these built-in bow types, but
+The app does show WA/IFAA bow types at first start. You can use these built-in bow types, but
 you likely want to create custom bow styles. You can delete some or all of the IFAA bow types if
 you do not use them.
 
@@ -129,7 +129,7 @@ values for bow style in the csv file are defined in settings before starting the
 The age groups used in a tournament. 
 
 The app comes with a set of built-in age groups. You can use these built-in age groups, but
-you likely want to create custom age groups. You can delete some or all of built-in age groups
+you likely want to create custom age groups. You can delete some or all of the built-in age groups
 if you do not use them.
 
 Age group name is limited to 12 characters. 
@@ -141,8 +141,9 @@ values for age group in the csv file are defined in settings before starting the
 
 ### Evaluation groups
 
-Evaluation groups determine which archers are scored together, i.e. they define the structure of the
-event or overall tournament result. The result will contain one section/category for every evaluation group.
+Evaluation groups define the rule(s) for scoring, i.e. they determine which archers are scored together. 
+This applies to event results and to the overall tournament result. 
+A result does contain one section/category for every evaluation group.
 
 The app comes with one built-in evaluation group which scores all archers together, i.e. all archers regardless of 
 gender, age or bow style are scored together. This is likely not what you want, but you can easily
@@ -159,8 +160,14 @@ An evaluation group has the following parameters
 <li>Bow style. Archer bow style. Select one or multiple options.</li>
 </ul>
 
-Your choice for gender, age and bow style determines which archers are scored together. The result
-will contain one section/category for every evaluation group.
+Your choice for gender, age and bow style determines which archers are scored together. 
+
+Note: evaluation groups very often correspond to grouping rules (see below), i.e. you have a set of evaluation groups
+and grouping rules using similar choices for gender, age and bow styles. 
+Having corresponding groups and rules will cause archers shooting together to
+be in the same result category.
+
+#### Evaluation group order
 
 Once you are done defining your evaluation groups you should reorder them. The order defines where the corresponding
 section/category will appear in a result. The category for the group at the top will be the first category in the result.
@@ -169,17 +176,27 @@ You can select the categories you want to include in a result on the result scre
 At the top of the result screen you will find 'Evaluation groups'.
 Click on it and check the categories you want to included in the result.
 
-Example:
-<p>
-Lets assume you want to score all male archers in age groups 'Adult' and 'Senior' using bow type 'BHR' together. 
-To achieve this, you create a new evaluation group and name it e.g. 'Adult/Senior, BHR'. Select 'male' as gender,
-select 'Adult' and 'Senior' as age, and select 'BHR' as bow type. Save the group.
-</p>
+#### Evaluation group example
 
-Note: evaluation groups very often correspond to grouping rules (see below), i.e. you have a set of evaluation groups
-and grouping rules using similar choices for gender, age and bow styles. 
-Having corresponding groups and rules will cause archers shooting together to
-be in the same result category.
+<p>
+This example assumes age groups 'Adults', 'Senior' and bow type 'BHR' do exist.
+<br>
+Let's assume you want to score all male archers in age groups 'Adult' and 'Senior' using bow type 'BHR' together.
+</p>
+<ul>
+<li>Go to the settings screen.</li>
+<li>Click on the plus sign under Evaluation groups.</li>
+<li>Create a new evaluation group and name it e.g. 'Adult/Senior, BHR'.</li>
+<li>Select 'male' as gender.</li>
+<li>Select 'Adult' and 'Senior' as age.</li>
+<li>Select 'BHR' as bow style.</li>
+<li>Click 'Done' to save the group and close the settings screen.</li>
+</ul>
+
+<p>
+Go to the result screen and click on 'Evaluation groups' at the top. You will see the new evaluation group
+in the list. Checkmark it to include it in the result, uncheck to exclude.
+</p>
 
 
 ### Grouping rules
@@ -188,14 +205,16 @@ Grouping rules determine how archers will be assigned to groups when using the a
 feature of the app. 
 
 You can, if necessary, manually change group assignment after automated group assignment is completed.
-You can also, at any time, create additional groups and assign archers to these groups. 
-Use drag & drop to move archers between groups. Once a group is full, i.e. number of archers defined as
-group size is reached, you can no longer move archers into the group.
+You can at any time create additional groups and assign archers to or remove archers from groups. 
 
-To adjust order of archers within a group click on the
-edit symbol for the group and use drag & drop to reorder archers within the group.
+Use drag & drop to move archers between groups. Once a group is full, i.e. the number of archers defined in
+group size is reached, you can no longer move archers into the group. To adjust order of archers within
+a group click the edit symbol for the group and use drag & drop to reorder archers within the group.
 
-#### Rule setup
+Automated group assignment can be started only if no groups exists. You need to
+delete all existing groups to re-run automated archer group assignment.
+
+#### Grouping rule setup
 
 A grouping rule has the following parameters
 
@@ -214,24 +233,51 @@ a group. The groups created based on a rule do only contain archers with these p
 The app comes with one built-in rule which does arbitrary assignment of archers to groups. You can easily 
 built your own, custom rules to configure group assignment to your needs.
 
-Example:
-<br>Let's create a rule called 'Women - Adults - TR & LB'. The rule should create a set of 
-groups which do include only female archers with age group 'Adult' and bow style 'TR' or 'LB'.
-To do this you select: 'female' as gender, 'Adult' as age and 'TR' and 'LB' as bow style. 
+#### Grouping rule example
+
+<p>
+This example assumes age group 'Adults' and bow types 'TR' and 'LB' exist.
+<br>
+Assume you want to get groups including female archers with age group 'Adult' and bow style 'TR' or 'LB'.
+</p>
+
+<ul>
+<li>Go to the settings screen.</li>
+<li>Click on the plus sign under Grouping Rules.</li>
+<li>Enter a rule name, e.g. 'Women, Adults, TR & LB'.</li>
+<li>Select 'female' as gender.</li>
+<li>Select 'Adult' as age.</li>
+<li>Select 'TR' and 'LB' as bow style.</li>
+<li>Click 'Done' to save the rule and close the settings screen.</li>
+</ul>
+
+<p>
+The rule will now appear on the screen where you start automated archer group assignment. Checkmark the rule
+to apply it, uncheck if you don not want to use it.
+</p>
+
  
+#### Grouping rule order
+
 Once you are done defining your grouping rules you should reorder them. The order defines the sequence 
 in which rules will be applied. The rule at the top is applied first.
 Reordering can be done in app settings, or immediately before starting automated group assignment. 
 
-The app will apply the first rule for grouping on all archers participating in an event. Once this
-is completed it will apply the next rule on archers not yet assigned to groups. This process is 
+The app will apply the first rule for grouping to all archers participating in an event. Once this
+is completed, the next rule is applied to the remaining archers. This process is 
 repeated until all <b>archers matching a rule</b> have been assigned. 
 
-In case some archers have not been assigned to groups by the automated group assignment process, you
-need to check their bow type or age, and ensure bow type and age are covered by a grouping rule. 
+#### Archers not assigned by automated group assignment
 
-<b>The following grouping options are not available on the settings screen</b>, but can be selected
-immediately before starting automated group assignment.
+In case some archers have not been assigned to groups by the automated group assignment process, you
+need to check their bow type and age. Ensure bow type and age are defined in settings, and are covered by
+a rule. Archers not assigned do appear under 'Archers in no group' on the right.
+
+#### Extended grouping options
+
+The following grouping options are not available on the settings screen.
+<br>
+You can select them on the screen where you start automated group assignment.
 
 Group padding
 <p>
@@ -243,18 +289,17 @@ If you checkmark 'Allow group padding', you enable putting archers with any bow 
 
 Group by score
 <p>
-This feature allows to consider the result of an already completed event/round for archer group assignment, i.e.
-there must be at least one completed event to use this feature.
+This feature allows to consider the result of an already completed event/round for archer group assignment.
+There must be at least one completed event to use this feature.
  
 If you checkmark 'Group by score', you will get a list of events to pick from. You will only see events with a date
 before the date of the current event.
 
 Select the event you want to use, and start automated group assignment. 
-The app does still apply the selected grouping rule(s), but it will also perform group assignment based on archer's points scored in the reference event. Archers matching the rule will be put into groups by points scored in ascending order.
+The app does still apply the selected grouping rule(s), but it will also perform group assignment based on points scored in the previously selected event. Archers matching the rule are put into groups by points scored in ascending order, i.e.
+archers with highest number of points scored will end up in the same group.
 </p>
 
-Automated group assignment can be started only if no groups exists. You need to
-delete all existing groups to re-run automated archer group assignment.
 
 ### Tie-breaking
 
