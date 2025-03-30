@@ -96,6 +96,8 @@ If you have a multi-day / multi-event tournament you can
 
 ## App settings
 
+App settings are accessible from the start screen and from various other screens via the gearwheel icon.
+
 ### Bow styles
 
 The bow types/styles used in a tournament.
@@ -166,9 +168,14 @@ The organization name, if provided, will show on printed docs and other screens 
 
 
 ## Printing
+
+The app does support printing of selected data like registrations, groups and event / overall result.
+A printer icon is shown when information shown can be printed. 
+
+You can use the printing dialog to export data as PDF file instead of printing it.
+
 <p>
-Some data, like registrations, groups and results, can be printed or exported as PDF file via print dialog.
-Please check the paper size in settings before printing. Ensure paper size is what you use in your printer.
+Note: check the paper size in app settings before printing. Ensure paper size is what you use in your printer.
 </p>
 
 
