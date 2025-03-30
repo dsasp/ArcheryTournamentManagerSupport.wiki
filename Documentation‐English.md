@@ -82,7 +82,7 @@ The following steps need to be repeated for every event/round:
 <li>Define archers participating in the event.</li>
 <li>Assign archers to groups.</li>
 <li>Enter scores.</li>
-<li>Ensure evaluation groups and tie-break rule in settings are correct.</li>
+<li>Ensure evaluation groups and tie-break rules in app settings are correct.</li>
 <li>View event result.</li>
 </ul>
 
