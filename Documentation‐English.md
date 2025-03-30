@@ -15,8 +15,9 @@ The rule(s) for automated group assignment can be easily defined in the app.</li
 <li>Define the structure of the result. Evaluation groups allow you to configure which archers will be scored together.
 Evaluation groups can be easily defined in the app.</li>
 <li>Team support. Define teams and view team results.</li>
-<li>View results either by round or view the overall tournament result.</li>
-<li>Printing and PDF export of registrations, archer groups and results.</li>
+<li>Tie-break support. You decide how to score when archers have the same number of points.</li>
+<li>Results are available by round and as overall tournament result.</li>
+<li>Support for printing and/or PDF export of registrations, archer groups and results.</li>
 </ul>
 
 
