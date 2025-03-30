@@ -87,7 +87,7 @@ The following steps need to be repeated for every event/round:
 </ul>
 
 <p>
-If you have a multi-day / multi-event tournament you can
+For a multi-day / multi-event tournament you can also
 </p>
 
 <ul>
