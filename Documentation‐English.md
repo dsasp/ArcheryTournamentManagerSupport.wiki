@@ -2,7 +2,7 @@
 
 An application to manage archery tournaments.
 
-# Features
+## Features
 
 <ul>
 <li>Manage archery tournaments of any size. Use the app to manage your club championships with only a few archers,
@@ -21,9 +21,9 @@ Evaluation groups can be easily defined in the app.</li>
 </ul>
 
 
-## Tournament - Basics
+## Tournament Basics
 
-You can set a tournament name, a tournament start date, a tournament description and you can specify who is organizing the tournament. This information will show on results, printouts and exported PDF documents.
+You can set the tournament name, the tournament start date, an optional tournament description, and you can specify who is organizing the tournament. This information will show on results, printouts and exported PDF documents.
 
 The app has one <b>'active tournament'</b> at a time. The active tournament is the tournament you are working with. 
 
