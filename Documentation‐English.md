@@ -178,6 +178,14 @@ be in the same result category.
 Grouping rules determine how archers will be assigned to groups when using the automated group assignment
 feature of the app. 
 
+You can, if necessary, manually change group assignment after automated group assignment is completed.
+You can also, at any time, create additional groups and assign archers to these groups. 
+Use drag & drop to move archers between groups. Once a group is full, i.e. number of archers defined as
+group size is reached, you can no longer move archers into the group.
+
+To adjust order of archers within a group click on the
+edit symbol for the group and use drag & drop to reorder archers within the group.
+
 #### Rule setup
 
 A grouping rule has the following parameters
