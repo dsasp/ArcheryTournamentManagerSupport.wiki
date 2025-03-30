@@ -151,13 +151,13 @@ A grouping rule has the following parameters
 <li>Bow style. Archer bow style. Select one or multiple options.</li>
 </ul>
 
-Your selection(s) for gender, age and bow style tell the app which archers can go into
+Your choice for gender, age and bow style determines which archers can be put into
 a group. The groups created based on a rule do only contain archers with these properties.
 
 The app comes with one built-in rule which does arbitrary assignment of archers to groups. You can easily 
 built your own, custom rules to configure group assignment to your needs.
 
-Here is an example:
+Example:
 <br>Let's create a group rule called 'Women - Adults - TR & LB'. The rule should create a set of 
 groups which do include only female archers with age group 'Adult' and bow style 'TR' or 'LB'.
 To do this you select: 'female' as gender, 'Adult' as age and 'TR' and 'LB' as bow style. 
