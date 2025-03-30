@@ -33,7 +33,8 @@ Each tournament consists of the elements outlined below.
 
 ### Registrations
 
-You need to register archers for the tournament before you can assign them to events in the tournament.
+You need to register archers for the tournament before you can assign them to events or teams in the tournament.
+During the registration process you capture archer name, gender, age group and bow style. 
 
 You can enter registrations manually, or you can import registration from a CSV file with a well-defined
 layout (see information shown on the import screen for details).
