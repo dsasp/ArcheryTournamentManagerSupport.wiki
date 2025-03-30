@@ -2,18 +2,23 @@
 
 An application to manage archery tournaments.
 
-The app supports multi-day tournaments with one or multiple events (rounds) per day.
+# Features
 
-Manage tournament registrations. Enter registrations manually or import registrations from a csv file.
- 
-Define archers participating in each round and organize them into groups. Define the groups manually or
-use automated, rule-based group assignment. Grouping rules can be defined in the app. 
+<ul>
+<li>Manage archery tournaments of any size. Use the app to manage your club championships with only a few archers,
+or manage a multi-day tournament with multiple rounds per day and hundreds of archers.</li>
+<li>Define the tournament days and the rounds taking place on each day.</li>
+<li>Registrations can be entered manually and/or you can import registrations from a CSV file.</li>
+<li>Configure bow styles and age groups applicable for your tournament, or use the built-in options.</li>
+<li>Assign registered archers to groups, or use automated, rule-based assignment of archers to groups.
+The rule(s) for automated group assignment can be easily defined in the app.</li>
+<li>Define the structure of the result. Evaluation groups allow you to configure which archers will be scored together.
+Evaluation groups can be easily defined in the app.</li>
+<li>Team support. Define teams and view team results.</li>
+<li>View results either by round or view the overall tournament result.</li>
+<li>Printing and PDF export of registrations, archer groups and results.</li>
+</ul>
 
-Enter archer scores and show the result for the round. The app also provides an overall result
-for multi-day/multi-round tournaments. You can define evaluation categories to structure the result, i.e.
-you can configure which archers are evaluated together.
-
-The app comes with a set of built-in bow styles and age groups you can pick from, but can also create custom archer bow styles and age groups. You can easily define rule(s) for grouping of archers, and you can control structure of the result by defining evaluation categories.
 
 ## Tournament - Basics
 
@@ -21,7 +26,7 @@ You can set a tournament name, a tournament start date, a tournament description
 
 The app has one <b>'active tournament'</b> at a time. The active tournament is the tournament you are working with. 
 
-You can save the active tournament to the archive, and you can load the active tournament from the archive.
+You can save the active tournament to the archive, and you can load the active tournament from a record in the archive.
 
 Each tournament consists of the elements outlined below.
 
