@@ -36,30 +36,32 @@ Each tournament consists of the elements outlined below.
 You need to register archers for the tournament before you can assign them to events or teams in the tournament.
 During the registration process you capture archer name, gender, age group and bow style. 
 
-You can enter registrations manually, or you can import registration from a CSV file with a well-defined
-layout (see information shown on the import screen for details).
+You can register archers manually, or you can import registrations from a CSV file with a defined format. Please
+see information shown on the import screen for details.
 
 ### Teams
 
-The app supports archer teams. You can create teams and add archers to these teams. An archer can only be in one team at a time. Team members can be of any age or gender, and can use any bow type. 
+The app supports teams. You can create teams and add archers to these teams.
+An archer can only be in one team at a time.
+Team members can be of any age or gender, and can use any bow type. 
 
 Event and overall tournament result will include team results. The team score is the sum of the team member scores.
 
 ### Tournament day
 
-A tournament day has one or multiple events (rounds) taking place on that day.
+A tournament day has a date, and one or multiple events (rounds) taking place on that date.
 
 ### Events / Rounds
 
 An event represents a single round on a tournament day.
 
-You must define archers participating in the event, and then divide these archers into groups. 
+You select archers participating in the event from the available registrations, and then divide these archers into groups. 
 Group assignment can be done manually, or you can run automated, rule-based group assignment.
-The app has one built-in rule which does arbitrary group assignment, but you can easily define
-your custom rule(s) for assigning archers to groups.
+The app has one built-in rule which does arbitrary group assignment. This is likely not what you want, but you
+can easily define custom rule(s) for automated assignment of archers to groups.
 
-Once shooting is over, you enter archer scores, and you can eventually view the result
-of the round.
+Once shooting is over, you collect the scoring sheets and enter points scored into the app. 
+You can then view the result of the round.
 
 ## Steps to manage a tournament 
 
@@ -68,11 +70,11 @@ The steps required to manage a tournament are:
 <ul>
 <li>Configure app settings.</li>
   <ul>
-  <li>Set 'organized by', once set it will automatically show in results, printouts and exported PDF documents.
   <li>Define custom bow styles and age groups, or use the built-in settings.</li>
   <li>Configure rule(s) for automated group assignment.</li>
-  <li>Configure rule(s) for evaluation. Evaluation groups determine which archers are scored together.</li>
+  <li>Configure rule(s) for score evaluation.</li>
   <li>Define tie-break rules. Rules will be applied when archers have same score.</li>
+  <li>Set 'organized by'. If set, the value will show in results, printouts and exported PDF documents.
   </ul>
 <li>Create a new tournament.</li>
 <li>Configure tournament settings.</li>
