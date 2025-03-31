@@ -35,7 +35,7 @@ The navigation section on the left provides direct access to active tournament e
 You can save the active tournament to the archive, and you can load the active tournament from a record in the archive.
 
 Manage the active tournament from the start screen. Click on 'Tournament' on the left to define basic
-tournament settings and to manage tournament days and events on each day.
+tournament settings and to manage tournament days and events on each tournament day.
 
 
 ### Registrations
