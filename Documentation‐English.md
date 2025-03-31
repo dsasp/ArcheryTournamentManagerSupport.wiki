@@ -48,7 +48,6 @@ You can register archers manually, and/or you can import registrations from a CS
 
 Manage registrations from the start screen. Click on 'Registrations' on the left.
 
-
 ### Teams
 
 You can create teams and add archers to these teams.
@@ -57,7 +56,6 @@ An archer can only be in one team at a time. Team members can be of any age or g
 Results do include the team results. The team score is the sum of the team member scores.
 
 Manage teams from the start screen. Click on 'Teams' on the left.
-
 
 ### Tournament day
 
@@ -70,10 +68,11 @@ Create/update/delete tournament days from the start screen. Click on 'Tournament
 An event represents a single round on a tournament day.
 You select archers participating in the event from the available registrations.
 
-Create and delete events from the start screen. Click on 'Tournament' on the left.
-
-<br>Once created, events will show on the start screen on the left under the respective
-tournament day. Click on the event name to edit the event.
+Create, update and delete events from the start screen. 
+<ul>
+<li>to create and delete events, click on 'Tournament' on the left.</li>
+<li>to manage archers, groups, scores and to view the result of an event click on 'event name' on the left.</li>
+</ul>
 
 ### Archer groups
 
