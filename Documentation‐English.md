@@ -71,6 +71,7 @@ An event represents a single round on a tournament day.
 You select archers participating in the event from the available registrations.
 
 Create and delete events from the start screen. Click on 'Tournament' on the left.
+
 <br>Once created, events will show on the start screen on the left under the respective
 tournament day. Click on the event name to edit the event.
 
@@ -91,6 +92,9 @@ into the group. It is on you to check you have the right number of archers in a 
 The app come with one built-in rule for arbitrary automated group assignment. This is likely not what you want, but you
 can easily define rule(s) for automated assignment of archers to groups.
 
+Manage archer groups from the event screen. 
+Go to the start screen and click on the event name on the left to open the event screen. Then click on 'Groups'
+
 ### Archer scores
 
 An archer score consists of three components.
@@ -106,6 +110,9 @@ number of points scored. You can configure tie-break values in app settings.
 
 Once shooting is over, you collect the scoring sheets and enter points scored and
 tie-break values on the scoring screen. 
+
+Manage archer scores from the event screen. 
+Go to the start screen and click on the event name on the left to open the event screen. Then click on 'Scores'
 
 ## Steps to manage a tournament 
 
