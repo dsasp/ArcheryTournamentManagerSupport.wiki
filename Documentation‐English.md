@@ -96,10 +96,10 @@ The following steps need to be done for each round:
 </p>
 
 <ul>
-<li>Define archers participating in the event.</li>
+<li>Define archers participating in the round.</li>
 <li>Assign archers to groups.</li>
 <li>Enter scores.</li>
-<li>Ensure evaluation groups and tie-break rules in app settings are correct.</li>
+<li>Ensure evaluation rules and tie-break rules are correct.</li>
 <li>View event result.</li>
 </ul>
 
@@ -149,9 +149,9 @@ values for age group in the csv file are defined in settings before starting the
 
 ### Evaluation rules
 
-Evaluation rules define the rule(s) for scoring, i.e. they determine which archers are scored together. 
+Evaluation rules define how scoring is done, i.e. the rules determine which archers are scored together. 
 This applies to event results and to the overall tournament result. 
-A result does contain one category for each evaluation rule.
+Each result does contain one category for each evaluation rule.
 
 The app comes with one built-in evaluation rule which scores all archers together, i.e. all archers regardless of 
 gender, age or bow style are scored together. This is likely not what you want, but you can easily
@@ -170,9 +170,9 @@ An evaluation rule has the following parameters
 
 Your choice for gender, age and bow style determines which archers are scored together. 
 
-Note: evaluation rule(s) very often correspond to grouping rules (see below), i.e. you have a set of evaluation rules
+Note: evaluation rules very often correspond to grouping rules (see below), i.e. you have a set of evaluation rules
 and you have a set of grouping rules using similar choices for gender, age and bow styles. 
-Having corresponding rules does cause archers shooting together to be in the same result category.
+When using corresponding rules, archers shooting together will also be in the same result category.
 
 #### Evaluation rule order
 
