@@ -22,23 +22,32 @@ Each rule will appear as a category in the result. Evaluation rule(s) can be eas
 </ul>
 
 
-## Tournament Basics
+## Tournament
 
-You can set the tournament name, the tournament start date, an optional tournament description, and you can specify who is organizing the tournament. This information will show on results, printouts and exported PDF documents.
+A tournament consists of registrations, i.e. archers registered for the tournament, and of one or multiple tournament days.
+Each tournament day can consist of one or multiple events/rounds.
 
 The app has one <b>'active tournament'</b> at a time. The active tournament is the tournament you are working with. 
 
+The start screen does show information about the active tournament. The navigation section on the left does
+provide direct access to active tournament elements.
+
 You can save the active tournament to the archive, and you can load the active tournament from a record in the archive.
 
-Each tournament consists of the elements outlined below.
+Manage the active tournament from the start screen. Click on 'Tournament' on the left to define some basic
+tournament settings, and to define tournament days and events each days.
+
 
 ### Registrations
 
 You need to register archers for the tournament before you can assign them to events or teams in the tournament.
-During the registration process you capture archer name, gender, age group and bow style. 
+<br>During the registration process you capture archer name, gender, age group and bow style. 
 
-You can register archers manually, or you can import registrations from a CSV file with a defined format. 
+You can register archers manually, and/or you can import registrations from a CSV file with a defined format. 
 <br>Please see information shown on the import screen for csv file details.
+
+
+
 
 ### Teams
 
@@ -47,16 +56,25 @@ You can create teams and add archers to these teams.
 An archer can only be in one team at a time. Team members can be of any age or gender, and can use any bow type. 
 Results do include the team results. The team score is the sum of the team member scores.
 
+Manage teams from the start screen. Click on 'Teams' on the left.
+
+
 ### Tournament day
 
-A tournament day has a date, and one or multiple events (rounds) taking place on that date.
+A tournament day has a date, and includes one or multiple events (rounds) taking place on that date.
 
-### Events / Rounds
+Create/update/delete tournament days from the start screen. Click on 'Tournament' on the left.
+
+### Events/Rounds
 
 An event represents a single round on a tournament day.
 You select archers participating in the event from the available registrations.
 
-#### Archer groups
+Create and delete events from the start screen. Click on 'Tournament' on the left.
+<br>Once created, events will show on the start screen on the left under the respective
+tournament day. Click on the event name to edit the event.
+
+### Archer groups
 
 Archers participating in an event/round are organized in groups. 
 
@@ -70,12 +88,24 @@ Archers can be moved between groups using drag & drop. You can remove empty grou
 Please note that the <b>number of archers in a group is not checked when manually moving archers</b>
 into the group. It is on you to check you have the right number of archers in a group. 
 
+The app come with one built-in rule for arbitrary automated group assignment. This is likely not what you want, but you
+can easily define rule(s) for automated assignment of archers to groups.
 
-The app has one built-in rule which does arbitrary group assignment. This is likely not what you want, but you
-can easily define custom rule(s) for automated assignment of archers to groups.
+### Archer scores
 
-Once shooting is over, you collect the scoring sheets and enter points scored into the app. 
-You can then view the result of the round.
+An archer score consists of three components.
+
+<ul>
+<li>points scored</li>
+<li>tie-breaker 1</li>
+<li>tie-breaker 2</li>
+</ul>
+
+The tie-break values are used for ranking only if two or more archers do have the same
+number of points scored. You can configure tie-break values in app settings.
+
+Once shooting is over, you collect the scoring sheets and enter points scored and
+tie-break values on the scoring screen. 
 
 ## Steps to manage a tournament 
 
