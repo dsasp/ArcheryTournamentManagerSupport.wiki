@@ -205,6 +205,12 @@ Go to the result screen and click on 'Evaluation rules' at the top. You will see
 in the list. Checkmark it to include it as category in the result, uncheck to exclude.
 </p>
 
+### Standard group size
+
+This setting defines the size of manually created archer groups. 
+
+Setting does not affect automated group assignment.
+The groups size for automated group assignment is defined in the grouping rule.
 
 ### Grouping rules
 
