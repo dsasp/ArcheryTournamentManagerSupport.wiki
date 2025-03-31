@@ -71,7 +71,7 @@ You select archers participating in the event from the available registrations.
 Create, update and delete events from the start screen. 
 <ul>
 <li>to create and delete events, click on 'Tournament' on the left.</li>
-<li>to manage archers, groups, scores and to view the result of an event click on 'event name' on the left.</li>
+<li>to manage event participants, groups, archer scores and to view the result of an event click on 'event name' on the left.</li>
 </ul>
 
 ### Archer groups
