@@ -46,7 +46,7 @@ You need to register archers for the tournament before you can assign them to ev
 You can register archers manually, and/or you can import registrations from a CSV file with a defined format. 
 <br>Please see information shown on the import screen for csv file details.
 
-
+Manage registrations from the start screen. Click on 'Registrations' on the left.
 
 
 ### Teams
