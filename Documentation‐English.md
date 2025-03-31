@@ -60,14 +60,16 @@ You select archers participating in the event from the available registrations.
 
 Archers participating in an event/round are organized into groups. 
 
-Group assignment can be done manually, or you can run automated, rule-based group assignment.
+Group assignment can be done manually, or you can run automated, rule-based group assignment. 
+Automated group assignment is only available if no groups exist. 
 
-You can create groups manually and you can update groups created by the automated group
-assignment process. Archers can be moved between groups using drag & drop. 
-You can remove empty groups.
+You can create additional groups manually after automated group assignment is completed, 
+and you can update groups created by the automated group assignment process. 
+Archers can be moved between groups using drag & drop. You can remove empty groups.
 
-<b>Please note that the number of archers in group is not checked when manually moving archers
-into a group.</b> It is on you to check you have the right number of archers in a group. 
+
+Please note that the <b>number of archers in a group is not checked when manually moving archers</b>
+into the group. It is on you to check you have the right number of archers in a group. 
 
 
 The app has one built-in rule which does arbitrary group assignment. This is likely not what you want, but you
