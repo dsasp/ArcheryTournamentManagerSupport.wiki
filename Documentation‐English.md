@@ -205,12 +205,6 @@ Go to the result screen and click on 'Evaluation rules' at the top. You will see
 in the list. Checkmark it to include it as category in the result, uncheck to exclude.
 </p>
 
-### Standard group size
-
-This setting defines the maximum number of archers in a group for manually created archer groups. 
-
-Setting does not affect automated group assignment.
-The groups size for automated group assignment is defined in the grouping rule.
 
 ### Grouping rules
 
@@ -218,7 +212,7 @@ Grouping rules determine how archers will be assigned to groups when using the a
 feature of the app. 
 
 You can, if necessary, manually change group assignment after automated group assignment is completed.
-You can at any time create additional groups and assign archers to or remove archers from groups. 
+You can also create additional groups and assign archers to or remove archers from groups. 
 
 Use drag & drop to move archers between groups. Once a group is full, i.e. the number of archers defined in
 group size is reached, you can no longer move archers into the group. To adjust order of archers within
