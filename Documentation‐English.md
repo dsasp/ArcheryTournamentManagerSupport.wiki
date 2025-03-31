@@ -348,7 +348,7 @@ The organization name, if provided, will show on printed docs and other screens 
 ## Printing
 
 The app does support printing of selected data like registrations, groups and event / overall result.
-A printer icon is shown when information shown can be printed. 
+A printer icon is shown when information can be printed. 
 
 You can use the printing dialog to export data as PDF file instead of printing it.
 
