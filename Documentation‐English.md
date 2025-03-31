@@ -234,7 +234,7 @@ A grouping rule has the following parameters
 <ul>
 <li>Rule name. Rule name is required. Set a useful name to recognize the rule later on.</li>
 <li>Rule description. Optional extended group description.</li>
-<li>Group size. Defines how many archers go into a group.</li>
+<li>Group size. The maximum number of archers in a group.</li>
 <li>Gender. Archer gender. Select one or multiple options.</li>
 <li>Age. Archer age group. Select one or multiple options.</li>
 <li>Bow style. Archer bow style. Select one or multiple options.</li>
