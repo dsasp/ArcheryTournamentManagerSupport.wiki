@@ -58,7 +58,7 @@ You select archers participating in the event from the available registrations.
 
 #### Archer groups
 
-Archers participating in an event/round are organized into groups. 
+Archers participating in an event/round are organized in groups. 
 
 Group assignment can be done manually, or you can run automated, rule-based group assignment. 
 Automated group assignment is only available if no groups exist. 
@@ -66,7 +66,6 @@ Automated group assignment is only available if no groups exist.
 You can create additional groups manually after automated group assignment is completed, 
 and you can update groups created by the automated group assignment process. 
 Archers can be moved between groups using drag & drop. You can remove empty groups.
-
 
 Please note that the <b>number of archers in a group is not checked when manually moving archers</b>
 into the group. It is on you to check you have the right number of archers in a group. 
