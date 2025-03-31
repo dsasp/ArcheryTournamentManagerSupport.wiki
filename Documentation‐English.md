@@ -18,6 +18,7 @@ Each rule will appear as a category in the result. Evaluation rule(s) can be eas
 <li>Tie-break support. Configure rules to apply when archers have the same number of points scored.</li>
 <li>Results are available by round and as overall tournament result.</li>
 <li>Support for printing and/or PDF export of registrations, archer groups and results.</li>
+<li>Runs on MacOS devices.</li>
 </ul>
 
 
