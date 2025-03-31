@@ -9,13 +9,13 @@ An application to manage archery tournaments.
 or manage a multi-day tournament with multiple rounds per day and hundreds of archers.</li>
 <li>Define the tournament days and the rounds taking place on each day.</li>
 <li>Registrations can be entered manually and/or you can import registrations from a CSV file.</li>
-<li>Configure bow styles and age groups applicable for your tournament, or use the built-in options.</li>
+<li>Configure bow styles and age groups for the tournament, or use the built-in options.</li>
 <li>Assign registered archers to groups, or use automated, rule-based assignment of archers to groups.
 The rule(s) for automated group assignment can be easily defined in the app.</li>
-<li>Define the structure of the result. Evaluation groups allow you to configure which archers will be scored together.
-Evaluation groups can be easily defined in the app.</li>
+<li>Evaluation rules allow you to configure which archers will be scored together.
+Each rule will appear as a category in the result. Evaluation rule(s) can be easily defined in the app.</li>
 <li>Team support. Define teams and view team results.</li>
-<li>Tie-break support. You decide how to score when archers have the same number of points.</li>
+<li>Tie-break support. Configure rules to apply when archers have the same number of points scored.</li>
 <li>Results are available by round and as overall tournament result.</li>
 <li>Support for printing and/or PDF export of registrations, archer groups and results.</li>
 </ul>
@@ -36,16 +36,15 @@ Each tournament consists of the elements outlined below.
 You need to register archers for the tournament before you can assign them to events or teams in the tournament.
 During the registration process you capture archer name, gender, age group and bow style. 
 
-You can register archers manually, or you can import registrations from a CSV file with a defined format. Please
-see information shown on the import screen for details.
+You can register archers manually, or you can import registrations from a CSV file with a defined format. 
+<br>Please see information shown on the import screen for csv file details.
 
 ### Teams
 
-The app supports teams. You can create teams and add archers to these teams.
-An archer can only be in one team at a time.
-Team members can be of any age or gender, and can use any bow type. 
+You can create teams and add archers to these teams.
 
-Event and overall tournament result will include team results. The team score is the sum of the team member scores.
+An archer can only be in one team at a time. Team members can be of any age or gender, and can use any bow type. 
+Results do include the team results. The team score is the sum of the team member scores.
 
 ### Tournament day
 
@@ -54,9 +53,17 @@ A tournament day has a date, and one or multiple events (rounds) taking place on
 ### Events / Rounds
 
 An event represents a single round on a tournament day.
+You select archers participating in the event from the available registrations.
 
-You select archers participating in the event from the available registrations, and then divide these archers into groups. 
+#### Archer groups
+
+Archers participating in an event/round are organized into groups. 
+
 Group assignment can be done manually, or you can run automated, rule-based group assignment.
+You can, at any time, create new groups manually or update groups created by the automated
+group assignment process. Archers can be moved between groups using drag & drop. You can
+remove empty groups.
+
 The app has one built-in rule which does arbitrary group assignment. This is likely not what you want, but you
 can easily define custom rule(s) for automated assignment of archers to groups.
 
@@ -70,11 +77,11 @@ The steps required to manage a tournament are:
 <ul>
 <li>Configure app settings.</li>
   <ul>
-  <li>Define custom bow styles and age groups, or use the built-in settings.</li>
+  <li>Configure custom bow styles and age groups, or use the built-in settings.</li>
   <li>Configure rule(s) for automated group assignment.</li>
-  <li>Configure rule(s) for score evaluation (evaluation groups).</li>
-  <li>Define tie-break rules. Rules will be applied when archers have same score.</li>
-  <li>Set 'organized by'. If set, the value will show in results, printouts and exported PDF documents.
+  <li>Configure rule(s) for evaluation of points scored.</li>
+  <li>Configure tie-break rules being applied when archers have same number of points scored.</li>
+  <li>Set 'organized by'. Setting is show in results, printouts and exported PDF documents.
   </ul>
 <li>Create a new tournament.</li>
 <li>Configure tournament settings.</li>
@@ -84,7 +91,7 @@ The steps required to manage a tournament are:
 </ul>
 
 <p>
-The following steps need to be repeated for every event/round:
+The following steps need to be done for each round:
 </p>
 
 <ul>
@@ -139,22 +146,22 @@ Age group name is limited to 12 characters.
 values for age group in the csv file are defined in settings before starting the import.
 </p>
 
-### Evaluation groups
+### Evaluation rules
 
-Evaluation groups define the rule(s) for scoring, i.e. they determine which archers are scored together. 
+Evaluation rules define the rule(s) for scoring, i.e. they determine which archers are scored together. 
 This applies to event results and to the overall tournament result. 
-A result does contain one section/category for every evaluation group.
+A result does contain one category for each evaluation rule.
 
-The app comes with one built-in evaluation group which scores all archers together, i.e. all archers regardless of 
+The app comes with one built-in evaluation rule which scores all archers together, i.e. all archers regardless of 
 gender, age or bow style are scored together. This is likely not what you want, but you can easily
-define custom evaluation groups.
+define custom evaluation rule(s) in the app.
 
-#### Evaluation group setup
+#### Evaluation rule setup
 
-An evaluation group has the following parameters
+An evaluation rule has the following parameters
 
 <ul>
-<li>Group name. Group name is required. Set a useful name to recognize the group later on.</li>
+<li>Rule name. Rule name is required. Set a useful name to recognize the rule later on.</li>
 <li>Gender. Archer gender. Select one or multiple options.</li>
 <li>Age. Archer age group. Select one or multiple options.</li>
 <li>Bow style. Archer bow style. Select one or multiple options.</li>
@@ -162,21 +169,20 @@ An evaluation group has the following parameters
 
 Your choice for gender, age and bow style determines which archers are scored together. 
 
-Note: evaluation groups very often correspond to grouping rules (see below), i.e. you have a set of evaluation groups
-and grouping rules using similar choices for gender, age and bow styles. 
-Having corresponding groups and rules will cause archers shooting together to
-be in the same result category.
+Note: evaluation rule(s) very often correspond to grouping rules (see below), i.e. you have a set of evaluation rules
+and you have a set of grouping rules using similar choices for gender, age and bow styles. 
+Having corresponding rules does cause archers shooting together to be in the same result category.
 
-#### Evaluation group order
+#### Evaluation rule order
 
-Once you are done defining your evaluation groups you should reorder them. The order defines where the corresponding
-section/category will appear in a result. The category for the group at the top will be the first category in the result.
+Once you are done defining your evaluation rules you should reorder them. The order defines where the corresponding
+section/category will appear in a result. The category for the rule at the top will be the first category in the result.
 
 You can select the categories you want to include in a result on the result screen. 
-At the top of the result screen you will find 'Evaluation groups'.
+At the top of the result screen you will find 'Evaluation rule'.
 Click on it and check the categories you want to included in the result.
 
-#### Evaluation group example
+#### Evaluation rule example
 
 <p>
 This example assumes age groups 'Adults', 'Senior' and bow type 'BHR' do exist.
@@ -185,17 +191,17 @@ Let's assume you want to score all male archers in age groups 'Adult' and 'Senio
 </p>
 <ul>
 <li>Go to the settings screen.</li>
-<li>Click on the plus sign under Evaluation groups.</li>
-<li>Create a new evaluation group and name it e.g. 'Adult/Senior, BHR'.</li>
+<li>Click on the plus sign under Evaluation rules.</li>
+<li>Enter rule name, e.g. 'Adult,Senior BHR'.</li>
 <li>Select 'male' as gender.</li>
 <li>Select 'Adult' and 'Senior' as age.</li>
 <li>Select 'BHR' as bow style.</li>
-<li>Click 'Done' to save the group and close the settings screen.</li>
+<li>Click 'Done' to save the rule and close the settings screen.</li>
 </ul>
 
 <p>
-Go to the result screen and click on 'Evaluation groups' at the top. You will see the new evaluation group
-in the list. Checkmark it to include it in the result, uncheck to exclude.
+Go to the result screen and click on 'Evaluation rules' at the top. You will see the new evaluation rule
+in the list. Checkmark it to include it as category in the result, uncheck to exclude.
 </p>
 
 
@@ -308,7 +314,7 @@ The app supports two criteria (tie-breakers) to define how to deal with such sce
 
 A tie-breaker is a positive number. It is on you to define what the number means (e.g. number of misses
 , number of shots w/ highest possible score, etc.), and you have to ensure the value is
-somehow captured for every archer during a round. You usually include tie-breakers on your scoring sheet.
+somehow captured for every archer during a round. You can e.g. include tie-breakers on your scoring sheet.
 
 Tie-breaker values are entered on the scoring screen, i.e. you can enter them 
 when entering archer's points scored.
