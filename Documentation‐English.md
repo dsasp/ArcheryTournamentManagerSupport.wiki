@@ -207,7 +207,7 @@ in the list. Checkmark it to include it as category in the result, uncheck to ex
 
 ### Standard group size
 
-This setting defines the size of manually created archer groups. 
+This setting defines the maximum number of archers in a group for manually created archer groups. 
 
 Setting does not affect automated group assignment.
 The groups size for automated group assignment is defined in the grouping rule.
