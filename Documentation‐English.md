@@ -24,18 +24,18 @@ Each rule will appear as a category in the result. Evaluation rule(s) can be eas
 
 ## Tournament
 
-A tournament consists of registrations, i.e. archers registered for the tournament, and of one or multiple tournament days.
-Each tournament day can consist of one or multiple events/rounds.
+A tournament consists of one or more tournament days. Each tournament day can comprise one or more events/rounds.
+A tournament has a name, a description and a start date. A tournament also contains registrations, i.e. the archers who have registered for the tournament. 
 
-The app has one <b>'active tournament'</b> at a time. The active tournament is the tournament you are working with. 
+There is one <b>'active tournament'</b> at a time. The active tournament is the tournament you are working with. 
 
-The start screen does show information about the active tournament. The navigation section on the left does
-provide direct access to active tournament elements.
+The start screen does show information about the active tournament.
+The navigation section on the left provides direct access to active tournament elements.
 
 You can save the active tournament to the archive, and you can load the active tournament from a record in the archive.
 
-Manage the active tournament from the start screen. Click on 'Tournament' on the left to define some basic
-tournament settings, and to define tournament days and events each days.
+Manage active tournament settings from the start screen. Click on 'Tournament' on the left to define basic
+tournament settings and to manage tournament days and events on each day.
 
 
 ### Registrations
