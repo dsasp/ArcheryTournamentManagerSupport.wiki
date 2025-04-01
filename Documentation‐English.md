@@ -114,7 +114,7 @@ Let's assume you have 25 stations in a round and 20 groups of archers.
 You decided you don't want groups to start the round at stations 13, 14 and 15.
 
 <ul>
-<li>Ensure you have no groups defined. The feature is disabled
+<li>ensure you have no groups defined. The feature is disabled
 if groups exist.</li>
 <li>click on the button showing a numbered list with a cross</li>
 <li>select the group numbers 13, 14 and 15</li>
