@@ -78,20 +78,20 @@ Create, update and delete events from the start screen.
 
 Archers participating in an event/round are organized in groups. 
 
-Group assignment can be done manually, or you can run automated, rule-based group assignment. 
-Automated group assignment is only available if no groups exist. 
+Group assignment can be done manually or you can run automated, rule-based group assignment. You can also
+use a combination of both. Please note that you need to run automated group assignment before creating
+groups manually. Automated group assignment is only available if no groups exist. 
 
-You can create additional groups manually after automated group assignment is completed, 
-and you can update groups created by the automated group assignment process. 
-Archers can be moved between groups using drag & drop. You can remove empty groups.
+You can move archers between groups using drag & drop, and you can remove empty groups.
 
-Please note that the <b>number of archers in a group is not checked when manually moving archers</b>
-into the group. It is on you to check you have the right number of archers in a group. 
+<b>The number of archers in a group is not checked when moving archers into the group.</b>
+It is on you to ensure that the number of archers in a group is ok. The current number of archers
+in the group is displayed to the right to the group name.
 
 The app come with one built-in rule for arbitrary automated group assignment. This is likely not what you want, but you
 can easily define rule(s) for automated assignment of archers to groups.
 
-Manage archer groups from the event screen. 
+Manage archer groups from the event groups screen. 
 Go to the start screen and click on the event name on the left to open the event screen. Then click on 'Groups'
 
 ### Archer scores
@@ -110,7 +110,7 @@ number of points scored. You can configure tie-break values in app settings.
 Once shooting is over, you collect the scoring sheets and enter points scored and
 tie-break values on the scoring screen. 
 
-Manage archer scores from the event screen. 
+Manage archer scores from the event scoring screen. 
 Go to the start screen and click on the event name on the left to open the event screen. Then click on 'Scores'
 
 ## Steps to manage a tournament 
