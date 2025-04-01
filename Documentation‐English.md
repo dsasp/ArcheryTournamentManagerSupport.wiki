@@ -41,7 +41,7 @@ tournament settings and to manage tournament days and events on each tournament 
 ### Registrations
 
 You need to register archers for the tournament before you can assign them to events or teams in the tournament.
-<br>During the registration process you capture archer name, gender, age group and bow style. 
+During the registration process you capture archer name, gender, age group and bow style. 
 
 You can register archers manually, and/or you can import registrations from a CSV file with a defined format. 
 <br>Please see information shown on the import screen for csv file details.
@@ -61,14 +61,15 @@ Manage teams from the start screen. Click on 'Teams' on the left.
 
 A tournament day has a date, and includes one or multiple events (rounds) taking place on that date.
 
-Create/update/delete tournament days from the start screen. Click on 'Tournament' on the left.
+Manage tournament days from the start screen. Click on 'Tournament' on the left to create, update and
+delete tournament days.
 
 ### Events/Rounds
 
 An event represents a single round on a tournament day.
 You select archers participating in the event from the available registrations.
 
-Create, update and delete events from the start screen. 
+Manage events/rounds from the start screen.  
 <ul>
 <li>to create and delete events, click on 'Tournament' on the left.</li>
 <li>to manage event participants, groups, archer scores and to view the result of an event click on 'event name' on the left.</li>
@@ -93,6 +94,33 @@ can easily define rule(s) for automated assignment of archers to groups.
 
 Manage archer groups from the event groups screen. 
 Go to the start screen and click on the event name on the left to open the event screen. Then click on 'Groups'
+
+#### Excluding group numbers from archer assignment
+
+The app allows to exclude group numbers from archer assignment.
+
+This feature is useful if group numbers correspond to station numbers in a round, i.e. the group number
+identifies the station where an archer group will start the round. 
+This approach is often used for 3D archery tournaments.
+
+Excluding group numbers allows to leave some stations open when starting the round. 
+
+Group exclusion is managed from the event groups screen.
+Go to the start screen and click on the event name on the left to open the event screen. Then click on 'Groups'
+
+Example:
+
+Let's assume you have 25 stations in a round and 20 groups of archers.
+You decided you don't want groups to start the round at stations 13, 14 and 15.
+
+<ul>
+<li>Ensure you have no groups defined. The feature is disabled
+if groups exist.</li>
+<li>click on the button showing a numbered list with a cross</li>
+<li>select the group numbers 13, 14 and 15</li>
+<li>click on 'Done' to save your selection</li> 
+</ul>
+
 
 ### Archer scores
 
