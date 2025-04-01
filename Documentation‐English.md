@@ -280,11 +280,10 @@ in the list. Checkmark it to include it as category in the result, uncheck to ex
 Grouping rules determine how archers will be assigned to groups when using the automated group assignment
 feature of the app. 
 
-You can, if necessary, manually change group assignment after automated group assignment is completed.
+You can manually change group assignment after automated group assignment is completed.
 You can also create additional groups and assign archers to or remove archers from groups. 
 
-Use drag & drop to move archers between groups. Once a group is full, i.e. the number of archers defined in
-group size is reached, you can no longer move archers into the group. To adjust order of archers within
+Use drag & drop to move archers between groups. To adjust order of archers within
 a group click the edit symbol for the group and use drag & drop to reorder archers within the group.
 
 Automated group assignment can be started only if no groups exists. You need to
