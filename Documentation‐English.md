@@ -95,9 +95,9 @@ can easily define rule(s) for automated assignment of archers to groups.
 Manage archer groups from the event groups screen. 
 Go to the start screen and click on the event name on the left to open the event screen. Then click on 'Groups'
 
-#### Excluding group numbers from archer assignment
+#### Excluding groups from archer assignment
 
-The app allows to exclude group numbers from archer assignment.
+The app allows to exclude groups from archer assignment.
 
 This feature is useful if group numbers correspond to station numbers in a round, i.e. the group number
 identifies the station where an archer group will start the round. 
