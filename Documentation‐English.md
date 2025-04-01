@@ -7,8 +7,8 @@ An application to manage archery tournaments.
 <ul>
 <li>Manage archery tournaments of any size. Use the app to manage your club championships with only a few archers,
 or manage a multi-day tournament with multiple rounds per day and hundreds of archers.</li>
-<li>Define the tournament days and the rounds taking place on each day.</li>
-<li>Registrations can be entered manually and/or you can import registrations from a CSV file.</li>
+<li>Define tournament days and competitions taking place on each day.</li>
+<li>Tournament registrations can be entered manually and/or you can import registrations from a CSV file.</li>
 <li>Configure bow styles and age groups for the tournament, or use the built-in options.</li>
 <li>Assign registered archers to groups, or use automated, rule-based assignment of archers to groups.
 The rule(s) for automated group assignment can be easily defined in the app.</li>
@@ -64,10 +64,10 @@ A tournament day has a date, and includes one or multiple events (rounds) taking
 Manage tournament days from the start screen. Click on 'Tournament' on the left to create, update and
 delete tournament days.
 
-### Events/Rounds
+### Events / Rounds
 
-An event represents a single round on a tournament day.
-You select archers participating in the event from the available registrations.
+An event or round represents a competition on a tournament day.
+You select archers participating in the competition from the available registrations.
 
 Manage events/rounds from the start screen.  
 <ul>
