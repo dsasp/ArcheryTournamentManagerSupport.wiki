@@ -93,7 +93,7 @@ The app come with one built-in rule for arbitrary automated group assignment. Th
 can easily define rule(s) for automated assignment of archers to groups.
 
 Manage archer groups from the event groups screen. 
-Go to the start screen and click on the event name on the left to open the event screen. Then click on 'Groups'
+Go to the start screen and click on the event name on the left to open the event screen. Then click group 'Edit'.
 
 #### Excluding groups from archer assignment
 
@@ -106,7 +106,7 @@ This approach is often used for 3D archery tournaments.
 Excluding group numbers allows to leave some stations open when starting the round. 
 
 Group exclusion is managed from the event groups screen.
-Go to the start screen and click on the event name on the left to open the event screen. Then click on 'Groups'
+Go to the start screen and click on the event name on the left to open the event screen. Then click group 'Edit'.
 
 Example:
 
@@ -138,7 +138,7 @@ Once shooting is over, you collect the scoring sheets and enter points scored an
 tie-break values on the scoring screen. 
 
 Manage archer scores from the event scoring screen. 
-Go to the start screen and click on the event name on the left to open the event screen. Then click on 'Scores'
+Go to the start screen and click on the event name on the left to open the event screen. Then click score 'Edit'
 
 ## Steps to manage a tournament 
 
