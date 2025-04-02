@@ -391,9 +391,9 @@ Tie-breaker values are entered on the scoring screen, i.e. you can enter them
 when entering archer's points scored.
 
 You can set a name for each tie-breaker. Name length is limited to 6 character. 
-The name you set is shown on the scoring screen and in results.
+The name you set is displayed on the scoring screen and in results.
 
-You must specify if a higher value is better (check the option), or if a lower
+You must specify if a higher value of the tie-break value is better (check the option), or if a lower
 value is better (uncheck the option). 
 
 
