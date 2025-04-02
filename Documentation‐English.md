@@ -182,7 +182,13 @@ For a multi-day / multi-event tournament you can also
 
 ## App settings
 
-App settings are accessible from the start screen and from various other screens via the gearwheel icon.
+App settings are critical. They allow you to control key features of the app. 
+Take the time to read the information below. You need to understand how app settings work
+and what they can do for you. 
+ 
+Manage app settings from the start screen. Click on 'Settings'.
+
+Note: access to app setting is also available from various other screens via the gearwheel icon.
 
 ### Bow styles
 
@@ -278,7 +284,7 @@ in the list. Checkmark it to include it as category in the result, uncheck to ex
 ### Grouping rules
 
 Grouping rules determine how archers will be assigned to groups when using the automated group assignment
-feature of the app. 
+feature of the app.
 
 You can manually change group assignment after automated group assignment is completed.
 You can also create additional groups and assign archers to or remove archers from groups. 
@@ -305,8 +311,16 @@ A grouping rule has the following parameters
 Your choice for gender, age and bow style determines which archers can be put into
 a group. The groups created based on a rule do only contain archers with these properties.
 
-The app comes with one built-in rule which does arbitrary assignment of archers to groups. You can easily 
-built your own, custom rules to configure group assignment to your needs.
+
+#### Built-in grouping rule 'Arbitrary'
+
+The app comes with one built-in grouping rule named 'Arbitray'. The group does perform arbitrary assignment
+of archers to groups. It will, if selected, assign all archers participating in a competition to groups.
+You can set the group size. Archers are randomly picked and assigned to groups of the specified size.
+ 
+This special group cannot be deleted, and the rule is always applied after other rules.
+You cannot move it from the end of the list via drag & drop.
+
 
 #### Grouping rule example
 
@@ -328,7 +342,7 @@ Assume you want to get groups including female archers with age group 'Adult' an
 
 <p>
 The rule will now appear on the screen where you start automated archer group assignment. Checkmark the rule
-to apply it, uncheck if you don not want to use it.
+to apply it, uncheck if you do not want to use it.
 </p>
 
  
