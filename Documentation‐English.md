@@ -6,25 +6,25 @@ An application to manage archery tournaments.
 
 <ul>
 <li>Manage archery tournaments of any size. Use the app to manage your club championships with only a few archers,
-or manage a multi-day tournament with multiple rounds per day and hundreds of archers.</li>
+or manage a multi-day tournament with multiple competitions on each day and lots of archers.</li>
 <li>Define tournament days and competitions taking place on each day.</li>
 <li>Tournament registrations can be entered manually and/or you can import registrations from a CSV file.</li>
 <li>Configure bow styles and age groups for the tournament, or use the built-in options.</li>
 <li>Assign registered archers to groups, or use automated, rule-based assignment of archers to groups.
 The rule(s) for automated group assignment can be easily defined in the app.</li>
-<li>Evaluation rules allow you to configure which archers will be scored together.
-Each rule will appear as a category in the result. Evaluation rule(s) can be easily defined in the app.</li>
+<li>Evaluation rules allow to configure scoring. Each rule will appear as a category in the result. 
+Evaluation rule(s) can be easily defined in the app.</li>
 <li>Team support. Define teams and view team results.</li>
 <li>Tie-break support. Configure rules to apply when archers have the same number of points scored.</li>
 <li>Results are available by round and as overall tournament result.</li>
 <li>Support for printing and/or PDF export of registrations, archer groups and results.</li>
-<li>Runs on MacOS devices.</li>
+<li>App runs on MacOS devices.</li>
 </ul>
 
 
 ## Tournament
 
-A tournament consists of one or more tournament days. Each tournament day can comprise one or more events/rounds.
+A tournament consists of one or more tournament days. Each tournament day can comprise one or more competitions (rounds/events).
 A tournament has a name, a description and a start date. A tournament also contains registrations, i.e. the archers who have registered for the tournament. 
 
 There is one <b>'active tournament'</b> at a time. The active tournament is the tournament you are working with. 
@@ -67,7 +67,7 @@ delete tournament days.
 ### Events / Rounds
 
 An event or round represents a competition on a tournament day.
-You select archers participating in the competition from the available registrations.
+You select archers participating in the competition from the available tournament registrations.
 
 Manage events/rounds from the start screen.  
 <ul>
@@ -77,7 +77,7 @@ Manage events/rounds from the start screen.
 
 ### Archer groups
 
-Archers participating in an event/round are organized in groups. 
+Archers participating in a competition are organized in groups. 
 
 Group assignment can be done manually or you can run automated, rule-based group assignment. You can also
 use a combination of both. Please note that you need to run automated group assignment before creating
@@ -85,7 +85,7 @@ groups manually. Automated group assignment is only available if no groups exist
 
 You can move archers between groups using drag & drop, and you can remove empty groups.
 
-<b>The number of archers in a group is not checked when moving archers into the group.</b>
+<b>The number of archers in a group is not checked when manually moving archers into a group.</b>
 It is on you to ensure that the number of archers in a group is ok. The current number of archers
 in the group is displayed to the right to the group name.
 
