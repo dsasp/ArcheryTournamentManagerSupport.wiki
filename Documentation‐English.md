@@ -312,13 +312,13 @@ Your choice for gender, age and bow style determines which archers can be put in
 a group. The groups created based on a rule do only contain archers with these properties.
 
 
-#### Built-in grouping rule 'Arbitrary'
+#### Grouping rule 'Arbitrary' 
 
-The app comes with one built-in grouping rule named 'Arbitray'. The group does perform arbitrary assignment
-of archers to groups. It will, if selected, assign all archers participating in a competition to groups.
-You can set the group size. Archers are randomly picked and assigned to groups of the specified size.
+The app comes with one built-in grouping rule named 'Arbitrary'. The group does perform arbitrary assignment
+of archers to groups. It will, if applied, automatically assign all archers participating in a competition to groups.
+You can only set the group size parameter. Archers are randomly picked and assigned to groups of the specified size.
  
-This special group cannot be deleted, and the rule is always applied after other rules.
+This special group cannot be deleted and the rule is always applied after other rules.
 You cannot move it from the end of the list via drag & drop.
 
 
