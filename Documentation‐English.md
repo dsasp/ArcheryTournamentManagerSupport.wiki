@@ -359,8 +359,8 @@ repeated until all <b>archers matching a rule</b> have been assigned.
 #### Archers not assigned by automated group assignment
 
 In case some archers have not been assigned to groups by the automated group assignment process, you
-need to check their bow type and age. Ensure bow type and age are defined in settings, and are covered by
-a rule. Archers not assigned do appear under 'Archers in no group' on the right.
+need to check their bow type and age. <b>Ensure bow type and age are defined in settings, and are covered by
+a rule.</b> Archers not assigned do appear under 'Archers in no group' on the right.
 
 #### Extended grouping options
 
