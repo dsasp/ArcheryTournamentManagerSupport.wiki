@@ -219,7 +219,7 @@ The app comes with a set of built-in age groups. You can use these built-in age 
 you likely want to create custom age groups. You can delete some or all of the built-in age groups
 if you do not use them.
 
-Age group name is limited to 14 characters. 
+Age group name is limited to 12 characters. Name must be unique.
 
 <p>
 <b>Note:</b> if you plan to import registrations from a csv file you must ensure
