@@ -40,11 +40,13 @@ tournament settings and to manage tournament days and events on each tournament 
 
 ### Registrations
 
-You need to register archers for the tournament before you can assign them to events or teams in the tournament.
-During the registration process you capture archer name, gender, age group and bow style. 
+You need to register archers for the tournament before you can assign them to competitions or add them to teams.
+During the registration process you capture archer name, gender, age group, bow style and optional club information. 
 
-You can register archers manually, and/or you can import registrations from a CSV file with a defined format. 
-<br>Please see information shown on the import screen for csv file details.
+You can register archers individually or you can import registrations from a CSV file. You can also 
+use a combination of both.
+
+The CSV file for import must have a fixed format. Please check instructions displayed on the import screen for details.
 
 Manage registrations from the start screen. Click on 'Registrations' on the left.
 
