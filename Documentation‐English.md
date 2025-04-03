@@ -8,7 +8,7 @@ An application to manage archery tournaments.
 <li>Manage archery tournaments of any size. Use the app to manage your club championships with only a few archers,
 or manage a multi-day tournament with multiple competitions on each day and lots of archers.</li>
 <li>Define tournament days and competitions taking place on each day.</li>
-<li>Tournament registrations can be entered manually and/or you can import registrations from a CSV file.</li>
+<li>Tournament registrations can be entered individually and/or you can import registrations from a CSV file.</li>
 <li>Configure bow styles and age groups for the tournament, or use the built-in options.</li>
 <li>Assign registered archers to groups, or use automated, rule-based assignment of archers to groups.
 The rule(s) for automated group assignment can be easily defined in the app.</li>
@@ -24,7 +24,7 @@ Evaluation rule(s) can be easily defined in the app.</li>
 
 ## Tournament
 
-A tournament consists of one or more tournament days. Each tournament day can comprise one or more competitions (rounds/events).
+A tournament consists of one or more tournament days. Each tournament day can comprise one or more competitions.
 A tournament has a name, a description and a start date. A tournament also contains registrations, i.e. the archers who have registered for the tournament. 
 
 There is one <b>'active tournament'</b> at a time. The active tournament is the tournament you are working with. 
@@ -52,29 +52,31 @@ Manage registrations from the start screen. Click on 'Registrations' on the left
 
 ### Teams
 
-You can create teams and add archers to these teams.
-
-An archer can only be in one team at a time. Team members can be of any age or gender, and can use any bow type. 
-Results do include the team results. The team score is the sum of the team member scores.
+You can create teams and add archers to these teams. Competition results will include the team results. 
+The team score is the sum of the team member scores.
+An archer can only be in one team at a time.
+Team members can be of any age or gender, and can use any bow type. 
 
 Manage teams from the start screen. Click on 'Teams' on the left.
 
 ### Tournament day
 
-A tournament day has a date, and includes one or multiple events (rounds) taking place on that date.
+A tournament day has a date and comprises one or multiple competitions taking place on that date.
 
 Manage tournament days from the start screen. Click on 'Tournament' on the left to create, update and
 delete tournament days.
 
-### Events / Rounds
+### Competitions
 
-An event or round represents a competition on a tournament day.
-You select archers participating in the competition from the available tournament registrations.
+A competition is the unit you will be working with most of the time. 
 
-Manage events/rounds from the start screen.  
+The competition screen allows to manage participants, to manage archer groups, to enter archer points scored
+and to display the competition result. 
+
+Manage competitions from the start screen.  
 <ul>
-<li>to create and delete events, click on 'Tournament' on the left.</li>
-<li>to manage event participants, groups, archer scores and to view the result of an event click on 'event name' on the left.</li>
+<li>to create and delete competitions, click on 'Tournament' on the left.</li>
+<li>to manage participants, archer groups, archer scores and to view the result of a competition click on 'competition name' on the left.</li>
 </ul>
 
 ### Archer groups
@@ -94,8 +96,8 @@ in the group is displayed to the right to the group name.
 The app come with one built-in rule for arbitrary automated group assignment. This is likely not what you want, but you
 can easily define rule(s) for automated assignment of archers to groups.
 
-Manage archer groups from the event groups screen. 
-Go to the start screen and click on the event name on the left to open the event screen. Then click group 'Edit'.
+Manage archer groups from the competition groups screen. 
+Go to the start screen and click on the competition name on the left to open the screen. Then click group 'Edit'.
 
 #### Excluding groups from archer assignment
 
@@ -108,7 +110,7 @@ This approach is often used for 3D archery tournaments.
 Excluding group numbers allows to leave some stations open when starting the round. 
 
 Group exclusion is managed from the event groups screen.
-Go to the start screen and click on the event name on the left to open the event screen. Then click group 'Edit'.
+Go to the start screen and click on the competition name on the left to open the screen. Then click group 'Edit'.
 
 Example:
 
@@ -139,8 +141,8 @@ number of points scored. You can configure tie-break values in app settings.
 Once shooting is over, you collect the scoring sheets and enter points scored and
 tie-break values on the scoring screen. 
 
-Manage archer scores from the event scoring screen. 
-Go to the start screen and click on the event name on the left to open the event screen. Then click score 'Edit'
+Manage archer scores from the competition scoring screen. 
+Go to the start screen and click on the competition name on the left to open the screen. Then click score 'Edit'
 
 ## Steps to manage a tournament 
 
@@ -157,7 +159,7 @@ The steps required to manage a tournament are:
   </ul>
 <li>Create a new tournament.</li>
 <li>Configure tournament settings.</li>
-<li>Define tournament days and events/rounds on each day.</li>
+<li>Define tournament days and competitions on each day.</li>
 <li>Manage registrations.</li>
 <li>Define teams.</li>
 </ul>
@@ -167,15 +169,15 @@ The following steps need to be done for each round:
 </p>
 
 <ul>
-<li>Define archers participating in the round.</li>
+<li>Define archers participating in the competition.</li>
 <li>Assign archers to groups.</li>
 <li>Enter scores.</li>
 <li>Ensure evaluation rules and tie-break rules are correct.</li>
-<li>View event result.</li>
+<li>View result.</li>
 </ul>
 
 <p>
-For a multi-day / multi-event tournament you can also
+For a multi-day / multi-competition tournament you can also
 </p>
 
 <ul>
@@ -227,7 +229,7 @@ values for age group in the csv file are defined in settings before starting the
 ### Evaluation rules
 
 Evaluation rules define how scoring is done, i.e. the rules determine which archers are scored together. 
-This applies to event results and to the overall tournament result. 
+This applies to competition results and to the overall tournament result. 
 Each result does contain one category for each evaluation rule.
 
 The app comes with one built-in evaluation rule which scores all archers together, i.e. all archers regardless of 
