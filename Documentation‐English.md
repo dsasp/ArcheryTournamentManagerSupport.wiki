@@ -16,8 +16,8 @@ The rule(s) for automated group assignment can be easily defined in the app.</li
 Evaluation rule(s) can be easily defined in the app.</li>
 <li>Team support. Define teams and view team results.</li>
 <li>Tie-break support. Configure rules to apply when archers have the same number of points scored.</li>
-<li>Results are available by round and as overall tournament result.</li>
-<li>Support for printing and/or PDF export of registrations, archer groups and results.</li>
+<li>Results are available for each competition and as overall tournament result.</li>
+<li>Support for printing and PDF export of registrations, archer groups and results.</li>
 <li>App runs on MacOS devices.</li>
 </ul>
 
@@ -165,7 +165,7 @@ The steps required to manage a tournament are:
 </ul>
 
 <p>
-The following steps need to be done for each round:
+The following steps need to be done for each competition:
 </p>
 
 <ul>
