@@ -236,6 +236,11 @@ The app comes with one built-in evaluation rule which scores all archers togethe
 gender, age or bow style are scored together. This is likely not what you want, but you can easily
 define custom evaluation rule(s) in the app.
 
+<b>Important: archers do only show in the result if there is a evaluation rule which tells the app to
+include the archer in the result. Ensure you have evaluation rules for all combinations of gender, age group
+and bow style.</b>
+
+
 #### Evaluation rule setup
 
 An evaluation rule has the following parameters
@@ -283,6 +288,11 @@ Let's assume you want to score all male archers in age groups 'Adult' and 'Senio
 Go to the result screen and click on 'Evaluation rules' at the top. You will see the new evaluation rule
 in the list. Checkmark it to include it as category in the result, uncheck to exclude.
 </p>
+
+#### Archers not included in result
+
+If you find some archers are not included in the result, you must check the bow styles and age groups
+of these archers and ensure there is an evaluation rule that covers them.
 
 
 ### Grouping rules
@@ -362,9 +372,16 @@ repeated until all <b>archers matching a rule</b> have been assigned.
 
 #### Archers not assigned by automated group assignment
 
-In case some archers have not been assigned to groups by the automated group assignment process, you
-need to check their bow type and age. <b>Ensure bow type and age are defined in settings, and are covered by
-a rule.</b> Archers not assigned do appear under 'Archers in no group' on the right.
+It is possible that not all archers were assigned to one of the groups after automated group assignment is completed.
+Archers not assigned do appear under 'Archers in no group' on the right.
+
+If this is the case, you must check the bow types and age groups of these archers.
+
+Make sure that
+<ol>
+<li>bow types and age groups are defined in settings</li>
+<li>bow types and age groups are covered by a rule</li>
+</ol>
 
 #### Extended grouping options
 
