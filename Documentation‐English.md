@@ -219,7 +219,7 @@ The app comes with a set of built-in age groups. You can use these built-in age 
 you likely want to create custom age groups. You can delete some or all of the built-in age groups
 if you do not use them.
 
-Age group name is limited to 12 characters. Name must be unique.
+Age group name is limited to 12 characters. The name must be unique.
 
 <p>
 <b>Note:</b> if you plan to import registrations from a csv file you must ensure
@@ -232,9 +232,8 @@ Evaluation rules define how scoring is done, i.e. the rules determine which arch
 This applies to competition results and to the overall tournament result. 
 Each result does contain one category for each evaluation rule.
 
-The app comes with one built-in evaluation rule which scores all archers together, i.e. all archers regardless of 
-gender, age or bow style are scored together. This is likely not what you want, but you can easily
-define custom evaluation rule(s) in the app.
+The app comes with one built-in evaluation rule which is called 'All together'. This rule does score all archers together, i.e. all archers regardless of gender, age or bow style will be in the same result category. 
+This is likely not what you want, but you can easily define custom evaluation rule(s) in the app.
 
 <b>Important: archers do only show in the result if there is a evaluation rule which tells the app to
 include the archer in the result. Ensure you have evaluation rules for all combinations of gender, age group
