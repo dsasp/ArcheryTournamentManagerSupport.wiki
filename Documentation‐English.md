@@ -370,7 +370,7 @@ The app will apply the first rule for grouping to all archers participating in a
 is completed, the next rule is applied to the remaining archers. This process is 
 repeated until all <b>archers matching a rule</b> have been assigned. 
 
-#### Archers not assigned by automated group assignment
+#### Archers not assigned to a group
 
 It is possible that not all archers were assigned to one of the groups after automated group assignment is completed.
 Archers not assigned do appear under 'Archers in no group' on the right.
