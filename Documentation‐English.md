@@ -294,6 +294,10 @@ in the list. Checkmark it to include it as category in the result, uncheck to ex
 If you find some archers are not included in the result, you must check the bow styles and age groups
 of these archers and ensure there is an evaluation rule that covers them.
 
+Archers do only show in the result if there is a evaluation rule which tells the app to
+include the archer in the result. Ensure you have evaluation rules for all combinations of gender, age group
+and bow style.
+
 
 ### Grouping rules
 
