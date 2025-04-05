@@ -160,7 +160,7 @@ Result categories are defined by the corresponding evaluation rules (see section
 corresponding categories in the result.</b> The result is not static, i.e. you can change
 its content by selecting only categories you want to included.
 
-<b>Make sure you have the correct set of evaluation rule(s) to cover all archers.</b>. Archers not covered by
+<b>Make sure you have the correct set of evaluation rule(s) to cover all archers. Archers not covered by
 a evaluation rule will not show in the result.</b>
 
 You can view a Competition result from the competition result screen. 
