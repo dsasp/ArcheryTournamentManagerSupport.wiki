@@ -83,8 +83,8 @@ Manage competitions from the start screen.
 
 There is a result for each competition.
 
-If there is more than one competition, there will also be an overall tournament result.
-Ranking in the overall result is based on the sum of the points scored for each archer.
+If there is more than one competition, there will also be an overall result.
+Ranking in the overall result is done based on the sum of the points scored for each archer.
 The overall result is available from the start screen.
 
 Each result consists of a set of user-defined result categories, e.g. 'Senior, male BHR & TR' or 'Women, LB & HB'.
