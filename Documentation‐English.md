@@ -144,6 +144,41 @@ tie-break values on the scoring screen.
 Manage archer scores from the competition scoring screen. 
 Go to the start screen and click on the competition name on the left to open the screen. Then click score 'Edit'
 
+
+### Competition Result
+
+There is a result for each competition.
+
+If there is more than one competition, there will also be an overall tournament result.
+Ranking in the overall result is based on the sum of the points scored for each archer.
+The overall result is available from the start screen.
+
+Each result consists of a set of user-defined result categories, e.g. 'Senior, male BHR & TR' or 'Women, LB & HB'.
+Result categories are defined by the corresponding evaluation rules (see section below).
+
+<b>You must configure the evaluation rules and then select applicable rule(s) to include
+corresponding categories in the result.</b> The result is not static, i.e. you can change
+its content by selecting only categories you want to included.
+
+<b>Make sure you have the correct set of evaluation rule(s) to cover all archers.</b>. Archers not covered by
+a evaluation rule will not show in the result.</b>
+
+You can view a Competition result from the competition result screen. 
+Go to the start screen and click on the competition name on the left to open the screen. Then click result 'Show'.
+
+From the completion result screen you can
+<ul>
+<li>Select categories to be included in result. Click on 'Result Categories' at the top and
+check the categories you want to include.</li>
+<li>View the result.</li>
+<li>Print the result. Click on the printer icon.</li>
+<li>Export the result as PDF file. Click on the printer icon, in the print dialog select save as PDF.</li>
+<li>Find archers in the result. Enter a search term in the search text field on the top right.</li>
+<li>Share the result</li>
+<li>Open the settings screen by clicking on the gearwheel icon. This is useful 
+in case you want to check or update evaluation rules.</li>
+</ul>
+
 ## Steps to manage a tournament 
 
 The steps required to manage a tournament are:
