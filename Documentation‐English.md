@@ -6,7 +6,7 @@ An application to manage archery tournaments.
 
 <ul>
 <li>Manage archery tournaments of any size. Use the app to manage your club championships with only a few archers,
-or manage a multi-day tournament with multiple competitions on each day and lots of archers.</li>
+or manage a multi-day tournament with multiple competitions on each day.</li>
 <li>Define tournament days and competitions taking place on each day.</li>
 <li>Tournament registrations can be entered individually and/or you can import registrations from a CSV file.</li>
 <li>Configure bow styles and age groups for the tournament, or use the built-in options.</li>
