@@ -157,12 +157,15 @@ The overall result is available from the start screen.
 Each result consists of a set of user-defined result categories, e.g. 'Senior, male BHR & TR' or 'Women, LB & HB'.
 Result categories are defined by the corresponding evaluation rules (see section below).
 
-<b>You must configure the evaluation rules and then select applicable rule(s) to include
-corresponding categories in the result.</b> The result is not static, i.e. you can change
-its content by selecting only categories you want to included.
-
-<b>Make sure you have the correct set of evaluation rule(s) to cover all archers. Archers not covered by
-a evaluation rule will not show in the result.</b>
+<p>
+You must configure the evaluation rules and then select applicable rule(s) to include
+corresponding categories in the result. The result is dynamic. It does include only
+selected categories.
+<b>
+Make sure you define evaluation rule(s) covering all archers. Archers not covered by
+a rule will not show in the result.
+</b>
+</p>
 
 You can view a Competition result from the competition result screen. 
 Go to the start screen and click on the competition name on the left to open the screen. Then click result 'Show'.
