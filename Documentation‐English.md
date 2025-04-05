@@ -164,10 +164,10 @@ a rule will not show in the result.
 </b>
 </p>
 
-You can view a Competition result from the competition result screen. 
-Go to the start screen and click on the competition name on the left to open the screen. Then click result 'Show'.
+You can view the competition result from the competition result screen. 
+Go to the start screen and click on the competition name on the left. Then click result 'Show'.
 
-From the completion result screen you can
+From the result screen you can
 <ul>
 <li>Select categories to be included in result. Click on 'Result Categories' at the top and
 check the categories you want to include.</li>
