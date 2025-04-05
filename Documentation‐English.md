@@ -326,7 +326,7 @@ Go to the result screen and click on 'Evaluation rules' at the top. You will see
 in the list. Checkmark it to include it as category in the result, uncheck to exclude.
 </p>
 
-#### Archers not included in result
+#### Archers missing in the result
 
 If you find some archers are not included in the result, you must check the bow styles and age groups
 of these archers and ensure there is an evaluation rule that covers them.
