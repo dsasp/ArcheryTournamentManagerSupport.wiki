@@ -149,10 +149,7 @@ Go to the start screen and click on the competition name on the left to open the
 ### Result
 
 There is a result for each competition and there is an overall result if the tournament comprises more than
-one competition.
-
-Ranking in the overall result is done based on the sum of the points scored for each archer.
-The overall result is available from the start screen.
+one competition. Ranking in the overall result is done based on the sum of the points scored for each archer.
 
 Each result consists of a set of user-defined result categories, e.g. 'Senior, male BHR & TR' or 'Women, LB & HB'.
 Result categories are defined by the corresponding evaluation rules (see section below).
@@ -183,7 +180,7 @@ check the categories you want to include.</li>
 in case you want to check or update evaluation rules.</li>
 </ul>
 
-
+The overall result is available from the start screen.
 
 ## Steps to manage a tournament 
 
