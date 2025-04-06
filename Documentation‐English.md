@@ -188,9 +188,9 @@ The overall result is available from the start screen.
 
 ## Steps to manage a tournament 
 
-The steps required to manage a tournament are:
+The recommended sequence of steps to manage a tournament are:
 
-<ul>
+<ol>
 <li>Configure app settings.</li>
   <ul>
   <li>Configure custom bow styles and age groups, or use the built-in settings.</li>
@@ -204,19 +204,19 @@ The steps required to manage a tournament are:
 <li>Define tournament days and competitions on each day.</li>
 <li>Manage registrations.</li>
 <li>Define teams.</li>
-</ul>
+</ol>
 
 <p>
 The following steps need to be done for each competition:
 </p>
 
-<ul>
+<ol>
 <li>Define archers participating in the competition.</li>
 <li>Assign archers to groups.</li>
 <li>Enter scores.</li>
 <li>Ensure evaluation rules and tie-break rules are correct.</li>
 <li>View result.</li>
-</ul>
+</ol>
 
 <p>
 For a multi-day / multi-competition tournament you can also
@@ -227,7 +227,7 @@ For a multi-day / multi-competition tournament you can also
 </ul>
 
 <p>
-Note 1): Don't forget to update the rules age groups and/or bow styles are added.
+Note 1): Don't forget to update grouping and evaluation rules if new age groups or new bow styles are added.
 </p>
 
 
