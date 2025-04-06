@@ -339,6 +339,9 @@ Archers do only show in the result if there is a evaluation rule which tells the
 include the archer in the result. Ensure you have evaluation rules for all combinations of gender, age group
 and bow style.
 
+Note: the app will show information at the bottom of the result screen if there are archers who have been registered
+for the competition but are not included in the result.
+
 
 ### Grouping rules
 
