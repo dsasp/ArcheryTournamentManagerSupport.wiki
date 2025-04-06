@@ -192,10 +192,12 @@ The recommended sequence of steps to manage a tournament are:
 
 <ol>
 <li>Configure app settings.</li>
-  <ul>
+  <ol>
   <li>Configure custom bow styles and age groups, or use the built-in settings.</li>
   <li>Configure rule(s) for automated group assignment. 1)</li>
   <li>Configure rule(s) for evaluation of points scored. 1)</li>
+  </ol>
+  <ul>
   <li>Configure tie-break rules being applied when archers have same number of points scored.</li>
   <li>Set 'organized by'. Setting is show in results, printouts and exported PDF documents.
   </ul>
