@@ -229,7 +229,7 @@ For a multi-day / multi-competition tournament you can also
 </ul>
 
 <p>
-Note 1): Don't forget to update grouping and evaluation rules if new age groups or new bow styles are added.
+Note 1): Make sure you update grouping and evaluation rules if new age groups or new bow styles are added.
 </p>
 
 
