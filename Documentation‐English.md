@@ -194,8 +194,8 @@ The steps required to manage a tournament are:
 <li>Configure app settings.</li>
   <ul>
   <li>Configure custom bow styles and age groups, or use the built-in settings.</li>
-  <li>Configure rule(s) for automated group assignment.</li>
-  <li>Configure rule(s) for evaluation of points scored.</li>
+  <li>Configure rule(s) for automated group assignment. 1)</li>
+  <li>Configure rule(s) for evaluation of points scored. 1)</li>
   <li>Configure tie-break rules being applied when archers have same number of points scored.</li>
   <li>Set 'organized by'. Setting is show in results, printouts and exported PDF documents.
   </ul>
@@ -225,6 +225,12 @@ For a multi-day / multi-competition tournament you can also
 <ul>
 <li>View overall result</li>
 </ul>
+
+<p>
+Note 1): Don't forget to update the rules age groups and/or bow styles are added.
+</p>
+
+
 
 ## App settings
 
