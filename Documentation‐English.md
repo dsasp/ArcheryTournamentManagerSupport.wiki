@@ -150,6 +150,25 @@ tie-break values on the scoring screen.
 Manage archer scores from the competition scoring screen. 
 Go to the start screen and click on the competition name on the left to open the screen. Then click score 'Edit'
 
+#### Scoring screen
+
+The scoring screen allows to enter points scored and tie-breaker values for a competition.
+
+The scoring screen is organized by groups. 
+When opening the scoring screen all groups are collapsed, i.e. you see only the group names. 
+Click on '>' to display archers in a group. Click on '^' to hide archers.
+
+The colored dot in front of each group indicates the status of the group. Red means no scores set.
+Yellow means some scores set. Green means scores for all archers in the group are set.
+
+Use the search bar to find archers. <b>Enter the search text, then press Enter</b. The search is not case-sensitive.
+Click on the 'X' in the search bar to clear the search text. If you know the archer's group number you can go straight
+to the group, open the group and enter points scored.
+
+You can search for first name or last name, or you can search for both, i.e. enter 'firstname lastname' as search text.
+You can also search for starting numbers. 
+
+
 ### Result
 
 There is a result for each competition and there is an overall result if the tournament comprises more than
