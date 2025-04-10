@@ -147,7 +147,7 @@ Once shooting is over, you collect the scoring sheets and enter points scored an
 tie-break values on the scoring screen. 
 
 Manage archer scores from the competition scoring screen. 
-Go to the start screen and click on the competition name on the left to open the screen. Then click score 'Edit'
+Go to the start screen and click on the competition name on the left to open the screen. Then click scores 'Edit'.
 
 #### Scoring screen
 
@@ -164,8 +164,8 @@ Use the search bar to find archers. <b>Enter the search text, then press Enter</
 Click on the 'X' in the search bar to clear the search text. If you know the archer's group number you can go straight
 to the group, open the group and enter points scored.
 
-You can search for first name or last name only, or you can search for 'firstname lastname'.
-You can also search for starting numbers. 
+You can search for just first name or just last name, or you can search for 'firstname lastname'.
+You can also search for start numbers. 
 
 
 ### Result
@@ -189,11 +189,11 @@ a rule will not show in the result.
 You can view the competition result from the competition result screen. 
 Go to the start screen and click on the competition name on the left. Then click result 'Show'.
 
-From the result screen you can
+On the result screen you can
 <ul>
 <li>Select categories to be included in result. Click on 'Result Categories' at the top and
 check the categories you want to include.</li>
-<li>View the result.</li>
+<li>Display the result.</li>
 <li>Print the result. Click on the printer icon.</li>
 <li>Export the result as PDF file. Click on the printer icon, in the print dialog select save as PDF.</li>
 <li>Find archers in the result. Enter a search term in the search text field on the top right.</li>
