@@ -8,13 +8,13 @@ An application to manage archery tournaments.
 <li>Manage archery tournaments of any size. Use the app to manage your club championships with only a few archers,
 or manage a multi-day tournament with multiple competitions on each day.</li>
 <li>Define tournament days and competitions taking place on each day.</li>
-<li>Tournament registrations can be entered individually and/or you can import registrations from a CSV file.</li>
+<li>Manage tournament registrations. Enter registrations individually and/or import registrations from a CSV file.</li>
 <li>Configure bow styles and age groups for the tournament, or use the built-in options.</li>
-<li>Assign registered archers to groups, or use automated, rule-based assignment of archers to groups.
+<li>Assign registered archers to groups or use automated, rule-based assignment of archers to groups.
 The rule(s) for automated group assignment can be easily defined in the app.</li>
-<li>Evaluation rules allow to configure scoring. Each rule will appear as a category in the result. 
+<li>Configure scoring using evaluation rules. Each rule does appear as a category in the result. 
 Evaluation rule(s) can be easily defined in the app.</li>
-<li>Team support. Define teams and view team results.</li>
+<li>Team support. Define aches teams and display team results.</li>
 <li>Tie-break support. Configure rules to apply when archers have the same number of points scored.</li>
 <li>Results are available for each competition and as overall tournament result.</li>
 <li>Support for printing and PDF export of registrations, archer groups and results.</li>
