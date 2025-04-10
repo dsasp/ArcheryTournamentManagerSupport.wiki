@@ -28,11 +28,10 @@ A tournament consists of one or more tournament days. Each tournament day can co
 A tournament has a name, a description and a start date. A tournament also contains registrations, i.e. the archers who have registered for the tournament. 
 
 There is one <b>'active tournament'</b> at a time. The active tournament is the tournament you are working with. 
+You can save the active tournament to the archive, and you can load the active tournament from a record in the archive.
 
 The start screen does show information about the active tournament.
 The navigation section on the left provides direct access to active tournament elements.
-
-You can save the active tournament to the archive, and you can load the active tournament from a record in the archive.
 
 Manage the active tournament from the start screen. Click on 'Tournament' on the left to define basic
 tournament settings and to manage tournament days and events on each tournament day.
