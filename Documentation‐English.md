@@ -73,13 +73,13 @@ delete tournament days.
 
 A competition is the unit you will be working with most of the time. 
 
-The competition screen allows to manage participants, to manage archer groups, to enter archer points scored
+The competition screen allows to manage participants, to manage archer groups, to enter points scored
 and to display the competition result. 
 
 Manage competitions from the start screen.  
 <ul>
 <li>to create and delete competitions, click on 'Tournament' on the left.</li>
-<li>to manage participants, archer groups, archer scores and to view the result of a competition click on 'competition name' on the left.</li>
+<li>to manage participants, archer groups, archer scores and to display the result of a competition click on 'competition name' on the left.</li>
 </ul>
 
 
