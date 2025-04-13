@@ -89,6 +89,25 @@ Manage competitions from the start screen.
 <li>to manage participants, archer groups, archer scores and to display the result of a competition click on 'competition name' on the left.</li>
 </ul>
 
+### Participants
+
+You must define the participants of a competition. 
+Participants in a competition must be registered for the tournament.
+
+Go to the start screen and click on the 'competition name' on the left. Then click on 'Participants'.
+
+The screen to manage participants does show the list of archers registered for the tournament. Archers
+selected for the competition do have a green icon in front of their name. Archers not selected for
+the competition do have a red icon.
+
+Select the archers you want to add to the competition by clicking on the name. Press and hold 'command' and 
+click on multiple names to select multiple archers. Click on the person icon w/ the '+' badge to add the
+selection to the competition. Click on the person icon w/ the '-' badge to remove selected archers from the
+competition. Click 'Done' to close the screen.
+
+Use the search option to find archers. Type a a search term (e.g. starting number, first name, last name)
+into the search field. Click on X to clear the search.
+
 
 
 ### Archer groups
