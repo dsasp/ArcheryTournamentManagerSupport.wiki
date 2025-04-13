@@ -50,6 +50,12 @@ The CSV file for import must have a fixed format. Please check instructions disp
 You can deregister archer(s) if needed. This does remove archer(s) from the list of registered archers and from all
 competitions, teams and results.
 
+<b>Each shooter will receive a unique start number upon registration.</b>
+
+The app does assign the start number when registering archers individually. 
+If you import registrations from a csv file the app can use the start number from the csv file. 
+Start numbers in the csv file must be unique, and no registration must exist when performing the import. 
+If registrations exist, the app will ignore start numbers in the csv file and assign new start number.
 
 Manage registrations from the start screen. Click on 'Registrations' on the left.
 
@@ -102,7 +108,7 @@ The app come with one built-in rule for arbitrary automated group assignment. Th
 can easily define rule(s) for automated assignment of archers to groups.
 
 Manage archer groups from the competition groups screen. 
-Go to the start screen and click on the competition name on the left to open the screen. Then click group 'Edit'.
+Go to the start screen and click on the competition name on the left to open the screen. Then click Groups 'Edit'.
 
 #### Excluding groups from archer assignment
 
@@ -114,12 +120,12 @@ This approach is often used for 3D archery tournaments.
 
 Excluding group numbers allows to leave some stations open when starting the round. 
 
-Group exclusion is managed from the event groups screen.
-Go to the start screen and click on the competition name on the left to open the screen. Then click group 'Edit'.
+Group exclusion is managed from the event competition groups screen.
+Go to the start screen and click on the competition name on the left to open the screen. Then click Groups 'Edit'.
 
 Example:
 
-Let's assume you have 25 stations in a round and 20 groups of archers.
+Let's assume there are 25 stations in a round and there are 20 groups of archers.
 You decided you don't want groups to start the round at stations 13, 14 and 15.
 
 <ul>
@@ -147,7 +153,7 @@ Once shooting is over, you collect the scoring sheets and enter points scored an
 tie-break values on the scoring screen. 
 
 Manage archer scores from the competition scoring screen. 
-Go to the start screen and click on the competition name on the left to open the screen. Then click scores 'Edit'.
+Go to the start screen and click on the competition name on the left to open the screen. Then click Scores 'Edit'.
 
 #### Scoring screen
 
@@ -157,15 +163,16 @@ The scoring screen is organized by groups.
 When opening the scoring screen all groups are collapsed, i.e. you see only the group names. 
 Click on '>' to display archers in a group. Click on '^' to hide archers.
 
-The colored dot in front of each group indicates the status of the group. Red means no scores set.
+The colored circle in front of each group indicates the status of the group. Red means no scores set.
 Yellow means some scores set. Green means scores for all archers in the group are set.
 
 Use the search bar to find archers. <b>Enter the search text, then press Enter</b>. The search is not case-sensitive.
-Click on the 'X' in the search bar to clear the search text. If you know the archer's group number you can go straight
-to the group, open the group and enter points scored.
+Click on the 'X' in the search bar to clear the search text. 
 
 You can search for just first name or just last name, or you can search for 'firstname lastname'.
 You can also search for start numbers. 
+
+If you know the archer's group number you can go straight to the group, open the group and enter points scored.
 
 
 ### Result
