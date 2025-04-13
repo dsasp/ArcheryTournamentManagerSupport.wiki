@@ -89,7 +89,7 @@ Manage competitions from the start screen.
 <li>to manage participants, archer groups, archer scores and to display the result of a competition click on 'competition name' on the left.</li>
 </ul>
 
-### Participants
+#### Participants
 
 You must define the participants of a competition. 
 Participants in a competition must be registered for the tournament.
@@ -110,7 +110,7 @@ into the search field. Click on X to clear the search.
 
 
 
-### Archer groups
+#### Archer groups
 
 Archers participating in a competition are organized in groups. 
 
@@ -156,7 +156,7 @@ if groups exist.</li>
 <li>Click 'Done' to save your selection.</li> 
 </ul>
 
-### Archer scores
+#### Archer scores
 
 An archer score consists of three components.
 
@@ -195,7 +195,7 @@ You can also search for start numbers.
 If you know the archer's group number you can go straight to the group, open the group and enter points scored.
 
 
-### Result
+#### Result
 
 There is a result for each competition and there is an overall result if the tournament comprises more than
 one competition. Ranking in the overall result is done based on the sum of the points scored for each archer.
