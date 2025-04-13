@@ -34,7 +34,7 @@ The start screen does show information about the active tournament.
 The navigation section on the left provides direct access to active tournament elements and other functions.
 
 Manage the active tournament from the start screen. Click on 'Tournament' on the left to define basic
-tournament settings and to manage tournament days and events on each tournament day.
+tournament settings and to manage tournament days and the competitions on each day.
 
 
 ### Registrations
