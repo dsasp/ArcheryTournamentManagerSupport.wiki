@@ -66,6 +66,33 @@ new start numbers.
 
 Manage registrations from the start screen. Click on 'Registrations' on the left.
 
+#### Importing registrations 
+
+You can import registrations from a csv file. Registration import is available on the registration screen.
+Click on the import icon to open the import screen.
+
+The import screen does show some critical information about the format of the csv file. Read the information carefully
+and ensure your file does meet outlined format specifications.
+
+Steps to import registrations from a file
+<ol>
+<li>Make sure the file does have the required format.</li>
+<li>Make sure the file has extension '.csv'.</li>
+<li>Select the separator character used in the file (comma or semicolon).</li> 
+<li>Checkmark 'File has header row' if the first row in the file is a header row. Leave the option unchecked
+if the file has no header row.</li>
+<li>Click on the folder icon to select the import file. The dialog does show '.csv' files only.</li>
+<li>Select the file the click on Open.</li>
+<li>Review the information show. If the app was able to read the file, it will show the list of
+archers read from the file. There are columns for Gender 1), Age and Bow after the archer name.
+A green checkmark does indicate the data is OK. A red X does indicate the data is invalid.
+This is usually because values for 'Age' or 'Bow' are not yet configured in settings.
+Values for age and bow must be configured before you can import them.</li>
+</ol>
+
+Note 1): The value for Gender can be any of 'male' 'men' 'gentlemen' 'female' 'ladies' 'women' or 'diverse'. Upper- and lowercase does not matter.
+
+
 ### Teams
 
 You can create teams and add archers to these teams. Competition results will include the team results. 
