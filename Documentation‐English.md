@@ -54,8 +54,8 @@ competitions, teams and results.
 <b>Each shooter will receive a unique start number upon registration.</b>
 
 The app does assign the start number when registering archers individually. 
-If you import registrations from a csv file the app can use the start number from the csv file. 
-Start numbers in the csv file must be unique, and no registration must exist when performing the import. 
+If you import registrations from a csv file the app does use the start number from the csv file if
+1. the start numbers in the csv file are unique, and 2. no registration must exist when performing the import. 
 If registrations exist, the app will ignore start numbers in the csv file and assign new start number.
 
 Manage registrations from the start screen. Click on 'Registrations' on the left.
