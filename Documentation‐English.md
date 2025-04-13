@@ -82,7 +82,7 @@ Steps to import registrations from a file
 <li>Checkmark 'File has header row' if the first row in the file is a header row. Leave the option unchecked
 if the file has no header row.</li>
 <li>Click on the folder icon to select the import file. The dialog does show '.csv' files only.</li>
-<li>Select the file the click on Open.</li>
+<li>Select the file then click on Open.</li>
 <li>Review the information show. If the app was able to read the file, it will show the list of
 archers read from the file. There are columns for Gender 1), Age and Bow after the archer name.
 A green checkmark does indicate the data is OK. A red X does indicate the data is invalid.
