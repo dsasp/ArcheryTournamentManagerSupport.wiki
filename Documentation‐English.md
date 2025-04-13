@@ -71,8 +71,8 @@ Manage registrations from the start screen. Click on 'Registrations' on the left
 You can import registrations from a csv file. Registration import is available on the registration screen.
 Click on the import icon to open the import screen.
 
-The import screen does show some critical information about the format of the csv file. Read the information carefully
-and ensure your file does meet outlined format specifications.
+The import screen does show some critical information about the format of the csv file. <b>Read the information carefully
+and ensure your file does meet outlined format specifications.</b>
 
 Steps to import registrations from a file
 <ol>
@@ -88,6 +88,7 @@ archers read from the file. There are columns for Gender 1), Age and Bow after t
 A green checkmark does indicate the data is OK. A red X does indicate the data is invalid.
 This is usually because values for 'Age' or 'Bow' are not yet configured in settings.
 Values for age and bow must be configured before you can import them.</li>
+<li>Click on the import icon to import data shown.</li>
 </ol>
 
 Note 1): The value for Gender can be any of 'male' 'men' 'gentlemen' 'female' 'ladies' 'women' or 'diverse'. Upper- and lowercase does not matter.
