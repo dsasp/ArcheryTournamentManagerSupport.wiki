@@ -195,7 +195,7 @@ a rule will not show in the result.
 </p>
 
 You can view the competition result from the competition result screen. 
-Go to the start screen and click on the competition name on the left. Then click result 'Show'.
+Go to the start screen and click on the competition name on the left. Then click Result 'Show'.
 
 On the result screen you can
 <ul>
