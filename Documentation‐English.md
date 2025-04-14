@@ -464,7 +464,7 @@ The app comes with one built-in grouping rule named 'Arbitrary'. The group does 
 of archers to groups. It will, if applied, automatically assign all archers participating in a competition to groups.
 You can only set the group size parameter. Archers are randomly picked and assigned to groups of the specified size.
  
-This special group cannot be deleted and the rule is always applied after other rules.
+This special group cannot be deleted and the rule is always applied after custom rules.
 You cannot move it from the end of the list via drag & drop.
 
 
@@ -473,15 +473,15 @@ You cannot move it from the end of the list via drag & drop.
 <p>
 This example assumes age group 'Adults' and bow types 'TR' and 'LB' exist.
 <br>
-Assume you want to get groups including female archers with age group 'Adult' and bow style 'TR' or 'LB'.
+Assume you want to get groups including female archers with age group 'Adults' and bow style 'TR' or 'LB'.
 </p>
 
 <ul>
 <li>Go to the settings screen.</li>
 <li>Click on the plus sign under Grouping Rules.</li>
-<li>Enter a rule name, e.g. 'Women, Adults, TR & LB'.</li>
+<li>Enter a rule name, e.g. 'Women - Adults, TR & LB'.</li>
 <li>Select 'female' as gender.</li>
-<li>Select 'Adult' as age.</li>
+<li>Select 'Adults' as age.</li>
 <li>Select 'TR' and 'LB' as bow style.</li>
 <li>Click 'Done' to save the rule and close the settings screen.</li>
 </ul>
@@ -498,7 +498,7 @@ Once you are done defining your grouping rules you should reorder them. The orde
 in which rules will be applied. The rule at the top is applied first.
 Reordering can be done in app settings, or immediately before starting automated group assignment. 
 
-The app will apply the first rule for grouping to all archers participating in a competition. Once this
+The app will apply the first grouping rule to all archers participating in a competition. Once this
 is completed, the next rule is applied to the remaining archers. This process is 
 repeated until all <b>archers matching a rule</b> have been assigned. 
 
