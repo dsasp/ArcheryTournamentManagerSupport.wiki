@@ -273,7 +273,7 @@ The recommended sequence of steps to manage a tournament are:
   <ul>
   <li>Configure custom bow styles and age groups, or use the built-in settings. It is recommended to perform this step before configuring grouping and evaluation rules.</li>
   <li>Configure rule(s) for automated group assignment. 1)</li>
-  <li>Configure rule(s) for evaluation of points scored. 1)</li>
+  <li>Configure result categories. 1)</li>
   <li>Configure tie-break rules being applied when archers have same number of points scored.</li>
   <li>Set 'organized by'. Setting is show in results, printouts and exported PDF documents.
   </ul>
@@ -305,8 +305,8 @@ For a multi-day / multi-competition tournament you can also
 </ul>
 
 <p>
-Note 1): Make sure you update grouping and evaluation rules if new age groups or new bow styles are added
-after rules have been defined.
+Note 1): Make sure you update grouping rules and result categories if new age groups or new bow styles are added
+after rules/categories have been defined.
 </p>
 
 
@@ -353,26 +353,25 @@ Age group name is limited to 12 characters. The name must be unique.
 values for age group in the csv file are defined in settings before starting the import.
 </p>
 
-### Evaluation rules
+### Result categories
 
-Evaluation rules define how scoring is done, i.e. the rules determine which archers are scored together. 
+Result categories define how scoring is done, i.e. the categories determine which archers are scored together. 
 This applies to competition results and to the overall tournament result. 
-Each result does contain one category for each evaluation rule.
 
-The app comes with one built-in evaluation rule which is called 'All together'. This rule does score all archers together, i.e. all archers regardless of gender, age or bow style will be in the same result category. 
-This is likely not what you want, but you can easily define custom evaluation rule(s) in the app.
+The app comes with one built-in result category called 'All together'. This category does score all archers together, i.e. all archers regardless of gender, age or bow style will be in the same result category. 
+This is likely not what you want, but you can easily define custom categories in the app.
 
-<b>Important: archers do only show in the result if there is a evaluation rule which tells the app to
-include the archer in the result. Ensure you have evaluation rules for all combinations of gender, age group
+<b>Important: archers do only show in the result if there is a category which tells the app to
+include the archer in the result. Make sure you define result categories for all combinations of gender, age group
 and bow style.</b>
 
 
-#### Evaluation rule setup
+#### Result category setup
 
-An evaluation rule has the following parameters
+A result category has the following properties
 
 <ul>
-<li>Rule name. Rule name is required. Set a useful name to recognize the rule later on.</li>
+<li>Category name. Name is required. Set a useful name to recognize the category later on.</li>
 <li>Gender. Archer gender. Select one or multiple options.</li>
 <li>Age. Archer age group. Select one or multiple options.</li>
 <li>Bow style. Archer bow style. Select one or multiple options.</li>
@@ -380,48 +379,48 @@ An evaluation rule has the following parameters
 
 Your choice for gender, age and bow style determines which archers are scored together. 
 
-Note: evaluation rules very often correspond to grouping rules (see below), i.e. you have a set of evaluation rules
+Note: result categories very often correspond to grouping rules (see below), i.e. you have a set of result categories
 and you have a set of grouping rules using similar choices for gender, age and bow styles. 
-When using corresponding rules, archers shooting together will also be in the same result category.
+When using corresponding categories and rules, archers shooting together will also be in the same result category.
 
-#### Evaluation rule order
+#### Result category order
 
-Once you are done defining your evaluation rules you should reorder them. The order defines where the corresponding
-section/category will appear in a result. The category for the rule at the top will be the first category in the result.
+Once you are done defining your result categories you should reorder them. The order defines where the corresponding
+category will appear in a result. The category at the top will be the first category in the result.
 
 You can select the categories you want to include in a result on the result screen. 
-At the top of the result screen you will find 'Evaluation rule'.
-Click on it and check the categories you want to included in the result.
+At the top of the result screen you will find 'Result Categories'.
+Click on it and check the categories you want to include in the result.
 
-#### Evaluation rule example
+#### Result category example
 
 <p>
 This example assumes age groups 'Adults', 'Senior' and bow type 'BHR' do exist.
 <br>
-Let's assume you want to score all male archers in age groups 'Adult' and 'Senior' using bow type 'BHR' together.
+Let's assume you want to score all male archers in age groups 'Adults' and 'Senior' using bow type 'BHR' together.
 </p>
 <ul>
 <li>Go to the settings screen.</li>
-<li>Click on the plus sign under Evaluation rules.</li>
-<li>Enter rule name, e.g. 'Adult,Senior BHR'.</li>
+<li>Click on the plus sign under Result Categories.</li>
+<li>Enter rule name, e.g. 'Adults and Seniors - BHR'.</li>
 <li>Select 'male' as gender.</li>
-<li>Select 'Adult' and 'Senior' as age.</li>
+<li>Select 'Adults' and 'Senior' as age.</li>
 <li>Select 'BHR' as bow style.</li>
-<li>Click 'Done' to save the rule and close the settings screen.</li>
+<li>Click 'Done' to save the category and close the settings screen.</li>
 </ul>
 
 <p>
-Go to the result screen and click on 'Evaluation rules' at the top. You will see the new evaluation rule
-in the list. Checkmark it to include it as category in the result, uncheck to exclude.
+Go to the result screen and click on 'Result Categories' at the top. You will see the new category
+in the list. Checkmark it to include it in the result, uncheck to exclude.
 </p>
 
 #### Archers missing in the result
 
 If you find some archers are not included in the result, you must check the bow styles and age groups
-of these archers and ensure there is an evaluation rule that covers them.
+of these archers and ensure there is a result category that covers them.
 
-Archers do only show in the result if there is a evaluation rule which tells the app to
-include the archer in the result. Ensure you have evaluation rules for all combinations of gender, age group
+Archers do only show in the result if there is a result category which tells the app to
+include the archer in the result. Ensure you have categories for all combinations of gender, age group
 and bow style.
 
 Note: the app will show information at the bottom of the result screen if there are archers who have been registered
