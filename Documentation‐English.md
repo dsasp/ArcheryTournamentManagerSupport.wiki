@@ -234,12 +234,12 @@ If you know the archer's group number you can go straight to the group, open the
 There is a result for each competition and there is an overall result if the tournament comprises more than
 one competition. Ranking in the overall result is done based on the sum of the points scored for each archer.
 
-Each result consists of a set of user-defined result categories, e.g. 'Senior, male BHR & TR' or 'Women, LB & HB'.
+Each result consists of a set of user-defined result categories, e.g. 'Senior - male, BHR & TR' or 'Women, LB & HB'.
 Result categories are defined in app settings (see section below).
 
 <p>
-You must configure the result categories in app settings and then select the categories you want to included
-in the result. The result is dynamic. It does include only selected categories.
+You do configure the result categories in app settings and then select the categories you want to actually include
+in the result on the result screen. The result is dynamic. You select the categories to be included.
 <b>
 Make sure you define result categories covering all archers. Archers not covered by
 a category will not show in the result.
