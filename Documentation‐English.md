@@ -12,7 +12,7 @@ or manage a multi-day tournament with multiple competitions on each day.</li>
 <li>Configure bow styles and age groups for the tournament, or use the built-in options.</li>
 <li>Group management. Manually assign registered archers to groups or use the automatic, 
 rule-based assignment of archers to groups. The rule(s) for automatic group assignment can be easily defined in the app.</li>
-<li>Configure the tournament scoring. You define which archers are scored together. 
+<li>Configure tournament scoring. You define which archers are scored together. 
 The rules for this can be easily defined in the app.</li>
 <li>Team support. Define teams and display the team results.</li>
 <li>Tie-break support. Configure rules to apply when archers have the same number of points scored.</li>
@@ -235,15 +235,14 @@ There is a result for each competition and there is an overall result if the tou
 one competition. Ranking in the overall result is done based on the sum of the points scored for each archer.
 
 Each result consists of a set of user-defined result categories, e.g. 'Senior, male BHR & TR' or 'Women, LB & HB'.
-Result categories are defined by the corresponding evaluation rules (see section below).
+Result categories are defined in app settings (see section below).
 
 <p>
-You must configure the evaluation rules and then select applicable rule(s) to include
-corresponding categories in the result. The result is dynamic. It does include only
-selected categories.
+You must configure the result categories in app settings and then select the categories you want to included
+in the result. The result is dynamic. It does include only selected categories.
 <b>
-Make sure you define evaluation rule(s) covering all archers. Archers not covered by
-a rule will not show in the result.
+Make sure you define result categories covering all archers. Archers not covered by
+a category will not show in the result.
 </b>
 </p>
 
