@@ -54,6 +54,7 @@ The CSV file for import must have a specific format. Please check information di
 You can deregister archer(s) if needed. This does remove archer(s) from the list of registered archers and from all
 competitions, teams and results.
 
+Manage registrations from the start screen. Click on 'Registrations' on the left.
 
 #### Start number
 
@@ -67,7 +68,6 @@ the start numbers in the csv file are unique and no registrations exist at the t
 If registrations exist, the app will ignore start numbers in the csv file and automatically assign
 new start numbers.
 
-Manage registrations from the start screen. Click on 'Registrations' on the left.
 
 #### Importing registrations 
 
