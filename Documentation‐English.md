@@ -30,11 +30,14 @@ A tournament has a name, a description and a start date. A tournament also conta
 There is one <b>'active tournament'</b> at a time. The active tournament is the tournament you are working with. 
 You can save the active tournament to the archive, and you can load the active tournament from a record in the archive.
 
-The start screen does show information about the active tournament.
+Hint: the active tournament is automatically saved when you close the app. 
+When the app is opened, the status of the active tournament at the time of closing is restored.
+
+The right-hand side of the start screen shows data for the active tournament.
 The navigation section on the left provides direct access to active tournament elements and other functions.
 
 Manage the active tournament from the start screen. Click on 'Tournament' on the left to define basic
-tournament settings and to manage tournament days and the competitions on each day.
+tournament settings and to manage tournament days and competitions on each day.
 
 
 ### Registrations
