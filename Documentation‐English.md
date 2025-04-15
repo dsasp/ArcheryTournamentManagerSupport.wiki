@@ -116,7 +116,7 @@ You must configure values for age and bow used in the csv file before you can im
 <li>Click on the import icon to import data shown.</li>
 </ol>
 
-Note 1): The value for Gender can be any of 'male' 'men' 'gentlemen' 'female' 'ladies' 'women' or 'diverse'. Upper- and lowercase does not matter.
+Note 1): The value for Gender in the csv file can be any of 'male', 'men', 'gentlemen', 'female', 'ladies', 'women' or 'diverse'. The value can be uppercase, lowercase or mixed case.
 
 
 ### Teams
@@ -137,14 +137,14 @@ delete tournament days.
 
 ### Competitions
 
-A competition is the unit you will be working with most of the time. 
+A competition is the unit you will be working with most of the time when using the app.
 
 The competition screen allows to manage participants, to manage archer groups, to enter points scored
 and to display the competition result. 
 
 Manage competitions from the start screen.  
 <ul>
-<li>to create and delete competitions, click on 'Tournament' on the left.</li>
+<li>to create or delete competitions, click on 'Tournament' on the left.</li>
 <li>to manage participants, archer groups, archer scores and to display the result of a competition click on 'competition name' on the left.</li>
 </ul>
 
@@ -164,7 +164,7 @@ click on multiple names to select multiple archers. Click on the person icon w/ 
 selection to the competition. Click on the person icon w/ the '-' badge to remove selected archers from the
 competition. Click 'Done' to close the screen.
 
-Use the search option to find archers. Type a a search term (e.g. starting number, first name, last name)
+Use the search option to find specific archers. Type a a search term (e.g. starting number, first name, last name)
 into the search field. Click on X to clear the search.
 
 
@@ -177,17 +177,21 @@ Group assignment can be done manually or you can run automated, rule-based group
 use a combination of both. Please note that you need to run automated group assignment before creating
 groups manually. Automated group assignment is only available if no groups exist. 
 
-You can move archers between groups using drag & drop, and you can remove empty groups.
+You can move archers between groups using drag & drop. The list on the right of the Groups screen
+does list the archers who are in no group. Use drag & drop to move archers from the list into a group.
 
 <b>The number of archers in a group is not checked when manually moving archers into a group.</b>
 It is on you to ensure that the number of archers in a group is ok. The current number of archers
 in the group is displayed to the right to the group name.
+
+You can remove groups if the group is empty.
 
 The app come with one built-in rule for arbitrary automated group assignment. This is likely not what you want, but you
 can easily define rule(s) for automated assignment of archers to groups.
 
 Manage archer groups from the competition groups screen. 
 Go to the start screen and click on the competition name on the left to open the screen. Then click Groups 'Edit'.
+
 
 #### Excluding groups from archer assignment
 
@@ -208,8 +212,7 @@ Let's assume there are 25 stations in a round and there are 20 groups of archers
 You decided you don't want groups to start the round at stations 13, 14 and 15.
 
 <ul>
-<li>Ensure you have no groups defined. The feature is disabled
-if groups exist.</li>
+<li>Ensure you have no groups defined. The feature is disabled if groups exist.</li>
 <li>Click on the button showing a numbered crossed-out list.</li>
 <li>Select group numbers 13, 14 and 15.</li>
 <li>Click 'Done' to save your selection.</li> 
