@@ -28,10 +28,10 @@ A tournament consists of one or more tournament days. Each tournament day can co
 A tournament has a name, a description and a start date. A tournament also contains registrations, i.e. the archers who have registered for the tournament. 
 
 There is one <b>'active tournament'</b> at a time. The active tournament is the tournament you are working with. 
-You can save the active tournament to the archive, and you can load the active tournament from a record in the archive.
-
-Hint: the active tournament is automatically saved when you close the app. 
+The active tournament is automatically saved when you close the app. 
 When the app is opened, the status of the active tournament at the time of closing is restored.
+
+The active tournament can be archived and you can restore the active tournament from the archive.
 
 The right-hand side of the start screen shows data for the active tournament.
 The navigation section on the left provides direct access to active tournament elements and other functions.
