@@ -28,14 +28,15 @@ The rules for this can be easily defined in the app.</li>
 
 The Pro Version of the app provides all of the above features. 
 
-Download the free version from the App Store and purchase the Pro Version using in-app-purchase.
+When downloading the app from the App Store you always get the free version. 
+You can buy the Pro Version using in-app-purchase.
 
 ### Free Version
 
-The free version of the app does allow you to test the app before purchasing it. You get
-the free version when you download the app from the App Store.
+The free version of the app allows you to try out the app before you buy it.
 
-You can purchase the Pro Version using in-app-purchase.
+You always get the free version when you download the app from the App Store.
+You can buy the Pro Version using in-app-purchase.
 
 The free version has the following limitations 
 <ul>
