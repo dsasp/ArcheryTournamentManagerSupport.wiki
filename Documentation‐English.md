@@ -27,16 +27,21 @@ The rules for this can be easily defined in the app.</li>
 ### Pro Version
 
 The Pro Version of the app provides all of the above features. 
-You can purchase the Pro Version using in-app-purchase.
+
+Download the free version from the App Store and purchase the Pro Version using in-app-purchase.
 
 ### Free Version
 
 The free version of the app does allow you to test the app before purchasing it. You get
 the free version when you download the app from the App Store.
+
 You can purchase the Pro Version using in-app-purchase.
 
-The free version does have some limitations. The number of archers is limited and
-the archive feature is disabled.
+The free version has the following limitations 
+<ul>
+<li>the supported number of archers is limited to 50</li>
+<li>the archive feature is disabled</li>
+</ul>
 
 
 ## Tournament
