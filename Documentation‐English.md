@@ -18,7 +18,7 @@ The rules for this can be easily defined in the app.</li>
 <li>Tie-break support. Configure rules to apply when archers have the same number of points scored.</li>
 <li>Results are available for each competition and as an overall result of the tournament.</li>
 <li>Print and PDF export of registrations, archer groups and results.</li>
-<li>Archive your tournaments and restore tournaments from the archive.</li>
+<li>Archive tournaments and their settings and restore them from the archive.</li>
 <li>App runs on MacOS devices.</li>
 </ul>
 
@@ -31,7 +31,7 @@ When you download and install the app from the App Store, you always get the fre
 You can get the Pro version by making an 'in-app purchase'. Click 'Buy Pro Version' on the start screen.
 
 The free version of the app allows you to try out the app before you buy it.
-The free version has the following limitations 
+<br>The free version has the following limitations 
 <ul>
 <li>the supported number of archers is limited to 50</li>
 <li>the archive feature is disabled</li>
