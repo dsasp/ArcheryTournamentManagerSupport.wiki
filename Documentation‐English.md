@@ -41,7 +41,7 @@ The free version of the app allows you to try out the app before you buy it.
 ## Tournament
 
 A tournament consists of one or more tournament days. Each tournament day can comprise one or more competitions.
-A tournament has a name, a description and a start date. A tournament also contains registrations, i.e. the archers who have registered for the tournament. 
+A tournament also contains registrations, i.e. the archers who have registered for the tournament. 
 
 There is one <b>'active tournament'</b> at a time. The active tournament is the tournament you are working with. 
 The active tournament is automatically saved when you close the app. 
