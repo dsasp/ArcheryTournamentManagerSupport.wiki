@@ -29,7 +29,9 @@ The rules for this can be easily defined in the app.</li>
 The Pro Version of the app provides all of the above features. 
 
 When downloading the app from the App Store you always get the free version. 
-You can buy the Pro Version using in-app-purchase.
+You can buy the Pro Version using in-app-purchase. 
+
+Click on 'Buy Pro Version' on the start screen to buy Pro version.
 
 ### Free Version
 
@@ -44,6 +46,7 @@ The free version has the following limitations
 <li>the archive feature is disabled</li>
 </ul>
 
+Click on 'Buy Pro Version' on the start screen to buy Pro version.
 
 ## Tournament
 
