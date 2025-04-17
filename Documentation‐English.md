@@ -234,7 +234,7 @@ Go to the start screen and click on the competition name on the left to open the
 
 #### Scoring screen
 
-The scoring screen allows to enter points scored and tie-breaker values for a competition.
+The scoring screen allows to enter points scored and tie-break values for the competition.
 
 The scoring screen is organized by groups. 
 When opening the scoring screen all groups are collapsed, i.e. you see only the group names. 
