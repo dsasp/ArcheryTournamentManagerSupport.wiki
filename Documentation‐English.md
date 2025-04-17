@@ -48,6 +48,7 @@ The active tournament is automatically saved when you close the app.
 When the app is opened, the status of the active tournament at the time of closing is restored.
 
 The active tournament can be archived and you can restore the active tournament from the archive.
+Archive entries contain the tournament data and the settings available at the time of archiving.
 
 The right-hand side of the start screen shows data for the active tournament.
 The navigation section on the left provides direct access to active tournament elements and other functions.
