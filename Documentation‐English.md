@@ -92,7 +92,7 @@ You can import registrations from a csv file. Registration import is available o
 Click on the import icon to open the import screen.
 
 The import screen does show some critical information about the format of the csv file. <b>Read the information carefully
-and ensure your file does meet outlined format specifications.</b>
+and ensure your file does meet the format specifications.</b>
 
 Steps to import registrations from a file
 <ol>
