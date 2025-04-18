@@ -121,31 +121,34 @@ Verwalte Wettbewerbe vom Startbildschirm aus.
 
 #### Teilnehmer
 
-Du musst die Teilnehmer eines Wettbewerbs festlegen. Die Teilnehmer eines Wettkampfes müssen für für das Turnier angemeldet sein.
+Du musst die Teilnehmer eines Wettbewerbs festlegen. Teilnehmer eines Wettkampfes müssen für das Turnier angemeldet sein.
 
-Gehe zum Startbildschirm und klicke links auf den „Wettbewerbname“. Dann klicke auf 'Teilnehmer'.
+Gehe zum Startbildschirm und klicke links auf den „Wettbewerbname“, dann klicke auf 'Teilnehmer'.
 
-Der Bildschirm zur Verwaltung der Teilnehmer zeigt die Liste der für das Turnier angemeldeten Bogenschützen an. Bogenschützen, die bereits für den Wettbewerb ausgewählt wurden, haben ein grünes Symbol vor ihrem Namen. Bogenschützen, die nicht für den Wettbewerb ausgewählt wurden, haben ein rotes Symbol.
+Der Bildschirm zur Verwaltung der Teilnehmer zeigt die Liste der für das Turnier angemeldeten Bogenschützen an. Bogenschützen, die bereits für den Wettbewerb ausgewählt wurden, haben ein grünes Symbol vor ihrem Namen. Bogenschützen, die nicht für den Wettbewerb ausgewählt sind, haben ein rotes Symbol.
 
-Wähle die Bogenschützen, die Du zum Wettbewerb hinzufügen möchtest, indem Du auf den Namen klickst. Halte die Befehlstaste gedrückt und klicke auf mehrere Namen, um mehrere Bogenschützen auszuwählen. Klicke auf das Personensymbol mit dem „+“-Zeichen, um die Auswahl zum Wettbewerb hinzuzufügen. Klicke auf das Personensymbol mit dem „-“-Zeichen, um ausgewählte Schützen aus dem Wettbewerb zu entfernen. Klicke auf „Fertig“, um den Bildschirm zu schließen.
+Wähle Bogenschützen die Du zum Wettbewerb hinzufügen möchtest indem Du auf den Namen klickst. Halte die Befehlstaste gedrückt und klicke auf mehrere Namen, um mehrere Bogenschützen auszuwählen. Klicke auf das Personensymbol mit dem „+“-Zeichen, um die Auswahl zum Wettbewerb hinzuzufügen. Klicke auf das Personensymbol mit dem „-“-Zeichen, um die ausgewählten Schützen aus dem Wettbewerb zu entfernen. Klicke auf „Fertig“, um den Bildschirm zu schließen.
 
-Verwende die Suchoption, um bestimmte Schützen zu finden. Gib einen Suchbegriff (z.B. Startnummer, Vorname, Nachname) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen.
+Mit der Suchoption kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (z.B. Startnummer, Vorname, Nachname) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen.
 
 #### Gruppen 
 
-Bogenschützen, die an einem Wettbewerb teilnehmen, werden in Gruppen organisiert.
+Bogenschützen, die an einem Wettbewerb teilnehmen, werden in Gruppen organisiert. Jede Gruppe bekommt eine Nummer, d.h.
+die Gruppen heissen 'Gruppe 1', Gruppe 2, usw.
 
-Die Gruppenzuweisung kann manuell erfolgen oder Du kannst eine automatische, regelbasierte Gruppenzuweisung durchführen. Du kannst auch eine Kombination aus beidem verwenden. Bitte beachte, dass Du die automatische Gruppenzuweisung ausführen musst, bevor Du manuell Gruppen erstellst. Die automatische Gruppenzuweisung ist nur verfügbar, wenn keine Gruppen vorhanden sind.
+Die Gruppeneinteilung kann manuell erfolgen oder Du kannst eine automatische, regelbasierte Gruppeneinteilung durchführen. Du kannst auch eine Kombination aus beiden Verfahren verwenden. Bitte beachte, dass Du die automatische Gruppeneinteilung ausführen musst bevor Du manuell Gruppen erstellst. Die automatische Gruppenzuweisung ist nur verfügbar solange keine Gruppen vorhanden sind.
 
 Du kannst Bogenschützen per 'Drag & Drop' zwischen Gruppen verschieben. Die Liste auf der rechten Seite des Gruppen Bildschirms zeigt alle Schützen die in keiner Gruppe sind. Verwende 'Drag & Drop' um Bogenschützen aus der Liste in eine Gruppe zu verschieben.
 
-Die Anzahl der Bogenschützen in einer Gruppe wird beim manuellen Verschieben von Bogenschützen in eine Gruppe nicht überprüft. Es liegt an Dir sicherzustellen, dass die Anzahl der Schützen in einer Gruppe in Ordnung ist. Die aktuelle Anzahl der Bogenschützen in der Gruppe wird rechts neben dem Gruppennamen angezeigt.
+<b>Die Anzahl der Bogenschützen in einer Gruppe wird beim manuellen Verschieben von Bogenschützen in eine Gruppe nicht überprüft.</b>. Es liegt an Dir sicherzustellen, dass die Anzahl der Schützen in einer Gruppe in Ordnung ist. Die aktuelle Anzahl der Bogenschützen in der Gruppe wird rechts neben der Gruppennummer angezeigt.
 
 Du kannst Gruppen entfernen wenn die Gruppe leer ist.
 
-Die App wird mit einer eingebauten Regel für eine zufällige automatische Gruppenzuweisung geliefert. Dies ist wahrscheinlich nicht das, was Du benötigst, aber Du kannst in der APP ganz einfach Deine Regeln für die automatische Zuweisung von Schützen zu Gruppen definieren.
+Die App enthält eine vordefinierte Regel für eine zufällige automatische Gruppeneinteilung. Dies ist wahrscheinlich nicht das, was Du benötigst, aber Du kannst einfach eigene Regeln für die automatische Zuweisung von Schützen zu Gruppen definieren.
 
-Verwalten Sie Bogenschützengruppen über den Wettbewerb Bildschirm. Gehen Sie zum Startbildschirm und klicken Sie auf den Namen des Wettbewerbs auf der linken Seite, um den Bildschirm zu öffnen. Klicke dann auf Gruppen 'Bearbeiten'.
+Um Gruppen zu verwalten gehst Du zum Startbildschirm und klickst auf den Namen des Wettbewerbs auf der linken Seite.
+Auf dem Wettbewerb-Bildschirm klickst Du dann auf Gruppen 'Bearbeiten'. 
+Die Regeln für die automatische Gruppeneinteilung werden in 'Einstellungen' definiert.
 
 #### Gruppennummern von der Zuweisung ausschließen
 
@@ -159,12 +162,12 @@ Um Gruppennummern zu blockieren gehe zum Startbildschirm und klicke dort auf den
 
 Beispiel:
 
-Nehmen wir an, es gibt 25 Stationen in einer Runde und 20 Gruppen von Bogenschützen. Du möchtest nicht, dass Gruppen an den Stationen 13, 14 und 15 ihre Runde beginnen.
+Nehmen wir an es gibt 25 Stationen in einer Runde und 20 Gruppen mit Bogenschützen. Du möchtest nicht, dass Gruppen an den Stationen 13, 14 und 15 ihre Runde beginnen.
 
 <ul>
-<li>Stelle sicher, dass noch keine Gruppen vorhanden sind. Die Funktion ist deaktiviert, wenn Gruppen vorhanden sind.</li>
+<li>Stelle sicher, dass noch keine Gruppen vorhanden sind. Die Funktion ist deaktiviert, wenn bereits Gruppen vorhanden sind.</li>
 <li>Klicke auf die Schaltfläche, die eine nummerierte, durchgestrichene Liste anzeigt.</li>
-<li>Wähle die Gruppennummern 13, 14 und 15 aus.</li>
+<li>Wähle die Gruppennummern 13, 14 und 15 durch Klicken aus.</li>
 <li>Klicke auf „Fertig“, um die Auswahl zu speichern.</li>
 </ul>
 
