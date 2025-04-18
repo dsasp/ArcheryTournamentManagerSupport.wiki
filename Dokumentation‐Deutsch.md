@@ -150,20 +150,19 @@ Die App wird mit einer eingebauten Regel für eine zufällige automatische Grupp
 
 Verwalten Sie Bogenschützengruppen über den Wettbewerb Bildschirm. Gehen Sie zum Startbildschirm und klicken Sie auf den Namen des Wettbewerbs auf der linken Seite, um den Bildschirm zu öffnen. Klicke dann auf Gruppen 'Bearbeiten'.
 
-#### Gruppen-Nummern von der Zuweisung ausschließen
+#### Gruppennummern von der Zuweisung ausschließen
 
-Die App erlaubt es Gruppen-Nummern von der Schützenzuordnung auszuschließen.
+Die App erlaubt es Gruppennummern von der Schützenzuordnung auszuschließen.
 
-Diese Funktion ist nützlich, wenn die Gruppennummern den Stationsnummern in einer Runde entsprechen, d.h. die Gruppennummer identifiziert die Station, an der eine Bogenschützengruppe die Runde beginnt. Dieser Ansatz wird häufig bei 3D-Bogenturnieren verwendet.
+Diese Funktion ist nützlich, wenn die Gruppennummern beim Start den Stationsnummern in einer Runde entsprechen, d.h. die Gruppennummer legt fest an welcher Station eine Bogenschützengruppe die Runde beginnt. Dieser Ansatz wird häufig bei 3D-Bogenturnieren verwendet.
 
-Der Ausschluss von Gruppennummern ermöglicht es, einige Stationen beim Start der Runde frei zu lassen.
+Der Ausschluss von Gruppennummern ermöglicht es einige Stationen beim Start der Runde frei zu lassen.
 
-Um Gruppen auszuschliessen klicke auf dem Startbildschirm und klicke auf den Wettbewerbsnamen auf der linken Seite. Klicke
-dann auf Gruppen 'Bearbeiten'.
+Um Gruppennummern zu blockieren gehe zum Startbildschirm und klicke dort auf den Namen des Wettbewerbs auf der linken Seite. Klicke dann auf Gruppen 'Bearbeiten'.
 
 Beispiel:
 
-Nehmen wir an, es gibt 25 Stationen in einer Runde und 20 Gruppen von Bogenschützen. Du möchtest nicht, dass Gruppen an den Stationen 13, 14 und 15 die Runde beginnen.
+Nehmen wir an, es gibt 25 Stationen in einer Runde und 20 Gruppen von Bogenschützen. Du möchtest nicht, dass Gruppen an den Stationen 13, 14 und 15 ihre Runde beginnen.
 
 <ul>
 <li>Stelle sicher, dass noch keine Gruppen vorhanden sind. Die Funktion ist deaktiviert, wenn Gruppen vorhanden sind.</li>
