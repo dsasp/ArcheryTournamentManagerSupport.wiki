@@ -223,5 +223,41 @@ Auf dem Ergebnisbildschirm kannst Du
 <li>Die Bildschirm für Einstellungen öffnen indem Du auf das Zahnradsymbol klickst. Das ist nützlich wenn Du Ergebniskategorien bearbeiten möchtest.</li>
 </ul>
 
-
 Das Gesamtergebnis des Turnier kannst Du auf dem Startbildschirm anzeigen lassen. Klicke dort auf 'Gesamtergebnis'.
+
+
+## Schritte zur Verwaltung eines Turniers
+
+Die empfohlene Abfolge der Schritte zur Verwaltung eines Turniers sind:
+
+<ol>
+<li>Konfigurieren die Einstellungen.</li>
+<li>Konfiguriere benutzerdefinierte Bogenarten und Altersgruppen, oder verwende die integrierten Einstellungen. Es wird empfohlen, diesen Schritt vor der Konfiguration der Regeln für die Gruppeneinteilung und vor dem Erstellen der Ergebnis Kategorien durchzuführen.</li>
+<li>Konfiguriere die Regeln für die automatische Gruppenzuweisung. 1)</li>
+<li>Konfiguriere die Ergebniskategorien. 1)</li>
+<li>Konfiguriere die Tie-Break Kriterien die angewendet werden, wenn die Bogenschützen die gleiche Anzahl an Punkten erzielt haben.</li>
+
+<li>Legen Sie 'organisiert nach' fest. Die Einstellung wird in den Ergebnissen, Ausdrucken und exportierten PDF-Dokumenten angezeigt.</li>
+<li>Erstelle ein neues Turnier.</li>
+<li>Konfiguriere die Turniereinstellungen.<li>
+<li>Definiere Turniertage und Wettbewerbe an jedem Tag.</li>
+<li>Verwalte Anmeldungen.</li>
+<li>Definiere Mannschaften.</li>
+</ol>
+
+Die folgenden Schritte müssen für jeden Wettbewerb durchgeführt werden:
+
+<ol>
+<li>Wähle die am Wettbewerb teilnehmenden Bogenschützen.</li>
+<li>Mache die Zuweisung der Bogenschützen zu Gruppen.</li>
+<li>Gib die erzielten Punkte ein.</li>
+<li>Stelle sicher, dass die Ergebnis Kategorien und die Tie-Break Kriterien korrekt sind.</li>
+<li>Zeige das Ergebnis an.</li>
+</ol>
+
+Bei einem mehrtägigen Turnier mit mehreren Wettbewerben kannst Du auch
+
+Gesamtergebnis anzeigen
+Anmerkung 1): Stellen Sie sicher, dass Sie die Regeln für die Gruppeneinteilung und die Ergebniskategorien aktualisieren, wenn neue Altersgruppen oder neue Bogenstile hinzugefügt werden, nachdem die Regeln/Kategorien definiert wurden.
+
+
