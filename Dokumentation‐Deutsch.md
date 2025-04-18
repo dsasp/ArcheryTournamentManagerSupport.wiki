@@ -234,12 +234,14 @@ Das Gesamtergebnis des Turnier kannst Du vom Startbildschirm anzeigen lassen. Kl
 Die empfohlene Abfolge der Schritte zur Verwaltung eines Turniers sind:
 
 <ol>
-<li>Konfiguriere die erforderlichen Einstellungen.</li>
+<li>Konfiguriere die Einstellungen.</li>
+<ul>
 <li>Konfiguriere die benutzerdefinierten Bogenarten und Altersgruppen, oder verwende die integrierten Werte. Es wird empfohlen, diesen Schritt vor der Konfiguration der Regeln für die Gruppeneinteilung und vor dem Erstellen der Ergebnis Kategorien durchzuführen.</li>
 <li>Konfiguriere die Regeln für die automatische Gruppenzuweisung. 1)</li>
 <li>Konfiguriere die Ergebniskategorien. 1)</li>
 <li>Konfiguriere die Tie-Break Kriterien die angewendet werden, wenn die Bogenschützen die gleiche Anzahl an Punkten erzielt haben.</li>
 <li>Trage in den Einstellungen den 'Veranstalter' ein. Der eingetragene Veranstalter wird in Ergebnissen, Ausdrucken und exportierten PDF-Dokumenten angezeigt.</li>
+</ul>
 <li>Erstelle ein neues Turnier.</li>
 <li>Konfiguriere die Turniereinstellungen.<li>
 <li>Definiere Turniertage und Wettbewerbe an jedem Tag.</li>
