@@ -181,49 +181,52 @@ Die Wertung eines Bogenschützen besteht aus drei Komponenten.
 <li>Tie-Break Kriterium 2</li>
 </ul>
 
-Die Tie-Break-Kriterien werden für die Plazierung verwendet, wenn zwei oder mehr Bogenschützen die gleiche Anzahl an Punkten erzielt haben. Du kannst die Tie-Break-Kriterien in den Einstellungen konfigurieren.
+Die Tie-Break Kriterien werden für die Platzierung verwendet, wenn zwei oder mehr Bogenschützen die gleiche Anzahl an Punkten erzielt haben. Du kannst die Tie-Break Kriterien in den Einstellungen konfigurieren.
 
-Nach dem Schießen sammelst Du die Wertungsblätter ein und gibst die erzielten Punkte und die Werte der Tie-Break-Kriterien auf dem Wertungsbildschirm ein.
+Nach dem Schießen sammelst Du die Wertungsblätter ein und gibst die erzielten Punkte und die Werte der Tie-Break Kriterien auf dem Wertungsbildschirm ein.
 
 Gehe zum Startbildschirm und klicke auf den Namen des Wettbewerbs auf der linken Seite. Klicke dann auf Wertungen "Bearbeiten“.
 
 #### Eingabe der Wertung
 
-Auf dem Bildschirm für die Wertungseingabe kannst Du die erzielten Punkte und die Werte für die Tie-Break-Kriterien eingeben.
+Auf dem Bildschirm für die Wertungseingabe kannst Du die erzielten Punkte und die Werte für die Tie-Break Kriterien eingeben.
 
-Der Wertungsbildschirm ist nach Gruppen gegliedert. Wenn Du den Wertungsbildschirm öffnest, sind alle Gruppen eingeklappt, d.h. es sind nur die Gruppennummern zu sehen. Klicke auf '>', um die Bogenschützen einer Gruppe anzuzeigen. Klicke auf '^', um die Schützen auszublenden.
+Der Wertungsbildschirm ist nach Gruppen gegliedert. Wenn Du den Wertungsbildschirm öffnest, sind alle Gruppen eingeklappt, d.h. es sind nur die Gruppennummern zu sehen. Klicke auf '>', um die Bogenschützen einer Gruppe anzuzeigen. Klicke auf '^', um die Schützen wieder auszublenden.
 
 Der farbige Kreis vor jeder Gruppe zeigt den Status der Gruppe an. Rot bedeutet, dass keine Wertung vorhanden ist. Gelb bedeutet, dass bereits einige Wertungen eingegeben wurden. Grün bedeutet, dass die Wertungen für alle Bogenschützen in der Gruppe  vorhanden sind.
 
-Verwende die Suchleiste um Bogenschützen zu finden. <b>Gib den Suchtext ein und drücken dann die Eingabetaste.</b> Bei der Suche wird nicht zwischen Groß- und Kleinschreibung unterschieden. Klicke auf das 'X' in der Suchleiste, um den Suchtext zu löschen.
+Verwende die Suchfunktion um gezielt Bogenschützen zu finden. <b>Gib den Suchtext ein und drücken dann die Eingabetaste.</b> Bei der Suche wird nicht zwischen Groß- und Kleinschreibung unterschieden. Klicke auf das 'X' in der Suchleiste, um den Suchtext zu löschen.
 
-Du kannst nur nach dem Vornamen oder nur nach dem Nachnamen suchen, oder Du kannst nach 'Vorname Nachname' suchen. Es ist auch möglich nach Startnummern zu suchen.
+Du kannst nur nach Vornamen oder nur nach Nachnamen suchen, oder Du kannst nach 'Vorname Nachname' suchen. Es ist auch möglich nach Startnummern zu suchen.
 
 Wenn Du die Gruppennummer des Bogenschützen kennst kannst Du direkt zur Gruppe gehen, die Gruppe öffnen und die erzielten Punkte eingeben.
 
 
 #### Ergebnis
 
-Es gibt ein Ergebnis für jeden Wettbewerb und ein Gesamtergebnis, wenn das Turnier mehrere Wettbewerbe umfasst. Die Platzierung im Gesamtergebnis erfolgt auf der Grundlage der Summe der für jeden Bogenschützen erzielten Punkte.
+Es gibt ein Ergebnis für jeden Wettbewerb und ein Gesamtergebnis, wenn das Turnier mehrere Wettbewerbe umfasst. Die Platzierung im Gesamtergebnis ergibt sich aus der Summe der erzielten Punkte. Die Tie-Break Kriterien werden entsprechend angewendet falls erforderlich.
 
-Jedes Ergebnis besteht aus einer Reihe von benutzerdefinierten Ergebniskategorien, z.B. „Senioren - BHR & TR“ oder „Frauen - LB & HB“. Die Ergebniskategorien werden in den Einstellungen definiert (siehe Abschnitt unten).
+Jedes Ergebnis besteht aus einer Reihe von benutzerdefinierten Ergebnis-Kategorien. Ergebnis-Kategorien legen fest welche Bogenschützen zusammen gewertet werden, z.B. „Senioren - BHR & TR“ oder „Frauen - LB & HB“. 
+Die Ergebnis-Kategorien werden in den Einstellungen definiert (siehe Abschnitt unten).
 
-Du konfigurierst die Ergebniskategorien in den Einstellungen und wählst dann auf dem Ergebnisbildschirm die Kategorien aus, die Du tatsächlich in das Ergebnis aufnehmen möchtest. Das Ergebnis ist also dynamisch. Du wählst die Kategorien aus, die einbezogen werden sollen. Stelle sicher, dass Du Ergebniskategorien definierst, die alle Bogenschützen abdecken. Bogenschützen, die nicht unter eine Kategorie fallen, werden im Ergebnis nicht angezeigt.
+Du konfigurierst Ergebnis-Kategorien in den Einstellungen und wählst dann auf dem Ergebnisbildschirm die Kategorien aus, die Du tatsächlich in das Ergebnis aufnehmen möchtest. Das Ergebnis ist also dynamisch und hängt davon ab welche Kategorien Du ausgewählt hast.
+
+Stelle sicher, dass Du Ergebniskategorien definierst die alle Bogenschützen abdecken. Bogenschützen, die nicht unter eine Kategorie fallen, werden im Ergebnis nicht angezeigt.
 
 Um das Ergebnis eines Wettbewerb anzuzeigen klickst auf dem Startbildschirm auf den Namen des Wettbewerbs auf der linken Seite. Klicke dann auf Ergebnis Anzeigen.
 
 Auf dem Ergebnisbildschirm kannst Du
 <ul>
-<li>Die Kategorien auswählen die in das Ergebnis aufgenommen werden sollen. Klicke oben auf 'Ergebnis Kategorien' und markiere alle Kategorien, die Du im Ergebnis sehen möchtest.</li>
+<li>Die Kategorien auswählen die im Ergebnis erscheinen sollen. Klicke oben auf 'Ergebnis Kategorien' und markiere alle Kategorien, die Du im Ergebnis sehen möchtest.</li>
 <li>Das Ergebnis anzeigen.</li>
 <li>Das Ergebnis drucken. Klicke auf das Druckersymbol.</li>
 <li>Das Ergebnis als PDF-Datei exportieren. Klicke auf das Druckersymbol und wähle im Druckdialog „Als PDF speichern“.</li>
 <li>Bogenschützen im Ergebnis suchen. Gib einen Suchbegriff in das Suchtextfeld oben rechts ein.</li>
 <li>Das Ergebnis teilen.>/li>
-<li>Die Bildschirm für Einstellungen öffnen indem Du auf das Zahnradsymbol klickst. Das ist nützlich wenn Du Ergebniskategorien bearbeiten möchtest.</li>
+<li>Die Bildschirm für Einstellungen öffnen indem Du auf das Zahnradsymbol klickst. Das ist nützlich wenn Du Ergebnis-Kategorien bearbeiten oder kontrollieren möchtest.</li>
 </ul>
 
-Das Gesamtergebnis des Turnier kannst Du auf dem Startbildschirm anzeigen lassen. Klicke dort auf 'Gesamtergebnis'.
+Das Gesamtergebnis des Turnier kannst Du vom Startbildschirm anzeigen lassen. Klicke dort auf 'Gesamtergebnis'.
 
 
 ## Schritte zur Verwaltung eines Turniers
