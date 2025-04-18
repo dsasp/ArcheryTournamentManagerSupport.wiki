@@ -345,3 +345,29 @@ Wenn Du feststellst, dass einige Bogenschützen nicht im Ergebnis enthalten sind
 Bogenschützen werden nur dann im Ergebnis angezeigt, wenn es eine Ergebniskategorie gibt, die die App anweist, den Bogenschützen in das Ergebnis aufzunehmen. Stelle sicher, dass Du Kategorien für alle Kombinationen von Geschlecht, Altersklasse und Bogenart definiert hast.
 
 Hinweis: Die App zeigt Informationen am unteren Rand des Ergebnisbildschirms an, wenn es Bogenschützen gibt, die für den Wettbewerb registriert wurden, aber nicht im Ergebnis enthalten sind.
+
+
+### Regel für die automatische Gruppeneinteilung
+
+Die Gruppierungsregeln legen fest, wie Bogenschützen bei der automatischen Gruppenzuweisung der App den Gruppen zugewiesen werden.
+
+Du kannst die Gruppenzuweisung jederzeit manuell ändern, nachdem die automatische Gruppenzuweisung abgeschlossen ist. Du kannst auch zusätzliche Gruppen erstellen und Bogenschützen einer Gruppe zuweisen oder aus einer Gruppe entfernen.
+
+Verwende 'Drag & Drop' um Bogenschützen zwischen Gruppen zu verschieben. Um die Reihenfolge der Bogenschützen innerhalb einer Gruppe zu ändern, klicke auf das Bearbeitungssymbol für die Gruppe und ziehen die Bogenschützen dann per 'Drag & Drop' in die gewünschte Position innerhalb der Gruppe.
+
+Die automatische Gruppenzuweisung kann nur gestartet werden, wenn keine Gruppen vorhanden sind. Du musst alle bestehenden Gruppen löschen, um die automatische Gruppenzuordnung erneut zu starten.
+
+### Erstellen einer Regel für Gruppeneinteilung
+
+Eine Regel für Gruppeneinteilung hat die folgenden Parameter
+
+<ul>
+<li>Name der Regel. Der Name der Regel ist erforderlich. Lege einen sinnvollen Namen fest, um die Regel später wiederzuerkennen.</li>
+<li>Regelbeschreibung. Optionale erweiterte Gruppenbeschreibung.</li>
+<li>Gruppengröße. Die maximale Anzahl von Bogenschützen in einer Gruppe.</li>
+<li>Geschlecht. Geschlecht des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
+<li>Alter. Altersklasse des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
+<li>Bogen. Bogenart des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
+</ul>
+
+Die Auswahl für Geschlecht, Alter und Bogen bestimmt, welche Bogenschützen bei der automatischen Gruppeneinteilung in eine Gruppe aufgenommen werden können. Die nach einer Regel erstellten Gruppen enthalten nur Bogenschützen mit diesen Eigenschaften.
