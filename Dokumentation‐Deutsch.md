@@ -150,9 +150,27 @@ Die App wird mit einer eingebauten Regel für eine zufällige automatische Grupp
 
 Verwalten Sie Bogenschützengruppen über den Wettbewerb Bildschirm. Gehen Sie zum Startbildschirm und klicken Sie auf den Namen des Wettbewerbs auf der linken Seite, um den Bildschirm zu öffnen. Klicke dann auf Gruppen 'Bearbeiten'.
 
-#### Gruppen von der Zuweisung ausschließen
+#### Gruppen-Nummern von der Zuweisung ausschließen
 
-Die App ermöglicht es, Gruppen von der Schützenzuordnung auszuschließen.
+Die App erlaubt es Gruppen-Nummern von der Schützenzuordnung auszuschließen.
+
+Diese Funktion ist nützlich, wenn die Gruppennummern den Stationsnummern in einer Runde entsprechen, d.h. die Gruppennummer identifiziert die Station, an der eine Bogenschützengruppe die Runde beginnt. Dieser Ansatz wird häufig bei 3D-Bogenturnieren verwendet.
+
+Der Ausschluss von Gruppennummern ermöglicht es, einige Stationen beim Start der Runde frei zu lassen.
+
+Um Gruppen auszuschliessen klicke auf dem Startbildschirm und klicke auf den Wettbewerbsnamen auf der linken Seite. Klicke
+dann auf Gruppen 'Bearbeiten'.
+
+Beispiel:
+
+Nehmen wir an, es gibt 25 Stationen in einer Runde und 20 Gruppen von Bogenschützen. Du möchtest nicht, dass Gruppen an den Stationen 13, 14 und 15 die Runde beginnen.
+
+<ul>
+<li>Stelle sicher, dass noch keine Gruppen vorhanden sind. Die Funktion ist deaktiviert, wenn Gruppen vorhanden sind.</li>
+<li>Klicke auf die Schaltfläche, die eine nummerierte, durchgestrichene Liste anzeigt.</li>
+<li>Wähle die Gruppennummern 13, 14 und 15 aus.</li>
+<li>Klicke auf „Fertig“, um die Auswahl zu speichern.</li>
+</ul>
 
 
 
