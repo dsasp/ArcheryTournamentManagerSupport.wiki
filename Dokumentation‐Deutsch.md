@@ -1,7 +1,25 @@
 # Bogensport Turnier Manager
 
-Die deutsche Online Dokumentation wir gerade erst erstellt.
+Die deutsche Online Dokumentation wir gerade erst erstellt, d.h. ist noch nicht vollständig.
 
 [Hier geht es zur englischen Dokumentation](https://github.com/dsasp/ArcheryTournamentManagerSupport/wiki/Documentation%E2%80%90English)
 
+
+Eine Anwendung zur Verwaltung von Bogensport Turnieren
+
+## Funktionen
+<ul>
+<li>Verwaltet Bogenturniere jeder Größe. Verwenden die App, um Deine Vereinsmeisterschaften mit nur wenigen Bogenschützen zu verwalten oder verwalte ein mehrtägiges Turnier mit mehreren Wettbewerben an jedem Tag.</li>
+<li>Definiere Turniertage und die an jedem Tag stattfindenden Wettbewerbe.</li>
+<li>Verwalten Turnieranmeldungen. Gib Anmeldungen einzeln ein und importiere Anmeldungen aus einer CSV-Datei.</li>
+<li>Konfiguriere Bogenarten und Altersgruppen für das Turnier oder verwenden die vordefinierten Werte.</li>
+<li>Gruppenverwaltung. Ordne angemeldete Bogenschützen manuell Gruppen zu oder verwenden die automatische, regelbasierte Zuordnung von Bogenschützen zu Gruppen. Die Regel(n) für die automatische Gruppenzuordnung können einfach in der App definiert werden.</li>
+<li>Konfiguriere die Turnierauswertung. Du legst fest, welche Bogenschützen gemeinsam gewertet werden. Die Regeln dafür können einfach in der App definiert werden.</li>
+</li>Team-Unterstützung. Definiere Mannschaften und zeige die Mannschaftsergebnisse an.</li>
+<li>Tie-Break-Unterstützung. Konfiguriere Regeln für den Fall, dass die Bogenschützen die gleiche Anzahl von Punkten erzielt haben.</li>
+<li>Ergebnisse sind für jeden Wettbewerb und als Gesamtergebnis des Turniers verfügbar.</li>
+<li>Drucken und PDF-Export von Anmeldungen, Bogenschützengruppen und Ergebnissen.</li>
+<li>Archiviere Turniere mit den zugehörigen Einstellungen und stelle diese bei Bedarf aus dem Archiv wieder her.</li>
+<li>Die App läuft auf MacOS-Geräten ab MacOS 13.5.</li>
+</ul>
 
