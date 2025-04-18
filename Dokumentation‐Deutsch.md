@@ -434,3 +434,25 @@ Diese Funktion erlaubt es, das Ergebnis eines bereits abgeschlossenen Wettbewerb
 Wenn Du das Häkchen bei „Gruppeneinteilung nach Punktzahl“ setzt, erhälst Du eine Liste von Wettbewerben, aus der Du auswählen kannst. Es werden nur Wettbewerbe mit einem Datum vor dem Datum des aktuellen Wettbewerbs angezeigt.
 
 Wähle den gewünschten Wettbewerb aus und starte dann die automatische Gruppenzuordnung. Die App wendet weiterhin die ausgewählte(n) Gruppierungsregel(n) an, führt aber auch eine Gruppenzuordnung auf der Grundlage der im zuvor ausgewählten Wettbewerb erzielten Punkte durch. Bogenschützen, die der Regel entsprechen, werden nach erzielten Punkten in absteigender Reihenfolge in Gruppen eingeteilt, d.h. die Bogenschützen mit der höchsten Punktzahl werden in einer Gruppe zusammengefasst.
+
+
+### Punkte Gleichstand / Tie-Break Kriterien
+
+Es kann vorkommen, dass mehrere Bogenschützen die gleiche Punktzahl erreichen. Die App unterstützt zwei Kriterien (Tie-Break Kriterien), um zu definieren, wie mit solchen Szenarien umgegangen werden soll.
+
+Ein Tie-Break Kriterium ist eine positive Zahl. Es liegt an Dir zu definieren, was diese Zahl bedeutet (z.B. Anzahl der Fehlschüsse, Anzahl der Schüsse mit höchstmöglicher Punktzahl, usw.), und Du musst sicherstellen, dass der Wert irgendwie für jeden Bogenschützen während eines Wettkampfs erfasst wird. 
+
+Die Werte für die Kriterien werden auf dem Wertungsbildschirm zusammen mit den erzielten Punkte eingegeben.
+
+Du kannst für jeden Tie-Break Kriterium einen Namen festlegen. Die Länge des Namens ist auf 6 Zeichen begrenzt. Der Name wird auf dem Wertungsbildschirm und in den Ergebnissen angezeigt.
+
+Du musst auch angeben, ob ein höherer Wert des Tie-Break Kriteriums besser ist (die Option ankreuzen) oder ob ein niedrigerer Wert besser ist (die Option nicht ankreuzen).
+
+### Papierformat
+
+Vergewissere Dich, dass das Papierformat dem in Deinem Drucker verwendeten entspricht. Der Parameter sollte automatisch auf der Grundlage Deiner Systemeinstellungen festgelegt werden, aber Du kannst ihn hier bei Bedarf ändern.
+
+### Veranstalter
+
+Gib einen optionalen Veranstaltername ein. Der Name wird auf gedruckten Dokumenten und anderen Bildschirmen der Anwendung angezeigt, wenn er angegeben wurde.
+
