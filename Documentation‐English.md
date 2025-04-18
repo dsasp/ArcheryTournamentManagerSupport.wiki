@@ -507,12 +507,14 @@ Assume you want to get groups including female archers with age group 'Adults' a
 
 <ul>
 <li>Go to the settings screen.</li>
-<li>Click on the plus sign under Grouping Rules.</li>
+<li>Click on the plus sign under Grouping Rules. A new, undefined rule is created.</li>
+<li>Click on the new rule to edit. </li>
 <li>Enter a rule name, e.g. 'Women - Adults, TR & LB'.</li>
 <li>Select 'female' as gender.</li>
 <li>Select 'Adults' as age.</li>
 <li>Select 'TR' and 'LB' as bow style.</li>
-<li>Click 'Done' to save the rule and close the settings screen.</li>
+<li>Click 'Done' to save the rule.</li>
+<li>Click 'Done' again to close the settings screen.</li>
 </ul>
 
 <p>
