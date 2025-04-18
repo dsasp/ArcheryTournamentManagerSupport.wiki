@@ -2,7 +2,7 @@
 
 Die deutsche Online Dokumentation wir gerade erst erstellt, d.h. ist noch nicht vollständig.
 
-[Hier geht es zur englischen Dokumentation](https://github.com/dsasp/ArcheryTournamentManagerSupport/wiki/Documentation%E2%80%90English)
+[Hier geht es zur fertigen englischen Dokumentation](https://github.com/dsasp/ArcheryTournamentManagerSupport/wiki/Documentation%E2%80%90English)
 
 
 Eine Anwendung zur Verwaltung von Bogensport Turnieren
