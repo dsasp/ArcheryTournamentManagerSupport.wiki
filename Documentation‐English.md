@@ -115,7 +115,7 @@ You must configure values for age and bow used in the csv file before you can im
 <li>Click on the import icon to import data shown.</li>
 </ol>
 
-Note 1): The value for Gender in the csv file can be any of 'male', 'men', 'gentlemen', 'female', 'ladies', 'women' or 'diverse'. The value can be uppercase, lowercase or mixed case.
+Note 1): The value for Gender in the csv file can be any of 'm', 'male', 'men', 'gentlemen', 'f', 'female', 'ladies', 'women' or 'd' or 'diverse'. The value can be uppercase, lowercase or mixed case.
 
 
 ### Teams
