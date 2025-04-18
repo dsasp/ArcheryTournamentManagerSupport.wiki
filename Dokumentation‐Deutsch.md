@@ -86,12 +86,12 @@ Auf dem Importbildschirm werden einige wichtige Informationen über das Format d
 <li>Stelle sicher, dass die Datei das erforderliche Format hat.</li>
 <li>Stelle sicher, dass die Datei die Erweiterung „.csv“ hat.</li>
 <li>Wähle das in der Datei verwendete Trennzeichen (Komma oder Semikolon).</li>
-<li>Markiere „Datei hat Kopfzeile“, wenn die erste Zeile der Datei eine Kopfzeile ist. Lasse die Option unmarkiert, wenn die Datei keine Kopfzeile hat.</li>
+<li>Markiere „Datei enthält eine Kopfzeile“, wenn die erste Zeile der Datei eine Kopfzeile ist. Lasse die Option unmarkiert, wenn die Datei keine Kopfzeile enthält.</li>
 <li>Klicke auf das Ordnersymbol, um die Importdatei auszuwählen. Der Dialog zeigt nur '.csv'-Dateien an.
 Wähle die richtige Datei aus und klicke auf Öffnen.</li>
-<li>Überprüfe die angezeigten Informationen. Wenn die Anwendung die Datei lesen konnte, zeigt sie eine Liste der aus der Datei gelesenen Bogenschützen an. Jede Zeile enthält den Namen des Bogenschützen und Spalten für Geschlecht 1), Alter und Bogen. Ein grünes Häkchen bedeutet, dass der Wert in Ordnung ist. Ein rotes X bedeutet, dass der Wert unbekannt ist. Dies liegt in der Regel daran, dass die Werte für „Alter“ oder „Bogen“ noch nicht in den Einstellungen konfiguriert sind. Du musst alle in der csv-Datei verwendeten Werte für Alter und Bogen vor dem Import in den Einstellungen konfigurieren.</li>
+<li>Überprüfe die angezeigten Informationen. Wenn die Anwendung die Datei lesen konnte, zeigt sie eine Liste der aus der Datei gelesenen Bogenschützen an. Jede Zeile enthält den Namen des Bogenschützen und Spalten für Geschlecht 1), Altersklasse und Bogen. Ein grünes Häkchen bedeutet, dass der Wert in Ordnung ist. Ein rotes X bedeutet, dass der Wert unbekannt ist. Dies liegt in der Regel daran, dass die Werte für „Altersklasse“ oder „Bogen“ noch nicht in den Einstellungen konfiguriert wurden. Du musst alle in der csv-Datei verwendeten Werte für Altersklasse und Bogen vor dem Import in den Einstellungen konfigurieren.</li>
 <li>Klicken Sie auf das Import-Symbol, um die angezeigten Daten zu importieren.</li>
 </ol>
 <p>
-Anmerkung 1): Der Wert für Geschlecht in der csv-Datei kann einer der folgenden sein: „männlich“, „Männer“, „Herren“, „weiblich“, „Damen“, „Frauen“ oder „diverse“. Der Wert kann in Großbuchstaben, Kleinbuchstaben oder gemischter Schreibweise angegeben werden.
->/p>
+Anmerkung 1): Folgende Werte für Geschlecht sind in der csv-Datei möglich: „m", „männlich“, „Männer“, „Herren“, „w“, „weiblich“, „Damen“, „Frauen“ oder „d“ und „diverse“. Der Wert kann in Großbuchstaben, Kleinbuchstaben oder gemischter Schreibweise angegeben werden.
+</p>
