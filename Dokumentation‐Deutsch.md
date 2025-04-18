@@ -171,5 +171,19 @@ Nehmen wir an, es gibt 25 Stationen in einer Runde und 20 Gruppen von Bogenschü
 <li>Klicke auf „Fertig“, um die Auswahl zu speichern.</li>
 </ul>
 
+#### Wertung/Punkte 
 
+Die Wertung eines Bogenschützen besteht aus drei Komponenten.
+
+<ul>
+<li>erzielte Punktzahl</li>
+<li>Tie-Break Kriterium 1</li>
+<li>Tie-Break Kriterium 2</li>
+</ul>
+
+Die Tie-Break-Kriterien werden für die Plazierung verwendet, wenn zwei oder mehr Bogenschützen die gleiche Anzahl an Punkten erzielt haben. Du kannst die Tie-Break-Kriterien in den Einstellungen konfigurieren.
+
+Nach dem Schießen sammelst Du die Wertungsblätter ein und gibst die erzielten Punkte und die Werte der Tie-Break-Kriterien auf dem Wertungsbildschirm ein.
+
+Gehe zum Startbildschirm und klicke auf den Namen des Wettbewerbs auf der linken Seite. Klicke dann auf Wertungen "Bearbeiten“.
 
