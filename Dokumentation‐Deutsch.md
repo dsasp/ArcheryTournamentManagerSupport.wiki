@@ -296,3 +296,27 @@ Ergebniskategorien legen fest, wie die Auswertung erfolgt. Die Kategorien bestim
 Die App verfügt über eine integrierte Ergebniskategorie namens „Alle zusammen“. In dieser Kategorie werden alle Bogenschützen zusammen gewertet, d.h. alle Bogenschützen, unabhängig von Geschlecht, Alter oder Bogenart, werden in der gleichen Ergebniskategorie geführt. Dies ist wahrscheinlich nicht das, was Du willst, aber Du kannst in der App einfacht eigene Kategorien definieren.
 
 Wichtig: Bogenschützen werden nur dann im Ergebnis angezeigt, wenn es eine Kategorie gibt, die der App mitteilt, dass der Bogenschütze in das Ergebnis aufgenommen werden soll. Stelle sicher, dass Du Ergebniskategorien für alle Kombinationen von Geschlecht, Altersklasse und Bogenart definiert hast.
+
+### Erstellen von Ergebniskategorien
+
+Eine Ergebniskategorie hat die folgenden Eigenschaften
+
+<ul>
+<li>Name der Kategorie. Der Name ist erforderlich. Lege einen sinnvollen Namen fest, um die Kategorie später wiederzuerkennen. Der Name der Kategorie taucht auch im Ergebnis auf.</li>
+<li>Geschlecht. Geschlecht des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
+<li>Alter. Altersklasse des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
+<li>Bogen. Bogenart des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
+</ul>
+
+Deine Wahl für Geschlecht, Altersklasse und Bogenart bestimmt, welche Bogenschützen zusammen gewertet werden.
+
+Hinweis: Die Ergebniskategorien entsprechen sehr oft den Regel für die automatische Gruppeneinteilung (siehe unten), d.h. Du hast eine Reihe von Ergebniskategorien und eine Reihe von Regel für die Gruppeneinteilung, die ähnliche Kriterien für Geschlecht, Altersklasse und Bogenart verwenden. Wenn Du entsprechende Kategorien und Regeln verwendest, werden Bogenschützen, die zusammen schießen, auch in dieselbe Ergebniskategorie eingeordnet.
+
+#### Reihenfolge der Ergebniskategorien
+
+Sobald Du Deine Ergebniskategorien definiert hast, solltest Du sie neu anordnen. Die Reihenfolge bestimmt, wo die entsprechende Kategorie in einem Ergebnis erscheint. Die Kategorie, die oben steht, ist die erste Kategorie im Ergebnis.
+
+Du kannst die Kategorien, die Du in ein Ergebnis aufnehmen möchten, auf dem Ergebnisbildschirm auswählen. Am oberen Rand des Ergebnisbildschirms findest Du „Ergebniskategorien“. Klicke darauf und markieren die Kategorien, die Du in das Ergebnis aufnehmen möchtest.
+
+#### Beispiel für eine Ergebniskategorie
+
