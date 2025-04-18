@@ -111,7 +111,7 @@ Verwalte Turniertage vom Startbildschirm aus. Klicken auf der linken Seite auf �
 
 ### Wettbewerbe
 
-Ein Wettbewerb ist die Einheit, mit der Du die meiste Zeit arbeiten wirst, wenn Du die die App verwendest.
+Der Wettbewerb ist die Einheit mit der Du die meiste Zeit arbeiten wirst wenn Du die die App verwendest.
 
 Der Wettbewerb-Bildschirm ermöglicht die Verwaltung der Teilnehmern, die Verwaltung der Bogenschützen-Gruppen, die Eingabe der erzielten Punkte und die Anzeige des Wettbewerbsergebnisses.
 
