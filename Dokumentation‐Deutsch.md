@@ -292,7 +292,8 @@ Die in einem Turnier verwendeten Altersklassen. Bogenschützen werden genau eine
 
 Die App enthält einer Reihe von vordefinierten Altersklassen. Du kannst diese vordefinierten Altersklassen verwenden, oder Du erstellst eigene Altersklassen. Die vordefinierten Altersklassen kannst Du löschen wenn Du sie nicht verwendest.
 
-Der Name einer Altersklasse ist auf 12 Zeichen begrenzt. Der Name muss eindeutig sein.
+Der Name einer Altersklasse ist auf 12 Zeichen begrenzt. Der Name muss eindeutig sein, dabei wird Gross-/Kleinschreibung
+berücksichtigt.
 
 Hinweis: Wenn Du Anmeldungen aus einer CSV-Datei importieren möchtest, musst Du sicherstellen, dass die Werte für die Altersklassen in der csv-Datei in den Einstellungen definiert werden bevor Du den Import startest. Achte dabei auf 
 Gross- und Kleinschreibung. Die in den Einstellungen definierte Altersklasse muss genau dem Wert in der Datei entsprechen.
@@ -310,7 +311,7 @@ Wichtig: Bogenschützen werden nur dann im Ergebnis angezeigt, wenn es eine Kate
 Eine Ergebniskategorie hat die folgenden Eigenschaften
 
 <ul>
-<li>Name der Kategorie. Der Name ist erforderlich. Lege einen sinnvollen Namen fest, um die Kategorie später wiederzuerkennen. Der Name der Kategorie taucht auch im Ergebnis auf.</li>
+<li>Name. Der Kategorie Name ist erforderlich. Lege einen sinnvollen Namen fest um die Kategorie später wiederzuerkennen. Der Name der Kategorie taucht als Überschrift auch im Ergebnis auf.</li>
 <li>Geschlecht. Geschlecht des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
 <li>Alter. Altersklasse des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
 <li>Bogen. Bogenart des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
@@ -318,18 +319,18 @@ Eine Ergebniskategorie hat die folgenden Eigenschaften
 
 Deine Wahl für Geschlecht, Alter und Bogenart bestimmt, welche Bogenschützen zusammen gewertet werden.
 
-Hinweis: Die Ergebniskategorien entsprechen sehr oft den Regel für die automatische Gruppeneinteilung (siehe unten), d.h. Du hast eine Reihe von Ergebniskategorien und eine Reihe von Regel für die Gruppeneinteilung, die ähnliche Kriterien für Geschlecht, Altersklasse und Bogenart verwenden. Wenn Du entsprechende Kategorien und Regeln verwendest, werden Bogenschützen, die zusammen schießen, auch in dieselbe Ergebniskategorie eingeordnet.
+Hinweis: Die Ergebniskategorien entsprechen oft den Regel für die automatische Gruppeneinteilung (siehe unten), d.h. Du hast eine Reihe von Ergebniskategorien und eine Reihe von Regel für die Gruppeneinteilung mit ähnliche Kriterien für Geschlecht, Altersklasse und Bogenart. Wenn Du passende Kategorien und Regeln verwendest, werden Bogenschützen, die zusammen schießen, auch später in dieselbe Ergebniskategorie eingeordnet.
 
 #### Reihenfolge der Ergebniskategorien
 
-Sobald Du Deine Ergebniskategorien definiert hast, solltest Du sie neu anordnen. Die Reihenfolge bestimmt, wo die entsprechende Kategorie in einem Ergebnis erscheint. Die Kategorie, die oben steht, ist die erste Kategorie im Ergebnis.
+Sobald Du Deine Ergebniskategorien definiert hast, solltest Du sie passend anordnen. Die Reihenfolge bestimmt, wo die entsprechende Kategorie in einem Ergebnis erscheint. Die Kategorie, die oben steht, ist die erste Kategorie im Ergebnis.
 
 Du kannst die Kategorien, die Du in ein Ergebnis aufnehmen möchten, auf dem Ergebnisbildschirm auswählen. Am oberen Rand des Ergebnisbildschirms findest Du „Ergebniskategorien“. Klicke darauf und markieren die Kategorien, die Du in das Ergebnis aufnehmen möchtest.
 
 #### Beispiel für eine Ergebniskategorie
 
 In diesem Beispiel wird davon ausgegangen, dass die Altersgruppen „Erwachsene“, „Senioren“ und die Bogenart „BHR“ existieren.
-Nehmen wir an, Du möchtest alle männlichen Bogenschützen in den Altersgruppen „Erwachsene“ und „Senioren“ mit dem Bogentyp „BHR“ zusammen bewerten.
+Nehmen wir an, Du möchtest alle männlichen Bogenschützen in den Altersklassen „Erwachsene“ und „Senioren“ mit dem Bogentyp „BHR“ zusammen bewerten.
 
 <ul>
 <li>Rufen den Einstellungsbildschirm auf.</li>
@@ -350,16 +351,16 @@ Gehe zum Ergebnisbildschirm und klicke oben auf „Ergebnis Kategorien“. Du si
 
 Wenn Du feststellst, dass einige Bogenschützen nicht im Ergebnis enthalten sind, musst Du die Bogenarten und Altersklassen dieser Bogenschützen überprüfen und sicherstellen, dass es eine Ergebniskategorie gibt, die diese abdeckt.
 
-Bogenschützen werden nur dann im Ergebnis angezeigt, wenn es eine Ergebniskategorie gibt, die die App anweist, den Bogenschützen in das Ergebnis aufzunehmen. Stelle sicher, dass Du Kategorien für alle Kombinationen von Geschlecht, Altersklasse und Bogenart definiert hast.
+Bogenschützen werden nur dann im Ergebnis angezeigt, wenn es eine entsprechende Ergebniskategorie gibt. Stelle sicher, dass Du Kategorien für alle Kombinationen von Geschlecht, Altersklasse und Bogenart definiert hast.
 
-Hinweis: Die App zeigt Informationen am unteren Rand des Ergebnisbildschirms an, wenn es Bogenschützen gibt, die für den Wettbewerb registriert wurden, aber nicht im Ergebnis enthalten sind.
+Hinweis: Die App zeigt ggfs. am unteren Rand des Ergebnisbildschirms an wenn es Bogenschützen gibt, die für den Wettbewerb angemeldet sind aber nicht im Ergebnis erscheinen.
 
 
 ### Regel für die automatische Gruppeneinteilung
 
-Die Gruppierungsregeln legen fest, wie Bogenschützen bei der automatischen Gruppenzuweisung der App den Gruppen zugewiesen werden.
+Die Gruppierungsregeln legen fest, wie Bogenschützen bei der automatischen Gruppeneinteilung den Gruppen zugewiesen werden.
 
-Du kannst die Gruppenzuweisung jederzeit manuell ändern, nachdem die automatische Gruppenzuweisung abgeschlossen ist. Du kannst auch zusätzliche Gruppen erstellen und Bogenschützen einer Gruppe zuweisen oder aus einer Gruppe entfernen.
+Du kannst die Gruppeneinteilung jederzeit manuell ändern nachdem die automatische Gruppenzuweisung abgeschlossen ist. Du kannst auch zusätzliche Gruppen erstellen und Bogenschützen einer Gruppe zuweisen oder aus einer Gruppe entfernen.
 
 Verwende 'Drag & Drop' um Bogenschützen zwischen Gruppen zu verschieben. Um die Reihenfolge der Bogenschützen innerhalb einer Gruppe zu ändern, klicke auf das Bearbeitungssymbol für die Gruppe und ziehen die Bogenschützen dann per 'Drag & Drop' in die gewünschte Position innerhalb der Gruppe.
 
