@@ -286,7 +286,7 @@ check the categories you want to include.</li>
 <li>Find archers in the result. Enter a search term in the search text field on the top right.</li>
 <li>Share the result</li>
 <li>Open the settings screen by clicking on the gearwheel icon. This is useful 
-in case you want to check or update evaluation rules.</li>
+in case you want to check or update result categories.</li>
 </ul>
 
 The overall result is available from the start screen.
