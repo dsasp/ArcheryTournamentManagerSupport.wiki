@@ -86,7 +86,7 @@ Auf dem Import-Bildschirm werden wichtige Informationen über das Format der csv
 <li>Markiere „Datei enthält eine Kopfzeile“ wenn die erste Zeile der Datei eine Kopfzeile ist.</li>
 <li>Klicke auf das Ordnersymbol um die Importdatei auszuwählen. Der Dialog zeigt nur '.csv'-Dateien an.
 Wähle die richtige Datei aus und klicke auf Öffnen.</li>
-<li>Überprüfe die angezeigten Informationen. Wenn die Anwendung die Datei lesen konnte, siehst Du eine Liste mit den aus der Datei gelesenen Bogenschützen an. Jede Zeile enthält den Namen des Bogenschützen und Spalten für Geschlecht 1), Altersklasse und Bogen. Ein grünes Häkchen bedeutet, dass der Wert in Ordnung ist. Ein rotes X bedeutet, dass der Wert unbekannt ist. Dies liegt in der Regel daran, dass die Werte für „Altersklasse“ oder „Bogen“ noch nicht in den Einstellungen konfiguriert wurden. Du musst alle in der csv-Datei verwendeten Werte für Altersklasse und Bogen vor dem Import in den Einstellungen konfigurieren.</li>
+<li>Überprüfe die angezeigten Informationen. Wenn die Anwendung die Datei lesen konnte, siehst Du eine Liste mit den aus der Datei gelesenen Bogenschützen. Jede Zeile enthält den Namen des Bogenschützen und Spalten für Geschlecht 1), Altersklasse und Bogen. Ein grünes Häkchen bedeutet, dass der Wert in Ordnung ist. Ein rotes X bedeutet, dass der Wert unbekannt ist. Dies liegt in der Regel daran, dass die Werte für „Altersklasse“ oder „Bogen“ noch nicht in den Einstellungen konfiguriert wurden. Du musst alle in der csv-Datei verwendeten Werte für Altersklasse und Bogen vor dem Import in den Einstellungen konfigurieren.</li>
 <li>Klicken Sie auf das Import-Symbol, um die angezeigten Daten zu importieren.</li>
 </ol>
 <p>
