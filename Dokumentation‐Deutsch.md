@@ -78,7 +78,7 @@ Sobald Anmeldungen vorhanden sind, ignoriert die Anwendung die Startnummern in d
 
 Du kannst Anmeldungen aus einer csv-Datei importieren. Die Import-Funktion ist auf dem Anmeldungen-Bildschirm verfügbar. Klicke auf das Import-Symbol, um den Import-Bildschirm zu öffnen.
 
-Auf dem Importbildschirm werden einige wichtige Informationen über das Format der csv-Datei angezeigt. Lesen Sie die Informationen sorgfältig durch und stellen Sie sicher, dass Ihre Datei den Formatvorgaben entspricht.
+Auf dem Importbildschirm werden wichtige Informationen über das Format der csv-Datei angezeigt. Lies die Informationen sorgfältig durch und stelle sicher, dass Deine Datei den Formatvorgaben entspricht.
 
 #### Schritte zum Importieren von Anmeldungen
 
