@@ -23,3 +23,19 @@ Eine Anwendung zur Verwaltung von Bogensport Turnieren
 <li>Die App läuft auf MacOS-Geräten ab MacOS 13.5.</li>
 </ul>
 
+## App Versionen
+
+Es gibt zwei Versionen der Anwendung. Die kostenlose, eingeschränkte Version und die Pro Version.
+
+Die kostenlose Version der App ermöglicht es Dir die App vor dem Kauf auszuprobieren. Wenn Du die App aus dem App Store herunterlädst und installierst hast Du die kostenlose Version. 
+Die kostenlose Version hat die folgenden Einschränkungen:
+
+<ul>
+<li>Die Anzahl der Bogenschützen ist auf 50 begrenzt.</li>
+<li>Die Archiv-Funktion ist nicht verfügbar.</li>
+</ul>
+
+### Pro Version kaufen
+
+Du kannst die Pro-Version über einen In-App-Kauf erwerben. Lade die App aus dem App Store herunter und installiere sie. Prüfe ob die App Deine Anforderungen erfüllt, und klicke dann auf dem Startbildschirm auf „Pro-Version kaufen“.
+
