@@ -22,20 +22,24 @@ The rules for this can be easily defined in the app.</li>
 <li>App runs on MacOS devices.</li>
 </ul>
 
+
+
 ## App Versions
 
-There are two versions of the application. The free, limited version and the Pro version. 
+There are two versions of the application. The free, limited version and the Pro version.
 
+The free version of the app allows you to try out the app before you buy it. 
 When you download and install the app from the App Store, you always get the free version. 
-
-You can get the Pro version by making an 'in-app purchase'. Click 'Buy Pro Version' on the start screen.
-
-The free version of the app allows you to try out the app before you buy it.
-<br>The free version has the following limitations 
+The free version has the the following limitations: 
 <ul>
 <li>the supported number of archers is limited to 50</li>
 <li>the archive feature is disabled</li>
-</ul>
+</ul> 
+
+### Buy Pro Version
+
+You can buy the Pro version via 'in-app purchase'. Download and install the app from the App Store.
+Check if it does what you need, then click 'Buy Pro Version' on the start screen.
 
 
 ## Tournament
