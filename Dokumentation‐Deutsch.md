@@ -132,4 +132,4 @@ Der Bildschirm zur Verwaltung der Teilnehmer zeigt die Liste der für das Turnie
 
 Wähle die Bogenschützen, die Du zum Wettbewerb hinzufügen möchtest, indem Du auf den Namen klickst. Halte die Befehlstaste gedrückt und klicke auf mehrere Namen, um mehrere Bogenschützen auszuwählen. Klicke auf das Personensymbol mit dem „+“-Zeichen, um die Auswahl zum Wettbewerb hinzuzufügen. Klicke auf das Personensymbol mit dem „-“-Zeichen, um ausgewählte Schützen aus dem Wettbewerb zu entfernen. Klicke auf „Fertig“, um den Bildschirm zu schließen.
 
-Verwende die Suchoption, um bestimmte Schützen zu finden. Gib einen Suchbegriff (z.B. Startnummer, Vorname, Nachname) in das Suchfeld ein. Klicke auf X, um die Suche zu löschen.
+Verwende die Suchoption, um bestimmte Schützen zu finden. Gib einen Suchbegriff (z.B. Startnummer, Vorname, Nachname) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen.
