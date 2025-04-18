@@ -133,3 +133,26 @@ Der Bildschirm zur Verwaltung der Teilnehmer zeigt die Liste der für das Turnie
 Wähle die Bogenschützen, die Du zum Wettbewerb hinzufügen möchtest, indem Du auf den Namen klickst. Halte die Befehlstaste gedrückt und klicke auf mehrere Namen, um mehrere Bogenschützen auszuwählen. Klicke auf das Personensymbol mit dem „+“-Zeichen, um die Auswahl zum Wettbewerb hinzuzufügen. Klicke auf das Personensymbol mit dem „-“-Zeichen, um ausgewählte Schützen aus dem Wettbewerb zu entfernen. Klicke auf „Fertig“, um den Bildschirm zu schließen.
 
 Verwende die Suchoption, um bestimmte Schützen zu finden. Gib einen Suchbegriff (z.B. Startnummer, Vorname, Nachname) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen.
+
+#### Gruppen 
+
+Bogenschützen, die an einem Wettbewerb teilnehmen, werden in Gruppen organisiert.
+
+Die Gruppenzuweisung kann manuell erfolgen oder Du kannst eine automatische, regelbasierte Gruppenzuweisung durchführen. Du kannst auch eine Kombination aus beidem verwenden. Bitte beachte, dass Du die automatische Gruppenzuweisung ausführen musst, bevor Du manuell Gruppen erstellst. Die automatische Gruppenzuweisung ist nur verfügbar, wenn keine Gruppen vorhanden sind.
+
+Du kannst Bogenschützen per 'Drag & Drop' zwischen Gruppen verschieben. Die Liste auf der rechten Seite des Gruppen Bildschirms zeigt alle Schützen die in keiner Gruppe sind. Verwende 'Drag & Drop' um Bogenschützen aus der Liste in eine Gruppe zu verschieben.
+
+Die Anzahl der Bogenschützen in einer Gruppe wird beim manuellen Verschieben von Bogenschützen in eine Gruppe nicht überprüft. Es liegt an Dir sicherzustellen, dass die Anzahl der Schützen in einer Gruppe in Ordnung ist. Die aktuelle Anzahl der Bogenschützen in der Gruppe wird rechts neben dem Gruppennamen angezeigt.
+
+Du kannst Gruppen entfernen, wenn die Gruppe leer ist.
+
+Die App wird mit einer eingebauten Regel für eine zufällige automatische Gruppenzuweisung geliefert. Dies ist wahrscheinlich nicht das, was Du benötigst, aber Du kannst in der APP ganz einfach Deine Regeln für die automatische Zuweisung von Schützen zu Gruppen definieren.
+
+Verwalten Sie Bogenschützengruppen über den Wettbewerb Bildschirm. Gehen Sie zum Startbildschirm und klicken Sie auf den Namen des Wettbewerbs auf der linken Seite, um den Bildschirm zu öffnen. Klicke dann auf Gruppen 'Bearbeiten'.
+
+#### Gruppen von der Zuweisung ausschließen
+
+Die App ermöglicht es, Gruppen von der Schützenzuordnung auszuschließen.
+
+
+
