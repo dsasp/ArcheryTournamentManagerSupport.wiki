@@ -360,7 +360,7 @@ Bow style name is limited to 8 characters in length and must be all uppercase. T
 automatically convert mixed / lowercase input to uppercase.
 
 <p>
-<b>Note:</b> if you plan to import registrations from a csv file you must ensure
+Note: if you plan to import registrations from a csv file you must ensure
 values for bow style in the csv file are defined in settings before starting the import.
 </p>
 
@@ -378,7 +378,7 @@ Age group name is limited to 12 characters. The name must be unique.
 <p>
 Note: if you plan to import registrations from a csv file you must ensure
 values for age group in the csv file are defined in settings before starting the import.
-Please note that values ares case-sensitive. 
+Please note that values are case-sensitive. 
 The age group defined in the settings must correspond exactly to the value in the file.
 </p>
 
