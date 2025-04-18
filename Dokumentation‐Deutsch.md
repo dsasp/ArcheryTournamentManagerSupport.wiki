@@ -52,3 +52,28 @@ Verwalte das aktive Turnier vom Startbildschirm aus.
 Auf der rechten Seite des Startbildschirms werden die Daten des aktiven Turniers angezeigt. Der Navigationsbereich auf der linken Seite bietet direkten Zugriff auf Elemente des aktiven Turniers und andere Funktionen.
 Klicke auf der linken Seite auf „Turnier“, um die grundlegenden Turniereinstellungen zu definieren und die Turniertage und Wettbewerbe an jedem Tag zu verwalten.
 
+### Anmeldungen
+
+Bogenschützen müssen für das Turnier angemeldet werden. Erst danach kannst Du sie als Teilnehmer an Wettbewerben eintragen oder zu Mannschaften hinzufügen. Während des Anmeldeprozesses werden der Name des Bogenschützen, sein Geschlecht, seine Altersgruppe, seine Bogenart und optional Informationen über seinen Verein erfasst.
+
+Du kannst Bogenschützen einzeln anmelden oder Anmeldungen aus einer CSV-Datei (durch Komma getrennte Werte) importieren. Du kannst auch eine Kombination aus beidem verwenden.
+
+Die zu importierende CSV-Datei muss ein bestimmtes Format haben. Bitte prüfe die Informationen, die auf dem Importbildschirm angezeigt werden, um Einzelheiten zu erfahren.
+
+Sie können Bogenschützen bei Bedarf auch wieder vom Turnier abmelden. Dadurch wird der/die Schütze(n) aus der Liste der angemeldeten Bogenschützen und aus allen Wettbewerben, Mannschaften und Ergebnissen entfernt.
+
+Anmeldungen werden vom Startbildschirm aus verwaltet. Klicken Sie auf der linken Seite auf 'Anmeldungen'.
+
+### Startnummer
+
+Jeder Bogenschütze erhält bei der Anmeldung eine eindeutige Startnummer.
+
+Die App weist die Startnummer automatisch zu wenn Bogenschützen einzeln registriert werden.
+
+Wenn Du Anmeldungen aus einer csv-Datei importierst, verwendet die App die Startnummer aus der csv-Datei nur dann, wenn die Startnummern in der csv-Datei eindeutig sind und zum Zeitpunkt des Imports noch keine Anmeldungen vorhanden sind.
+
+Sobald Anmeldungen vorhanden sind, ignoriert die Anwendung die Startnummern in der csv-Datei und weist automatisch neue Startnummern zu.
+
+### Importieren von Anmeldungen
+
+Du kannst Anmeldungen aus einer csv-Datei importieren. Die Import-Funktion ist auf dem Anmeldungen-Bildschirm verfügbar. Klicke auf das Import-Symbol, um den Import-Bildschirm zu öffnen.
