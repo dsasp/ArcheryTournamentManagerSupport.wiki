@@ -49,13 +49,15 @@ Klicke auf der linken Seite auf „Turnier“, um die grundlegenden Turniereinst
 
 ### Anmeldungen
 
-Bogenschützen müssen für das Turnier angemeldet werden. Erst danach kannst Du sie als Teilnehmer an Wettbewerben eintragen oder zu Mannschaften hinzufügen. Während des Anmeldeprozesses werden der Name des Bogenschützen, sein Geschlecht, seine Altersgruppe, seine Bogenart und optional Informationen über seinen Verein erfasst.
+Bogenschützen müssen zunächst in der App für das Turnier angemeldet werden. Erst danach kannst Du sie als Teilnehmer an Wettbewerben eintragen oder zu Mannschaften hinzufügen. 
 
-Du kannst Bogenschützen einzeln anmelden oder Anmeldungen aus einer CSV-Datei (durch Komma getrennte Werte) importieren. Du kannst auch eine Kombination aus beidem verwenden.
+Während des Anmeldeprozesses werden der Name, Geschlecht, Altersklasse, die verwendete Bogenart und optional Informationen über den Verein eines Bogenschützen erfasst.
 
-Die zu importierende CSV-Datei muss ein bestimmtes Format haben. Bitte prüfe die Informationen, die auf dem Importbildschirm angezeigt werden, um Einzelheiten zu erfahren.
+Du kannst Bogenschützen einzeln anmelden oder Anmeldungen aus einer CSV-Datei (durch Komma getrennte Werte) importieren. Du kannst auch eine Kombination aus beide Verfahren verwenden.
 
-Sie können Bogenschützen bei Bedarf auch wieder vom Turnier abmelden. Dadurch wird der/die Schütze(n) aus der Liste der angemeldeten Bogenschützen und aus allen Wettbewerben, Mannschaften und Ergebnissen entfernt.
+Die zu importierende CSV-Datei muss ein bestimmtes Format haben. Details zum Format findest Du auf dem Importbildschirm.
+
+Du kannst Bogenschützen bei Bedarf auch wieder vom Turnier abmelden. Dadurch wird der/die Schütze(n) aus der Liste der angemeldeten Bogenschützen und aus allen Wettbewerben, Mannschaften und Ergebnissen entfernt.
 
 Anmeldungen werden vom Startbildschirm aus verwaltet. Klicken Sie auf der linken Seite auf 'Anmeldungen'.
 
@@ -71,9 +73,9 @@ Sobald Anmeldungen vorhanden sind, ignoriert die Anwendung die Startnummern in d
 
 ### Importieren von Anmeldungen
 
-Du kannst Anmeldungen aus einer csv-Datei importieren. Die Import-Funktion ist auf dem Anmeldungen-Bildschirm verfügbar. Klicke auf das Import-Symbol, um den Import-Bildschirm zu öffnen.
+Du kannst Anmeldungen aus einer csv-Datei importieren. Die Import-Funktion ist auf dem Anmeldungen-Bildschirm verfügbar. Klicke dort auf das Import-Symbol, um den Import-Bildschirm zu öffnen.
 
-Auf dem Importbildschirm werden wichtige Informationen über das Format der csv-Datei angezeigt. Lies die Informationen sorgfältig durch und stelle sicher, dass Deine Datei den Formatvorgaben entspricht.
+Auf dem Import-Bildschirm werden wichtige Informationen über das Format der csv-Datei angezeigt. Lies die Informationen sorgfältig durch und stelle sicher, dass Deine Datei den Formatvorgaben entspricht.
 
 #### Schritte zum Importieren von Anmeldungen
 
@@ -81,10 +83,10 @@ Auf dem Importbildschirm werden wichtige Informationen über das Format der csv-
 <li>Stelle sicher, dass die Datei das erforderliche Format hat.</li>
 <li>Stelle sicher, dass die Datei die Erweiterung „.csv“ hat.</li>
 <li>Wähle das in der Datei verwendete Trennzeichen (Komma oder Semikolon).</li>
-<li>Markiere „Datei enthält eine Kopfzeile“, wenn die erste Zeile der Datei eine Kopfzeile ist. Lasse die Option unmarkiert, wenn die Datei keine Kopfzeile enthält.</li>
-<li>Klicke auf das Ordnersymbol, um die Importdatei auszuwählen. Der Dialog zeigt nur '.csv'-Dateien an.
+<li>Markiere „Datei enthält eine Kopfzeile“ wenn die erste Zeile der Datei eine Kopfzeile ist.</li>
+<li>Klicke auf das Ordnersymbol um die Importdatei auszuwählen. Der Dialog zeigt nur '.csv'-Dateien an.
 Wähle die richtige Datei aus und klicke auf Öffnen.</li>
-<li>Überprüfe die angezeigten Informationen. Wenn die Anwendung die Datei lesen konnte, zeigt sie eine Liste der aus der Datei gelesenen Bogenschützen an. Jede Zeile enthält den Namen des Bogenschützen und Spalten für Geschlecht 1), Altersklasse und Bogen. Ein grünes Häkchen bedeutet, dass der Wert in Ordnung ist. Ein rotes X bedeutet, dass der Wert unbekannt ist. Dies liegt in der Regel daran, dass die Werte für „Altersklasse“ oder „Bogen“ noch nicht in den Einstellungen konfiguriert wurden. Du musst alle in der csv-Datei verwendeten Werte für Altersklasse und Bogen vor dem Import in den Einstellungen konfigurieren.</li>
+<li>Überprüfe die angezeigten Informationen. Wenn die Anwendung die Datei lesen konnte, siehst Du eine Liste mit den aus der Datei gelesenen Bogenschützen an. Jede Zeile enthält den Namen des Bogenschützen und Spalten für Geschlecht 1), Altersklasse und Bogen. Ein grünes Häkchen bedeutet, dass der Wert in Ordnung ist. Ein rotes X bedeutet, dass der Wert unbekannt ist. Dies liegt in der Regel daran, dass die Werte für „Altersklasse“ oder „Bogen“ noch nicht in den Einstellungen konfiguriert wurden. Du musst alle in der csv-Datei verwendeten Werte für Altersklasse und Bogen vor dem Import in den Einstellungen konfigurieren.</li>
 <li>Klicken Sie auf das Import-Symbol, um die angezeigten Daten zu importieren.</li>
 </ol>
 <p>
