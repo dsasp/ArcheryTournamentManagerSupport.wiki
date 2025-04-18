@@ -48,7 +48,7 @@ Es gibt immer nur ein „aktives Turnier“. Das aktive Turnier ist das Turnier,
 
 Das aktive Turnier kann archiviert werden, und Du kannst das aktive Turnier aus dem Archiv, bei Bedarf, wiederherstellen. Archiveinträge enthalten die Turnierdaten und die zum Zeitpunkt der Archivierung gültigen Einstellungen.
 
-Auf der rechten Seite des Startbildschirms werden die Daten des aktiven Turniers angezeigt. Der Navigationsbereich auf der linken Seite bietet direkten Zugriff auf Element des aktiven Turniers und andere Funktionen.
-
-Verwalten das aktive Turnier vom Startbildschirm aus. Klicken auf der linken Seite auf „Turnier“, um die grundlegenden Turniereinstellungen zu definieren und die Turniertage und Wettbewerbe an jedem Tag zu verwalten.
+Verwalte das aktive Turnier vom Startbildschirm aus.
+Auf der rechten Seite des Startbildschirms werden die Daten des aktiven Turniers angezeigt. Der Navigationsbereich auf der linken Seite bietet direkten Zugriff auf Elemente des aktiven Turniers und andere Funktionen.
+Klicke auf der linken Seite auf „Turnier“, um die grundlegenden Turniereinstellungen zu definieren und die Turniertage und Wettbewerbe an jedem Tag zu verwalten.
 
