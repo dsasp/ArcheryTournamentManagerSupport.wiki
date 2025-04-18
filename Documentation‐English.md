@@ -29,7 +29,7 @@ The rules for this can be easily defined in the app.</li>
 There are two versions of the application. The free, limited version and the Pro version.
 
 The free version of the app allows you to try out the app before you buy it. 
-When you download and install the app from the App Store, you always get the free version. 
+When you download and install the app from the App Store you always get the free version. 
 The free version has the the following limitations: 
 <ul>
 <li>the supported number of archers is limited to 50</li>
