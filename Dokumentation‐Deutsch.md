@@ -93,5 +93,5 @@ Wähle die richtige Datei aus und klicke auf Öffnen.</li>
 <li>Klicken Sie auf das Import-Symbol, um die angezeigten Daten zu importieren.</li>
 </ol>
 <p>
-Anmerkung 1): Folgende Werte für Geschlecht sind in der csv-Datei möglich: „m", „männlich“, „Männer“, „Herren“, „w“, „weiblich“, „Damen“, „Frauen“ oder „d“ und „diverse“. Der Wert kann in Großbuchstaben, Kleinbuchstaben oder gemischter Schreibweise angegeben werden.
+Anmerkung 1): Folgende Werte für Geschlecht sind in der csv-Datei erlaubt: „m", „männlich“, „Männer“, „Herren“, „w“, „weiblich“, „Damen“, „Frauen“ oder „d“ bzw „diverse“. Der Wert kann in Großbuchstaben, Kleinbuchstaben oder gemischter Schreibweise angegeben werden.
 </p>
