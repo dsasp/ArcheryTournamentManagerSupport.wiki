@@ -144,7 +144,7 @@ Du kannst Bogenschützen per 'Drag & Drop' zwischen Gruppen verschieben. Die Lis
 
 Die Anzahl der Bogenschützen in einer Gruppe wird beim manuellen Verschieben von Bogenschützen in eine Gruppe nicht überprüft. Es liegt an Dir sicherzustellen, dass die Anzahl der Schützen in einer Gruppe in Ordnung ist. Die aktuelle Anzahl der Bogenschützen in der Gruppe wird rechts neben dem Gruppennamen angezeigt.
 
-Du kannst Gruppen entfernen, wenn die Gruppe leer ist.
+Du kannst Gruppen entfernen wenn die Gruppe leer ist.
 
 Die App wird mit einer eingebauten Regel für eine zufällige automatische Gruppenzuweisung geliefert. Dies ist wahrscheinlich nicht das, was Du benötigst, aber Du kannst in der APP ganz einfach Deine Regeln für die automatische Zuweisung von Schützen zu Gruppen definieren.
 
@@ -206,7 +206,7 @@ Wenn Du die Gruppennummer des Bogenschützen kennst kannst Du direkt zur Gruppe 
 
 Es gibt ein Ergebnis für jeden Wettbewerb und ein Gesamtergebnis, wenn das Turnier mehrere Wettbewerbe umfasst. Die Platzierung im Gesamtergebnis erfolgt auf der Grundlage der Summe der für jeden Bogenschützen erzielten Punkte.
 
-Jedes Ergebnis besteht aus einer Reihe von benutzerdefinierten Ergebniskategorien, z. B. „Senioren - männlich, BHR & TR“ oder „Frauen, LB & HB“. Die Ergebniskategorien werden in den Einstellungen definiert (siehe Abschnitt unten).
+Jedes Ergebnis besteht aus einer Reihe von benutzerdefinierten Ergebniskategorien, z.B. „Senioren - BHR & TR“ oder „Frauen - LB & HB“. Die Ergebniskategorien werden in den Einstellungen definiert (siehe Abschnitt unten).
 
 Du konfigurierst die Ergebniskategorien in den Einstellungen und wählst dann auf dem Ergebnisbildschirm die Kategorien aus, die Du tatsächlich in das Ergebnis aufnehmen möchtest. Das Ergebnis ist also dynamisch. Du wählst die Kategorien aus, die einbezogen werden sollen. Stelle sicher, dass Du Ergebniskategorien definierst, die alle Bogenschützen abdecken. Bogenschützen, die nicht unter eine Kategorie fallen, werden im Ergebnis nicht angezeigt.
 
@@ -308,7 +308,7 @@ Eine Ergebniskategorie hat die folgenden Eigenschaften
 <li>Bogen. Bogenart des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
 </ul>
 
-Deine Wahl für Geschlecht, Altersklasse und Bogenart bestimmt, welche Bogenschützen zusammen gewertet werden.
+Deine Wahl für Geschlecht, Alter und Bogenart bestimmt, welche Bogenschützen zusammen gewertet werden.
 
 Hinweis: Die Ergebniskategorien entsprechen sehr oft den Regel für die automatische Gruppeneinteilung (siehe unten), d.h. Du hast eine Reihe von Ergebniskategorien und eine Reihe von Regel für die Gruppeneinteilung, die ähnliche Kriterien für Geschlecht, Altersklasse und Bogenart verwenden. Wenn Du entsprechende Kategorien und Regeln verwendest, werden Bogenschützen, die zusammen schießen, auch in dieselbe Ergebniskategorie eingeordnet.
 
