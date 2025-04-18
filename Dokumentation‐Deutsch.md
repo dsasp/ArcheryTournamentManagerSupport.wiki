@@ -96,13 +96,13 @@ Wähle die richtige Datei aus und klicke auf Öffnen.</li>
 Anmerkung 1): Folgende Werte für Geschlecht sind in der csv-Datei erlaubt: „m", „männlich“, „Männer“, „Herren“, „w“, „weiblich“, „Damen“, „Frauen“ oder „d“ bzw „diverse“. Der Wert kann in Großbuchstaben, Kleinbuchstaben oder gemischter Schreibweise angegeben werden.
 </p>
 
-## Mannschaften
+### Mannschaften
 
 Du kannst Mannschaften erstellen und Bogenschützen zu diesen Mannschaften hinzufügen. Die Wettkampfergebnisse enthalten dann auch die Mannschaftsergebnisse. Das Mannschaftsergebnis ist die Summe der Ergebnisse der Teammitglieder. Ein Bogenschütze kann immer nur in einer Mannschaft sein. Die Teammitglieder können jedes Alter oder Geschlecht haben und jeden Bogentyp verwenden.
 
 Verwalten Mannschaften auf dem Startbildschirm. Klicke auf der linken Seite auf „Mannschaften“.
 
-## Turniertag
+### Turniertage
 
 Ein Turniertag hat ein Datum und umfasst einen oder mehrere Wettkämpfe, die an diesem Tag stattfinden.
 
