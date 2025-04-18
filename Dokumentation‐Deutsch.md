@@ -416,7 +416,21 @@ Stelle sicher, dass
 <li>Bogenart und Altersklasse durch eine Regel abgedeckt sind</li>
 </ul>
 
-#### Erweiterte Gruppierungsoptionen
+#### Erweiterte Einstellungen für Gruppeneinteilung
 
-Die folgenden Einstellungen für automatische Gruppeneinteilung sind unter Einstellungen nicht verfügbar.
+Die erweiterten Einstellungen für automatische Gruppeneinteilung sind nicht unter Einstellungen verfügbar.
 Du kannst sie auf dem Bildschirm auswählen, auf dem Du die automatische Gruppenzuweisung startest.
+
+Auffüllen von Gruppen
+
+Die automatische Gruppenzuweisung erstellt Gruppen, die nur Schützen mit ausgewählten Eigenschaften enthalten. Die letzte Gruppe, die durch eine Regel erstellt wird, kann weniger Bogenschützen enthalten als in der Gruppengröße der Regel angegeben, da es möglicherweise nicht genügend Bogenschützen mit passenden Eigenschaften gibt.
+
+Aktiviere das Kontrollkästchen „Gruppen automatisch auffüllen“, um das Hinzufügen von Bogenschützen mit beliebigen Bogenstilen zur letzten, unvollständigen Gruppe, die durch eine Regel erstellt wurde, zu ermöglichen. Es werden so lange Bogenschützen hinzugefügt, bis die in der Regel festgelegte Gruppengröße erreicht ist. Geschlecht und Alter des Bogenschützen müssen mit der Regel übereinstimmen, aber der Bogenstil kann beliebig sein.
+
+Gruppeneinteilung nach Punktzahl
+
+Diese Funktion erlaubt es, das Ergebnis eines bereits abgeschlossenen Wettbewerbs für die Gruppenzuordnung zu berücksichtigen. Um diese Funktion nutzen zu können, muss es mindestens einen weiteren Wettbewerb geben.
+
+Wenn Du das Häkchen bei „Gruppeneinteilung nach Punktzahl“ setzt, erhälst Du eine Liste von Wettbewerben, aus der Du auswählen kannst. Es werden nur Wettbewerbe mit einem Datum vor dem Datum des aktuellen Wettbewerbs angezeigt.
+
+Wähle den gewünschten Wettbewerb aus und starte dann die automatische Gruppenzuordnung. Die App wendet weiterhin die ausgewählte(n) Gruppierungsregel(n) an, führt aber auch eine Gruppenzuordnung auf der Grundlage der im zuvor ausgewählten Wettbewerb erzielten Punkte durch. Bogenschützen, die der Regel entsprechen, werden nach erzielten Punkten in absteigender Reihenfolge in Gruppen eingeteilt, d.h. die Bogenschützen mit der höchsten Punktzahl werden in einer Gruppe zusammengefasst.
