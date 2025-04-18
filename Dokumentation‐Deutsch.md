@@ -1,10 +1,5 @@
 # Bogensport Turnier Manager
 
-Die deutsche Online Dokumentation wir gerade erst erstellt, d.h. ist noch nicht vollständig.
-
-[Hier geht es zur fertigen englischen Dokumentation](https://github.com/dsasp/ArcheryTournamentManagerSupport/wiki/Documentation%E2%80%90English)
-
-
 Eine Anwendung zur Verwaltung von Bogensport Turnieren
 
 ## Funktionen
@@ -456,3 +451,14 @@ Vergewissere Dich, dass das Papierformat dem in Deinem Drucker verwendeten entsp
 
 Gib einen optionalen Veranstaltername ein. Der Name wird auf gedruckten Dokumenten und anderen Bildschirmen der Anwendung angezeigt, wenn er angegeben wurde.
 
+## Drucken
+
+Die App unterstützt das Drucken ausgewählter Daten wie Anmeldungen, Gruppen, Ergebnisse für einen Wettbewerb, und das Gesamtergebnis. Ein Druckersymbol wird angezeigt, wenn Informationen gedruckt werden können.
+
+Du kannst den Druckdialog verwenden, um Daten als PDF-Datei zu exportieren, anstatt sie zu drucken.
+
+Hinweis: Überprüfe vor dem Drucken das Papierformat in den Einstellungen. Stelle sicher, dass das Papierformat dem Ihres Druckers entspricht.
+
+## Informationen zum Datenschutz
+
+Alle Daten werden lokal auf dem Gerät gespeichert. Wenn Sie die App entfernen, werden alle Benutzerdaten gelöscht. Es findet keine automatische Übertragung von Daten auf andere Geräte statt. Die App kann offline genutzt werden, aber In-App-Käufe und der Zugriff auf die Dokumentation erfordern einen Internetzugang.
