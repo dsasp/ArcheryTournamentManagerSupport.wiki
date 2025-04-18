@@ -210,11 +210,11 @@ Jedes Ergebnis besteht aus einer Reihe von benutzerdefinierten Ergebniskategorie
 
 Du konfigurierst die Ergebniskategorien in den Einstellungen und wählst dann auf dem Ergebnisbildschirm die Kategorien aus, die Du tatsächlich in das Ergebnis aufnehmen möchtest. Das Ergebnis ist also dynamisch. Du wählst die Kategorien aus, die einbezogen werden sollen. Stelle sicher, dass Du Ergebniskategorien definierst, die alle Bogenschützen abdecken. Bogenschützen, die nicht unter eine Kategorie fallen, werden im Ergebnis nicht angezeigt.
 
-Du kannst das Wettkampfergebnis über den Bildschirm Wettkampfergebnis anzeigen. Gehe zum Startbildschirm und klicke auf den Namen des Wettbewerbs auf der linken Seite. Klicke dann auf Ergebnis Anzeigen.
+Um das Ergebnis eines Wettbewerb anzuzeigen klickst auf dem Startbildschirm auf den Namen des Wettbewerbs auf der linken Seite. Klicke dann auf Ergebnis Anzeigen.
 
 Auf dem Ergebnisbildschirm kannst Du
 <ul>
-<li>Die Kategorien auswählen die in das Ergebnis aufgenommen werden sollen. Klicke oben auf 'Ergebniskategorien' und markiere die Kategorien, die Du im Ergebnis sehen möchtest.</li>
+<li>Die Kategorien auswählen die in das Ergebnis aufgenommen werden sollen. Klicke oben auf 'Ergebnis Kategorien' und markiere alle Kategorien, die Du im Ergebnis sehen möchtest.</li>
 <li>Das Ergebnis anzeigen.</li>
 <li>Das Ergebnis drucken. Klicke auf das Druckersymbol.</li>
 <li>Das Ergebnis als PDF-Datei exportieren. Klicke auf das Druckersymbol und wähle im Druckdialog „Als PDF speichern“.</li>
