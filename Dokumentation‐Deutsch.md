@@ -396,3 +396,27 @@ Angenommen, Du möchtest Gruppen mit weiblichen Bogenschützen mit der Altersgru
 </ul>
 
 Die neue Regel erscheint nun auf dem Bildschirm, auf dem Du die automatische Zuordnung von Bogenschützen in Gruppen startest. Markieren die Regel, um sie anzuwenden, deaktivieren Sie sie, wenn Du sie nicht verwenden möchten.
+
+#### Reihenfolge der Gruppierungsregeln
+
+Sobald Du die Gruppierungsregeln definiert hasts, solltest Du sie neu anordnen. Die Reihenfolge der Regeln legt die Reihenfolge fest, in der die Regeln angewendet werden. Die Regel ganz oben wird zuerst angewendet. Das Anordnen kann in den Einstellungen oder unmittelbar vor dem Start der automatischen Gruppenzuweisung vorgenommen werden.
+
+Die App wendet die erste Gruppierungsregel auf alle Bogenschützen an, die an einem Wettbewerb teilnehmen. Sobald dies abgeschlossen ist, wird die nächste Regel auf die verbleibenden Bogenschützen angewandt. Dieser Vorgang wird so lange wiederholt, bis alle Bogenschützen, die einer Regel entsprechen, zugeordnet wurden.
+
+#### Bogenschützen, die keiner Gruppe zugeordnet sind
+
+Es ist möglich, dass nach Abschluss der automatischen Gruppenzuordnung nicht alle Bogenschützen einer der Gruppen zugeordnet wurden. Nicht zugewiesene Schützen erscheinen dann rechts unter „In keiner Gruppe“.
+
+Wenn dies der Fall ist, musst Du die Bogenarten und Altersklassen dieser Bogenschützen überprüfen.
+
+Stelle sicher, dass
+
+<ul>
+<li>Bogenart und Altersklasse in den Einstellungen definiert sind</li>
+<li>Bogenart und Altersklasse durch eine Regel abgedeckt sind</li>
+</ul>
+
+#### Erweiterte Gruppierungsoptionen
+
+Die folgenden Einstellungen für automatische Gruppeneinteilung sind unter Einstellungen nicht verfügbar.
+Du kannst sie auf dem Bildschirm auswählen, auf dem Du die automatische Gruppenzuweisung startest.
