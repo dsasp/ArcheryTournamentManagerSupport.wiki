@@ -297,7 +297,7 @@ Die App verfügt über eine integrierte Ergebniskategorie namens „Alle zusamme
 
 Wichtig: Bogenschützen werden nur dann im Ergebnis angezeigt, wenn es eine Kategorie gibt, die der App mitteilt, dass der Bogenschütze in das Ergebnis aufgenommen werden soll. Stelle sicher, dass Du Ergebniskategorien für alle Kombinationen von Geschlecht, Altersklasse und Bogenart definiert hast.
 
-### Erstellen von Ergebniskategorien
+#### Erstellen von Ergebniskategorien
 
 Eine Ergebniskategorie hat die folgenden Eigenschaften
 
@@ -357,9 +357,9 @@ Verwende 'Drag & Drop' um Bogenschützen zwischen Gruppen zu verschieben. Um die
 
 Die automatische Gruppenzuweisung kann nur gestartet werden, wenn keine Gruppen vorhanden sind. Du musst alle bestehenden Gruppen löschen, um die automatische Gruppenzuordnung erneut zu starten.
 
-### Erstellen einer Regel für Gruppeneinteilung
+#### Erstellen einer Regel für Gruppeneinteilung
 
-Eine Regel für Gruppeneinteilung hat die folgenden Parameter
+Eine Regel für automatische Gruppeneinteilung hat die folgenden Parameter
 
 <ul>
 <li>Name der Regel. Der Name der Regel ist erforderlich. Lege einen sinnvollen Namen fest, um die Regel später wiederzuerkennen.</li>
