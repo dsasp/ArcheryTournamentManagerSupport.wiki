@@ -107,3 +107,27 @@ Verwalten Mannschaften auf dem Startbildschirm. Klicke auf der linken Seite auf 
 Ein Turniertag hat ein Datum und umfasst einen oder mehrere Wettkämpfe, die an diesem Tag stattfinden.
 
 Verwalte Turniertage vom Startbildschirm aus. Klicken auf der linken Seite auf „Turnier“, um Turniertage zu erstellen, zu aktualisieren und zu löschen.
+
+
+### Wettbewerbe
+
+Ein Wettbewerb ist die Einheit, mit der Du die meiste Zeit arbeiten wirst, wenn Du die die App verwendest.
+
+Der Wettbewerb-Bildschirm ermöglicht die Verwaltung der Teilnehmern, die Verwaltung der Bogenschützen-Gruppen, die Eingabe der erzielten Punkte und die Anzeige des Wettbewerbsergebnisses.
+
+Verwalte Wettbewerbe vom Startbildschirm aus.
+
+<ul>
+<li>Um Wettbewerbe zu erstellen oder zu löschen, klicke links auf „Turnier“.</li>
+<li>Um Teilnehmer, Bogenschützen-Gruppen und erzielte Punkte zu verwalten und das Ergebnis eines Wettkampfes anzuzeigen, klicke links auf „Wettbewerbname“.</li>
+</ul>
+
+#### Teilnehmer
+
+Du musst die Teilnehmer eines Wettbewerbs festlegen. Die Teilnehmer eines Wettkampfes müssen für zuvor für das Turnier angemeldet worden sein sein.
+
+Gehe zum Startbildschirm und klicke links auf den „Wettbewerbname“. Dann klicke auf 'Teilnehmer'.
+
+Der Bildschirm zur Verwaltung der Teilnehmer zeigt die Liste der für das Turnier angemeldeten Bogenschützen an. Bogenschützen, die für den Wettbewerb ausgewählt wurden, haben ein grünes Symbol vor ihrem Namen. Bogenschützen, die nicht für den Wettbewerb ausgewählt wurden, haben ein rotes Symbol.
+
+Wähle die Bogenschützen, die Du zum Wettbewerb hinzufügen möchtest, indem Du auf den Namen klickst. Halte die Befehlstaste gedrückt und klicke auf mehrere Namen, um mehrere Bogenschützen auszuwählen. Klicke auf das Personensymbol mit dem „+“-Zeichen, um die Auswahl zum Wettbewerb hinzuzufügen. Klicke auf das Personensymbol mit dem „-“-Zeichen, um ausgewählte Schützen aus dem Wettbewerb zu entfernen. Klicke auf „Fertig“, um den Bildschirm zu schließen.
