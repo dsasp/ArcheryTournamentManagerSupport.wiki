@@ -220,4 +220,8 @@ Auf dem Ergebnisbildschirm kannst Du
 <li>Das Ergebnis als PDF-Datei exportieren. Klicke auf das Druckersymbol und wähle im Druckdialog „Als PDF speichern“.</li>
 <li>Bogenschützen im Ergebnis suchen. Gib einen Suchbegriff in das Suchtextfeld oben rechts ein.</li>
 <li>Das Ergebnis teilen.>/li>
+<li>Die Bildschirm für Einstellungen öffnen indem Du auf das Zahnradsymbol klickst. Das ist nützlich wenn Du Ergebniskategorien bearbeiten möchtest.</li>
 </ul>
+
+
+Das Gesamtergebnis des Turnier kannst Du auf dem Startbildschirm anzeigen lassen. Klicke dort auf 'Gesamtergebnis'.
