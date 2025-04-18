@@ -51,7 +51,7 @@ Klicke auf der linken Seite auf „Turnier“, um die grundlegenden Turniereinst
 
 Bogenschützen müssen zunächst in der App für das Turnier angemeldet werden. Erst danach kannst Du sie als Teilnehmer an Wettbewerben eintragen oder zu Mannschaften hinzufügen. 
 
-Während des Anmeldeprozesses werden der Name, Geschlecht, Altersklasse, die verwendete Bogenart und optional Informationen über den Verein eines Bogenschützen erfasst.
+Während des Anmeldeprozesses werden Name, Geschlecht, Altersklasse, die verwendete Bogenart und optional Informationen über den Verein eines Bogenschützen erfasst.
 
 Du kannst Bogenschützen einzeln anmelden oder Anmeldungen aus einer CSV-Datei (durch Komma getrennte Werte) importieren. Du kannst auch eine Kombination aus beide Verfahren verwenden.
 
