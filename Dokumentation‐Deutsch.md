@@ -271,9 +271,28 @@ Hinweis: Der Zugriff auf die Einstellungen ist auch von verschiedenen anderen Bi
 
 Die in einem Turnier verwendeten Bogenarten/-stile.
 
-Die App zeigt beim ersten Start WA/IFAA-Bogenarten an. Du kannst diese bereit vordefinierten Bogenarten verwenden, Du kannst aber auch eigene Bogenarten definieren. Die IFAA-Bogentypen kannst Du löschen wenn Du sie nicht verwendest.
+Die App zeigt beim ersten Start WA/IFAA-Bogenarten an. Du kannst diese vordefinierten Bogenarten verwenden, Du kannst aber auch eigene Bogenarten definieren. Die vordefinierten Bogenarten kannst Du löschen wenn Du sie nicht verwendest.
 
 Der Name einer Bogenart ist auf 8 Zeichen begrenzt und muss in Großbuchstaben geschrieben werden. 
 Die Anwendung wandelt gemischte / klein geschriebene Eingaben automatisch in Großbuchstaben um.
 
 Hinweis: Wenn Du vorhast Anmeldungen aus einer csv-Datei zu importieren, musst Du sicherstellen, dass die in der cv-Datei verwendeten Werte für Bogenarten in den Einstellungen definiert werden bevor Du den Import startest.
+
+
+### Altersklassen
+
+Die in einem Turnier verwendeten Altersklassen.
+
+Die App enthält einer Reihe von vordefinierten Altersklassen. Du kannst diese vordefinierten Altersklassen verwenden, oder Du erstellst eigene Altersklassen. Die vordefinierten Altersklassen kannst Du löschen wenn Du sie nicht verwendest.
+
+Der Name einer Altersklasse ist auf 12 Zeichen begrenzt. Der Name muss eindeutig sein.
+
+Hinweis: Wenn Du Anmeldungen aus einer CSV-Datei importieren möchtest, musst Du sicherstellen, dass die Werte für die Altersklassen in der CSV-Datei in den Einstellungen definiert werden bevor Du den Import startest.
+
+### Ergebniskategorien
+
+Ergebniskategorien legen fest, wie die Auswertung erfolgt. Die Kategorien bestimmen, welche Bogenschützen zusammen gewertet werden. Dies gilt sowohl für die Wettkampfergebnisse als auch für das Gesamtergebnis des Turniers.
+
+Die App verfügt über eine integrierte Ergebniskategorie namens „Alle zusammen“. In dieser Kategorie werden alle Bogenschützen zusammen gewertet, d.h. alle Bogenschützen, unabhängig von Geschlecht, Alter oder Bogenart, werden in der gleichen Ergebniskategorie geführt. Dies ist wahrscheinlich nicht das, was Du willst, aber Du kannst in der App einfacht eigene Kategorien definieren.
+
+Wichtig: Bogenschützen werden nur dann im Ergebnis angezeigt, wenn es eine Kategorie gibt, die der App mitteilt, dass der Bogenschütze in das Ergebnis aufgenommen werden soll. Stelle sicher, dass Du Ergebniskategorien für alle Kombinationen von Geschlecht, Altersklasse und Bogenart definiert hast.
