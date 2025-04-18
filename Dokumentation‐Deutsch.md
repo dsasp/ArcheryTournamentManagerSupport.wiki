@@ -131,3 +131,5 @@ Gehe zum Startbildschirm und klicke links auf den „Wettbewerbname“. Dann kli
 Der Bildschirm zur Verwaltung der Teilnehmer zeigt die Liste der für das Turnier angemeldeten Bogenschützen an. Bogenschützen, die für den Wettbewerb ausgewählt wurden, haben ein grünes Symbol vor ihrem Namen. Bogenschützen, die nicht für den Wettbewerb ausgewählt wurden, haben ein rotes Symbol.
 
 Wähle die Bogenschützen, die Du zum Wettbewerb hinzufügen möchtest, indem Du auf den Namen klickst. Halte die Befehlstaste gedrückt und klicke auf mehrere Namen, um mehrere Bogenschützen auszuwählen. Klicke auf das Personensymbol mit dem „+“-Zeichen, um die Auswahl zum Wettbewerb hinzuzufügen. Klicke auf das Personensymbol mit dem „-“-Zeichen, um ausgewählte Schützen aus dem Wettbewerb zu entfernen. Klicke auf „Fertig“, um den Bildschirm zu schließen.
+
+Verwende die Suchoption, um bestimmte Schützen zu finden. Gib einen Suchbegriff (z.B. Startnummer, Vorname, Nachname) in das Suchfeld ein. Klicke auf X, um die Suche zu löschen.
