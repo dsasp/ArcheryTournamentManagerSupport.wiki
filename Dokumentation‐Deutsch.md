@@ -77,3 +77,21 @@ Sobald Anmeldungen vorhanden sind, ignoriert die Anwendung die Startnummern in d
 ### Importieren von Anmeldungen
 
 Du kannst Anmeldungen aus einer csv-Datei importieren. Die Import-Funktion ist auf dem Anmeldungen-Bildschirm verfügbar. Klicke auf das Import-Symbol, um den Import-Bildschirm zu öffnen.
+
+Auf dem Importbildschirm werden einige wichtige Informationen über das Format der csv-Datei angezeigt. Lesen Sie die Informationen sorgfältig durch und stellen Sie sicher, dass Ihre Datei den Formatvorgaben entspricht.
+
+#### Schritte zum Importieren von Anmeldungen
+
+<ol>
+<li>Stelle sicher, dass die Datei das erforderliche Format hat.</li>
+<li>Stelle sicher, dass die Datei die Erweiterung „.csv“ hat.</li>
+<li>Wähle das in der Datei verwendete Trennzeichen (Komma oder Semikolon).</li>
+<li>Markiere „Datei hat Kopfzeile“, wenn die erste Zeile der Datei eine Kopfzeile ist. Lasse die Option unmarkiert, wenn die Datei keine Kopfzeile hat.</li>
+<li>Klicke auf das Ordnersymbol, um die Importdatei auszuwählen. Der Dialog zeigt nur '.csv'-Dateien an.
+Wähle die richtige Datei aus und klicke auf Öffnen.</li>
+<li>Überprüfe die angezeigten Informationen. Wenn die Anwendung die Datei lesen konnte, zeigt sie eine Liste der aus der Datei gelesenen Bogenschützen an. Jede Zeile enthält den Namen des Bogenschützen und Spalten für Geschlecht 1), Alter und Bogen. Ein grünes Häkchen bedeutet, dass der Wert in Ordnung ist. Ein rotes X bedeutet, dass der Wert unbekannt ist. Dies liegt in der Regel daran, dass die Werte für „Alter“ oder „Bogen“ noch nicht in den Einstellungen konfiguriert sind. Du musst alle in der csv-Datei verwendeten Werte für Alter und Bogen vor dem Import in den Einstellungen konfigurieren.</li>
+<li>Klicken Sie auf das Import-Symbol, um die angezeigten Daten zu importieren.</li>
+</ol>
+<p>
+Anmerkung 1): Der Wert für Geschlecht in der csv-Datei kann einer der folgenden sein: „männlich“, „Männer“, „Herren“, „weiblich“, „Damen“, „Frauen“ oder „diverse“. Der Wert kann in Großbuchstaben, Kleinbuchstaben oder gemischter Schreibweise angegeben werden.
+>/p>
