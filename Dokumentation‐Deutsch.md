@@ -271,8 +271,9 @@ Hinweis: Der Zugriff auf die Einstellungen ist auch von verschiedenen anderen Bi
 
 Die in einem Turnier verwendeten Bogenarten/-stile.
 
-Die App zeigt beim ersten Start WA/IFAA-Bogenarten an. Du kannst diese eingebauten Bogenarten verwenden, aber Du möchtest wahrscheinlich auch eigene Bogenarten erstellen. Du kannst einige oder alle IFAA-Bogentypen löschen, wenn Du sie nicht verwendest.
+Die App zeigt beim ersten Start WA/IFAA-Bogenarten an. Du kannst diese bereit vordefinierten Bogenarten verwenden, Du kannst aber auch eigene Bogenarten definieren. Die IFAA-Bogentypen kannst Du löschen wenn Du sie nicht verwendest.
 
-Der Name einer Bogenart ist auf 8 Zeichen begrenzt und muss in Großbuchstaben geschrieben werden. Die Anwendung wandelt gemischte / klein geschriebene Eingaben automatisch in Großbuchstaben um.
+Der Name einer Bogenart ist auf 8 Zeichen begrenzt und muss in Großbuchstaben geschrieben werden. 
+Die Anwendung wandelt gemischte / klein geschriebene Eingaben automatisch in Großbuchstaben um.
 
-Hinweis: Wenn Du vorhast Anmeldungen aus einer csv-Datei zu importieren, musst Du sicherstellen, dass die Werte für die Bogenarten in der csv-Datei in den Einstellungen definiert sind bevor Du den Import startest.
+Hinweis: Wenn Du vorhast Anmeldungen aus einer csv-Datei zu importieren, musst Du sicherstellen, dass die in der cv-Datei verwendeten Werte für Bogenarten in den Einstellungen definiert werden bevor Du den Import startest.
