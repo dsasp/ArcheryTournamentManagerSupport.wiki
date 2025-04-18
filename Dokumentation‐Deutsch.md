@@ -371,3 +371,28 @@ Eine Regel für automatische Gruppeneinteilung hat die folgenden Parameter
 </ul>
 
 Die Auswahl für Geschlecht, Alter und Bogen bestimmt, welche Bogenschützen bei der automatischen Gruppeneinteilung in eine Gruppe aufgenommen werden können. Die nach einer Regel erstellten Gruppen enthalten nur Bogenschützen mit diesen Eigenschaften.
+
+#### Gruppierungsregel 'Zufällig'
+
+Die App enthält eine vordefinierten Regel namens 'Zufällig'. Diese Regel führt eine zufällige Zuweisung von Bogenschützen zu Gruppen durch. Wenn sie angewendet wird, werden alle Bogenschützen, die an einem Wettkampf teilnehmen, automatisch einer Gruppe zugewiesen. Du kannst nur den Wert für die Gruppengröße einstellen. Die Bogenschützen werden nach dem Zufallsprinzip ausgewählt und Gruppen mit der angegebenen Größe zugewiesen.
+
+Diese spezielle Gruppe kann nicht gelöscht werden und die Regel wird immer nach den benutzerdefinierten Regeln angewendet. Du kannst die Regel nicht per 'Drag & Drop' vom Ende der Liste verschieben.
+
+#### Beispiel für eine Gruppierungsregel
+
+In diesem Beispiel wird davon ausgegangen, dass die Altersklasse „Erwachsene“ und die Bogenarten „TR“ und „LB“ existieren.
+Angenommen, Du möchtest Gruppen mit weiblichen Bogenschützen mit der Altersgruppe „Erwachsene“ und dem Bogentyp „TR“ oder „LB“ erhalten.
+
+<ul>
+<li>Gehe zum Einstellungsbildschirm.</li>
+<li>Klicke auf das Pluszeichen unter 'Regeln für Gruppeneinteilung' Eine neue Regel 'Neue Regel für Gruppeneinteilung' wird angelegt.</li>
+<li>Klicke auf den Namen um die Regel zu bearbeiten.</li>
+<li>Gib einen Namen für die Regel ein, z. B. 'Frauen - Erwachsene, TR & LB'.</li>
+<li>Wähle 'weiblich' als Geschlecht.</li>
+<li>Wähle „Erwachsene“ als Alter.</li>
+<li>Wähle „TR“ und „LB“ als Bogenart.</li>
+<li>Klicke auf „Fertig“, um die Regel zu speichern und den Einstellungsbildschirm zu schließen.</li>
+<li>Klicke nochmals auf „Fertig“, um den Einstellungsbildschirm zu verlassen.</li>
+</ul>
+
+Die neue Regel erscheint nun auf dem Bildschirm, auf dem Du die automatische Zuordnung von Bogenschützen in Gruppen startest. Markieren die Regel, um sie anzuwenden, deaktivieren Sie sie, wenn Du sie nicht verwenden möchten.
