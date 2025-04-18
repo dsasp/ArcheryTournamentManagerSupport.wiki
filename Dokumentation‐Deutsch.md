@@ -243,8 +243,10 @@ Die empfohlene Abfolge der Schritte zur Verwaltung eines Turniers sind:
 <li>Trage in den Einstellungen den 'Veranstalter' ein. Der eingetragene Veranstalter wird in Ergebnissen, Ausdrucken und exportierten PDF-Dokumenten angezeigt.</li>
 </ul>
 <li>Erstelle ein neues Turnier.</li>
-<li>Konfiguriere die Turniereinstellungen.<li>
+<ul>
+<li>Konfiguriere die Turniereinstellungen.</li>
 <li>Definiere Turniertage und Wettbewerbe an jedem Tag.</li>
+</ul>
 <li>Bearbeite die Turnier Anmeldungen.</li>
 <li>Definiere Mannschaften.</li>
 </ol>
