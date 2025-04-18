@@ -44,7 +44,7 @@ Du kannst die Pro-Version über einen In-App-Kauf erwerben. Lade die App aus dem
 
 Ein Turnier besteht aus einem oder mehreren Turniertagen. Jeder Turniertag kann aus einem oder mehreren Wettbewerben bestehen. Ein Turnier enthält auch die Anmeldungen, d.h. die Bogenschützen, die sich für das Turnier angemeldet haben.
 
-Es gibt immer nur ein „aktives Turnier“. Das aktive Turnier ist das Turnier, mit dem Du in der App arbeitest. Das aktive Turnier wird automatisch gespeichert, wenn Du die App schließt. Wenn die App wieder geöffnet wird, wird der Status des aktiven Turniers zum Zeitpunkt des Schließens wiederhergestellt.
+Es gibt immer nur ein „aktives Turnier“. Das aktive Turnier ist das Turnier, mit dem Du in der App arbeitest. <b>Das aktive Turnier wird automatisch gespeichert, wenn Du die App schließt.</b> Wenn die App wieder geöffnet wird, wird der Zustand des aktiven Turniers zum Zeitpunkt des Schließens wiederhergestellt.
 
 Das aktive Turnier kann archiviert werden, und Du kannst das aktive Turnier aus dem Archiv, bei Bedarf, wiederherstellen. Archiveinträge enthalten die Turnierdaten und die zum Zeitpunkt der Archivierung gültigen Einstellungen.
 
