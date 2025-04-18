@@ -376,8 +376,10 @@ if you do not use them.
 Age group name is limited to 12 characters. The name must be unique.
 
 <p>
-<b>Note:</b> if you plan to import registrations from a csv file you must ensure
+Note: if you plan to import registrations from a csv file you must ensure
 values for age group in the csv file are defined in settings before starting the import.
+Please note that values ares case-sensitive. 
+The age group defined in the settings must correspond exactly to the value in the file.
 </p>
 
 ### Result categories
