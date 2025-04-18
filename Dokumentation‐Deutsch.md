@@ -200,3 +200,24 @@ Verwende die Suchleiste um Bogenschützen zu finden. <b>Gib den Suchtext ein und
 Du kannst nur nach dem Vornamen oder nur nach dem Nachnamen suchen, oder Du kannst nach 'Vorname Nachname' suchen. Es ist auch möglich nach Startnummern zu suchen.
 
 Wenn Du die Gruppennummer des Bogenschützen kennst kannst Du direkt zur Gruppe gehen, die Gruppe öffnen und die erzielten Punkte eingeben.
+
+
+#### Ergebnis
+
+Es gibt ein Ergebnis für jeden Wettbewerb und ein Gesamtergebnis, wenn das Turnier mehrere Wettbewerbe umfasst. Die Platzierung im Gesamtergebnis erfolgt auf der Grundlage der Summe der für jeden Bogenschützen erzielten Punkte.
+
+Jedes Ergebnis besteht aus einer Reihe von benutzerdefinierten Ergebniskategorien, z. B. „Senioren - männlich, BHR & TR“ oder „Frauen, LB & HB“. Die Ergebniskategorien werden in den Einstellungen definiert (siehe Abschnitt unten).
+
+Du konfigurierst die Ergebniskategorien in den Einstellungen und wählst dann auf dem Ergebnisbildschirm die Kategorien aus, die Du tatsächlich in das Ergebnis aufnehmen möchtest. Das Ergebnis ist also dynamisch. Du wählst die Kategorien aus, die einbezogen werden sollen. Stelle sicher, dass Du Ergebniskategorien definierst, die alle Bogenschützen abdecken. Bogenschützen, die nicht unter eine Kategorie fallen, werden im Ergebnis nicht angezeigt.
+
+Du kannst das Wettkampfergebnis über den Bildschirm Wettkampfergebnis anzeigen. Gehe zum Startbildschirm und klicke auf den Namen des Wettbewerbs auf der linken Seite. Klicke dann auf Ergebnis Anzeigen.
+
+Auf dem Ergebnisbildschirm kannst Du
+<ul>
+<li>Die Kategorien auswählen die in das Ergebnis aufgenommen werden sollen. Klicke oben auf 'Ergebniskategorien' und markiere die Kategorien, die Du im Ergebnis sehen möchtest.</li>
+<li>Das Ergebnis anzeigen.</li>
+<li>Das Ergebnis drucken. Klicke auf das Druckersymbol.</li>
+<li>Das Ergebnis als PDF-Datei exportieren. Klicke auf das Druckersymbol und wähle im Druckdialog „Als PDF speichern“.</li>
+<li>Bogenschützen im Ergebnis suchen. Gib einen Suchbegriff in das Suchtextfeld oben rechts ein.</li>
+<li>Das Ergebnis teilen.>/li>
+</ul>
