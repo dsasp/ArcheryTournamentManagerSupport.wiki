@@ -255,7 +255,7 @@ Die folgenden Schritte müssen für jeden Wettbewerb durchgeführt werden:
 
 <ol>
 <li>Wähle die am Wettbewerb teilnehmenden Bogenschützen.</li>
-<li>Mache die Zuweisung der Bogenschützen zu Gruppen.</li>
+<li>Erstelle die Gruppeneinteilung der Bogenschützen.</li>
 <li>Gib die erzielten Punkte ein.</li>
 <li>Stelle sicher, dass die Ergebnis Kategorien und die Tie-Break Kriterien korrekt sind.</li>
 <li>Zeige das Ergebnis an.</li>
