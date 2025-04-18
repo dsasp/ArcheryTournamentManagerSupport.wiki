@@ -320,3 +320,28 @@ Du kannst die Kategorien, die Du in ein Ergebnis aufnehmen möchten, auf dem Erg
 
 #### Beispiel für eine Ergebniskategorie
 
+In diesem Beispiel wird davon ausgegangen, dass die Altersgruppen „Erwachsene“, „Senioren“ und die Bogenart „BHR“ existieren.
+Nehmen wir an, Du möchtest alle männlichen Bogenschützen in den Altersgruppen „Erwachsene“ und „Senioren“ mit dem Bogentyp „BHR“ zusammen bewerten.
+
+<ul>
+<li>Rufen den Einstellungsbildschirm auf.</li>
+<li>Klicke auf das Pluszeichen unter Ergebnis Kategorien. Es erscheint eine neue Kategorie mit dem Namen 'Neue Kategorie'.</li>
+<li>Klicke auf den Namen um die neue Kategorie zu bearbeiten.</li>
+<li>Gib den Namen der Kategorie ein, z.B. 'Erwachsene und Senioren - BHR'.</li>
+<li>Wähle 'männlich' als Geschlecht.</li>
+<li>Wähle „Erwachsene“ und „Senioren“ als Alter.</li>
+<li>Wähle 'BHR' als Bogenart.</li>
+<li>Klicke auf „Fertig“, um Deine Eingaben zu speichern.</li>
+<li>Klicke nochmals auf „Fertig“ um den Bildschirm für Einstellungen zu verlassen.</li>
+</ul>
+
+Gehe zum Ergebnisbildschirm und klicke oben auf „Ergebnis Kategorien“. Du siehst die neue Kategorie in der Liste. Markieren sie, um sie in das Ergebnis einzubeziehen, deaktivieren sie, um sie auszuschließen.
+
+
+#### Bogenschützen fehlen im Ergebnis
+
+Wenn Du feststellst, dass einige Bogenschützen nicht im Ergebnis enthalten sind, musst Du die Bogenarten und Altersklassen dieser Bogenschützen überprüfen und sicherstellen, dass es eine Ergebniskategorie gibt, die diese abdeckt.
+
+Bogenschützen werden nur dann im Ergebnis angezeigt, wenn es eine Ergebniskategorie gibt, die die App anweist, den Bogenschützen in das Ergebnis aufzunehmen. Stelle sicher, dass Du Kategorien für alle Kombinationen von Geschlecht, Altersklasse und Bogenart definiert hast.
+
+Hinweis: Die App zeigt Informationen am unteren Rand des Ergebnisbildschirms an, wenn es Bogenschützen gibt, die für den Wettbewerb registriert wurden, aber nicht im Ergebnis enthalten sind.
