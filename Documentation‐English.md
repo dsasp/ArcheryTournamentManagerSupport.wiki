@@ -428,12 +428,14 @@ Let's assume you want to score all male archers in age groups 'Adults' and 'Seni
 </p>
 <ul>
 <li>Go to the settings screen.</li>
-<li>Click on the plus sign under Result Categories.</li>
+<li>Click on the plus sign under Result Categories. This will add a new category called 'New category'.</li>
+<li>Click on the name to edit the new category.</li>
 <li>Enter rule name, e.g. 'Adults and Seniors - BHR'.</li>
 <li>Select 'male' as gender.</li>
 <li>Select 'Adults' and 'Senior' as age.</li>
 <li>Select 'BHR' as bow style.</li>
-<li>Click 'Done' to save the category and close the settings screen.</li>
+<li>Click 'Done' to save the category.</li>
+<li>Click 'Done' again to close the settings screen.</li>
 </ul>
 
 <p>
