@@ -236,11 +236,11 @@ Die empfohlene Abfolge der Schritte zur Verwaltung eines Turniers sind:
 <li>Konfiguriere die Regeln für die automatische Gruppenzuweisung. 1)</li>
 <li>Konfiguriere die Ergebniskategorien. 1)</li>
 <li>Konfiguriere die Tie-Break Kriterien die angewendet werden, wenn die Bogenschützen die gleiche Anzahl an Punkten erzielt haben.</li>
-<li>Trage eine 'Veranstalter' ein. Der eingetragene Veranstalter wird in Ergebnissen, Ausdrucken und exportierten PDF-Dokumenten angezeigt.</li>
+<li>Trage in den Einstellungen den 'Veranstalter' ein. Der eingetragene Veranstalter wird in Ergebnissen, Ausdrucken und exportierten PDF-Dokumenten angezeigt.</li>
 <li>Erstelle ein neues Turnier.</li>
 <li>Konfiguriere die Turniereinstellungen.<li>
 <li>Definiere Turniertage und Wettbewerbe an jedem Tag.</li>
-<li>Verwalte Anmeldungen.</li>
+<li>Bearbeite die Turnier Anmeldungen.</li>
 <li>Definiere Mannschaften.</li>
 </ol>
 
