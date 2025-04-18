@@ -231,13 +231,12 @@ Das Gesamtergebnis des Turnier kannst Du auf dem Startbildschirm anzeigen lassen
 Die empfohlene Abfolge der Schritte zur Verwaltung eines Turniers sind:
 
 <ol>
-<li>Konfigurieren die Einstellungen.</li>
-<li>Konfiguriere benutzerdefinierte Bogenarten und Altersgruppen, oder verwende die integrierten Einstellungen. Es wird empfohlen, diesen Schritt vor der Konfiguration der Regeln für die Gruppeneinteilung und vor dem Erstellen der Ergebnis Kategorien durchzuführen.</li>
+<li>Konfiguriere die erforderlichen Einstellungen.</li>
+<li>Konfiguriere die benutzerdefinierten Bogenarten und Altersgruppen, oder verwende die integrierten Werte. Es wird empfohlen, diesen Schritt vor der Konfiguration der Regeln für die Gruppeneinteilung und vor dem Erstellen der Ergebnis Kategorien durchzuführen.</li>
 <li>Konfiguriere die Regeln für die automatische Gruppenzuweisung. 1)</li>
 <li>Konfiguriere die Ergebniskategorien. 1)</li>
 <li>Konfiguriere die Tie-Break Kriterien die angewendet werden, wenn die Bogenschützen die gleiche Anzahl an Punkten erzielt haben.</li>
-
-<li>Legen Sie 'organisiert nach' fest. Die Einstellung wird in den Ergebnissen, Ausdrucken und exportierten PDF-Dokumenten angezeigt.</li>
+<li>Trage eine 'Veranstalter' ein. Der eingetragene Veranstalter wird in Ergebnissen, Ausdrucken und exportierten PDF-Dokumenten angezeigt.</li>
 <li>Erstelle ein neues Turnier.</li>
 <li>Konfiguriere die Turniereinstellungen.<li>
 <li>Definiere Turniertage und Wettbewerbe an jedem Tag.</li>
@@ -255,9 +254,8 @@ Die folgenden Schritte müssen für jeden Wettbewerb durchgeführt werden:
 <li>Zeige das Ergebnis an.</li>
 </ol>
 
-Bei einem mehrtägigen Turnier mit mehreren Wettbewerben kannst Du auch
+Bei einem mehrtägigen Turnier mit mehreren Wettbewerben kannst Du auch ein Gesamtergebnis anzeigen.
 
-Gesamtergebnis anzeigen
-Anmerkung 1): Stellen Sie sicher, dass Sie die Regeln für die Gruppeneinteilung und die Ergebniskategorien aktualisieren, wenn neue Altersgruppen oder neue Bogenstile hinzugefügt werden, nachdem die Regeln/Kategorien definiert wurden.
+Anmerkung 1): Stelle sicher, dass die Regeln für die Gruppeneinteilung und die Ergebniskategorien aktualisiert werden, wenn neue Altersgruppen oder neue Bogenarten hinzugefügt werden, nachdem die Regeln/Kategorien definiert wurden.
 
 
