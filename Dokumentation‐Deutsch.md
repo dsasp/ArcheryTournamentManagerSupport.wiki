@@ -39,3 +39,16 @@ Die kostenlose Version hat die folgenden Einschränkungen:
 
 Du kannst die Pro-Version über einen In-App-Kauf erwerben. Lade die App aus dem App Store herunter und installiere sie. Prüfe ob die App Deine Anforderungen erfüllt, und klicke dann auf dem Startbildschirm auf „Pro-Version kaufen“.
 
+
+## Turnier
+
+Ein Turnier besteht aus einem oder mehreren Turniertagen. Jeder Turniertag kann aus einem oder mehreren Wettbewerben bestehen. Ein Turnier enthält auch die Anmeldungen, d.h. die Bogenschützen, die sich für das Turnier angemeldet haben.
+
+Es gibt immer nur ein „aktives Turnier“. Das aktive Turnier ist das Turnier, mit dem Du in der App arbeitest. Das aktive Turnier wird automatisch gespeichert, wenn Du die App schließt. Wenn die App wieder geöffnet wird, wird der Status des aktiven Turniers zum Zeitpunkt des Schließens wiederhergestellt.
+
+Das aktive Turnier kann archiviert werden, und Du kannst das aktive Turnier aus dem Archiv, bei Bedarf, wiederherstellen. Archiveinträge enthalten die Turnierdaten und die zum Zeitpunkt der Archivierung gültigen Einstellungen.
+
+Auf der rechten Seite des Startbildschirms werden die Daten des aktiven Turniers angezeigt. Der Navigationsbereich auf der linken Seite bietet direkten Zugriff auf Element des aktiven Turniers und andere Funktionen.
+
+Verwalten das aktive Turnier vom Startbildschirm aus. Klicken auf der linken Seite auf „Turnier“, um die grundlegenden Turniereinstellungen zu definieren und die Turniertage und Wettbewerbe an jedem Tag zu verwalten.
+
