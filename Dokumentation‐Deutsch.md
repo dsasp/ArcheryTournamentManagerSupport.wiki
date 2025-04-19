@@ -395,7 +395,7 @@ Eine Regel für automatische Gruppeneinteilung hat die folgenden Parameter
 
 <ul>
 <li>Name der Regel. Der Name der Regel ist erforderlich. Lege einen sinnvollen Namen fest, um die Regel später wiederzuerkennen.</li>
-<li>Regelbeschreibung. Optionale erweiterte Gruppenbeschreibung.</li>
+<li>Regelbeschreibung. Optionale erweiterte Beschreibung der Regel.</li>
 <li>Gruppengröße. Die maximale Anzahl von Bogenschützen in einer Gruppe.</li>
 <li>Geschlecht. Geschlecht des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
 <li>Alter. Altersklasse des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
