@@ -70,10 +70,9 @@ Jeder Bogenschütze erhält bei der Anmeldung eine eindeutige Startnummer.
 
 Die App weist die Startnummer automatisch zu wenn Bogenschützen einzeln registriert werden. 
 
-Hinweis: Wenn Du Anmeldungen aus einer csv-Datei importierst verwendet die App die Startnummer aus der csv-Datei wenn die Startnummern in der csv-Datei eindeutig sind, und zum Zeitpunkt des Imports noch keine Anmeldungen vorhanden sind.
-
-Sind bereits Anmeldungen vorhanden, ignoriert die App die Startnummern in der csv-Datei und weist automatisch neue Startnummern zu. Sind Startnummern in der cdv-Datei doppelt vorhanden bekommst Du einen Hinweis. Du musst die Startnummern
-in der Datei korrigieren um den Import durchführen zu können.
+Hinweis: Wenn Du Anmeldungen aus einer csv-Datei importierst verwendet die App die Startnummer aus der csv-Datei. 
+Dies gilt aber nur wenn die Startnummern in der csv-Datei eindeutig sind, und zum Zeitpunkt des Imports noch keine Anmeldungen vorhanden sind. 
+Sind bereits Anmeldungen vorhanden werden neue Startnummern zugewiesen. Sind Startnummern in der cdv-Datei doppelt vorhanden bekommst Du einen Hinweis. Du musst die Startnummern in der Datei korrigieren um den Import durchführen zu können.
 
 ### Importieren von Anmeldungen
 
