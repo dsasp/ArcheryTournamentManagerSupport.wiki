@@ -37,18 +37,18 @@ Du kannst die Pro-Version über einen In-App-Kauf in der kostenlosen Version kau
 
 ## Turnier
 
-Ein Turnier besteht aus einem oder mehreren Turniertagen. An jedem Turniertag kann es einen oder mehrere Wettbewerbe geben. Zu einem Turnier gehören auch die Turnier-Anmeldungen, d.h. alle Bogenschützen die sich für das Turnier angemeldet haben.
+Ein Turnier besteht aus einem oder mehreren Turniertagen. An jedem Turniertag kann es einen oder mehrere Wettbewerbe geben. Zu einem Turnier gehören auch Anmeldungen, d.h. die Bogenschützen die sich für das Turnier angemeldet haben.
 
-Es gibt immer nur ein „aktives Turnier“. Das aktive Turnier ist das Turnier, mit dem Du in der App arbeitest. 
+Es gibt in der App immer genau ein „aktives Turnier“. Das aktive Turnier ist das Turnier, mit dem Du in der App gerade arbeitest. 
 
-<b>Das aktive Turnier wird automatisch gespeichert wenn Du die App schließt.</b> Wenn die App wieder geöffnet wird, wird der Zustand des aktiven Turniers zum Zeitpunkt des Schließens wiederhergestellt.
+<b>Das aktive Turnier wird automatisch gesichert wenn Du die App schließt.</b> Wenn die App wieder geöffnet wird, wird der Zustand des aktiven Turniers zum Zeitpunkt des Schließens wiederhergestellt.
 
 Das aktive Turnier kann archiviert werden, und Du kannst das aktive Turnier aus dem Archiv wiederherstellen. Archiveinträge enthalten die Turnierdaten und die zum Zeitpunkt der Archivierung gültigen Einstellungen.
 
 Verwaltet wird das aktive Turnier vom Startbildschirm aus.
-Auf der rechten Seite des Startbildschirms werden wichtige Informationen des aktiven Turniers angezeigt. Der Bereich auf der linken Seite des Startbildschirms bietet direkten Zugriff auf Elemente des aktiven Turniers und andere wichtige Funktionen.
+Auf der rechten Seite des Startbildschirms werden wichtige Informationen des gerade aktiven Turniers angezeigt. Der Bereich auf der linken Seite des Startbildschirms bietet direkten Zugriff auf Elemente des aktiven Turniers und andere wichtige Funktionen.
 
-Klicke auf der linken Seite auf „Turnier“ um grundlegenden Turniereinstellungen festzulegen und Turniertage mit Wettbewerben zu konfigurieren.
+Klicke auf der linken Seite auf „Turnier“ um grundlegenden Turniereinstellungen festzulegen und die Turniertage mit Wettbewerben zu konfigurieren.
 
 ### Anmeldungen
 
