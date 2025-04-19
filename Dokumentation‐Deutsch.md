@@ -492,13 +492,13 @@ Vergewissere Dich, dass das Papierformat dem in Deinem Drucker verwendeten entsp
 
 Gib einen optionalen Veranstaltername ein. Der Name wird auf gedruckten Dokumenten und anderen Bildschirmen der Anwendung angezeigt, wenn er angegeben wurde.
 
-## Drucken
+## Drucken / PDF-Export
 
-Die App unterstützt das Drucken ausgewählter Daten wie Anmeldungen, Gruppen, Ergebnisse für einen Wettbewerb, und das Gesamtergebnis. Ein Druckersymbol wird angezeigt, wenn Informationen gedruckt werden können.
+Die App unterstützt das Drucken von Anmeldungen, Gruppen, Ergebnisse für einen Wettbewerb, und das Drucken des Gesamtergebnisses. Es wird ein Druckersymbol angezeigt wenn Informationen gedruckt werden können.
 
-Du kannst den Druckdialog verwenden, um Daten als PDF-Datei zu exportieren, anstatt sie zu drucken.
+Du kannst den Druckdialog verwenden um Daten als PDF-Datei zu exportieren anstatt sie zu drucken.
 
-Hinweis: Überprüfe vor dem Drucken das Papierformat in den Einstellungen. Stelle sicher, dass das Papierformat dem Ihres Druckers entspricht.
+Hinweis: Überprüfe vor dem Drucken das Papierformat in den Einstellungen. Stelle sicher, dass das Papierformat richtig eingestellt ist.
 
 ## Informationen zum Datenschutz
 
