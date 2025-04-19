@@ -241,9 +241,9 @@ Auf dem Ergebnisbildschirm kannst Du
 <li>Die Kategorien auswählen die im Ergebnis erscheinen sollen. Klicke oben auf 'Ergebnis Kategorien' und markiere alle Kategorien, die Du im Ergebnis sehen möchtest.</li>
 <li>Das Ergebnis anzeigen.</li>
 <li>Das Ergebnis drucken. Klicke auf das Druckersymbol.</li>
-<li>Das Ergebnis als PDF-Datei exportieren. Klicke auf das Druckersymbol und wähle im Druckdialog „Als PDF speichern“.</li>
+<li>Das Ergebnis als PDF-Datei exportieren. Klicke auf das Druckersymbol und wähle im Druckdialog „PDF - Als PDF speichern“.</li>
 <li>Bogenschützen im Ergebnis suchen. Gib einen Suchbegriff in das Suchtextfeld oben rechts ein.</li>
-<li>Das Ergebnis teilen.>/li>
+<li>Das Ergebnis teilen. Klicke auf das Teilen Symbol.</li>
 <li>Die Bildschirm für Einstellungen öffnen indem Du auf das Zahnradsymbol klickst. Das ist nützlich wenn Du Ergebnis-Kategorien bearbeiten oder kontrollieren möchtest.</li>
 </ul>
 
@@ -252,21 +252,21 @@ Das Gesamtergebnis des Turnier kannst Du vom Startbildschirm anzeigen lassen. Kl
 
 ## Schritte zur Verwaltung eines Turniers
 
-Die empfohlene Abfolge der Schritte zur Verwaltung eines Turniers sind:
+Die empfohlene Reihenfolge der Schritte zur Verwaltung eines Turniers ist:
 
 <ol>
 <li>Konfiguriere die Einstellungen.</li>
 <ul>
-<li>Konfiguriere die benutzerdefinierten Bogenarten und Altersgruppen, oder verwende die integrierten Werte. Es wird empfohlen, diesen Schritt vor der Konfiguration der Regeln für die Gruppeneinteilung und vor dem Erstellen der Ergebnis Kategorien durchzuführen.</li>
-<li>Konfiguriere die Regeln für die automatische Gruppenzuweisung. 1)</li>
+<li>Konfiguriere die benutzerdefinierten Bogenarten und Altersgruppen, oder verwende die vordefinierten Werte. Es wird empfohlen, diesen Schritt vor der Konfiguration der Regeln für die Gruppeneinteilung und vor dem Erstellen der Ergebnis Kategorien durchzuführen.</li>
+<li>Konfiguriere die Regeln für die automatische Gruppeneinteilung. 1)</li>
 <li>Konfiguriere die Ergebniskategorien. 1)</li>
-<li>Konfiguriere die Tie-Break Kriterien die angewendet werden, wenn die Bogenschützen die gleiche Anzahl an Punkten erzielt haben.</li>
-<li>Trage in den Einstellungen den 'Veranstalter' ein. Der eingetragene Veranstalter wird in Ergebnissen, Ausdrucken und exportierten PDF-Dokumenten angezeigt.</li>
+<li>Konfiguriere die Tie-Break Kriterien die angewendet werden, wenn Bogenschützen die gleiche Anzahl an Punkten erzielt haben.</li>
+<li>Trage den 'Veranstalter' ein. Der eingetragene Veranstalter wird in Ergebnissen, Ausdrucken und exportierten PDF-Dokumenten angezeigt.</li>
 </ul>
 <li>Erstelle ein neues Turnier.</li>
 <ul>
-<li>Konfiguriere die Turniereinstellungen.</li>
-<li>Definiere Turniertage und Wettbewerbe an jedem Tag.</li>
+<li>Konfiguriere die Turniereinstellungen (Turniername, Beschreibung, Start Datum).</li>
+<li>Definiere Turniertage und die Wettbewerbe an jedem Tag.</li>
 </ul>
 <li>Bearbeite die Turnier Anmeldungen.</li>
 <li>Definiere Mannschaften.</li>
@@ -276,7 +276,7 @@ Die folgenden Schritte müssen für jeden Wettbewerb durchgeführt werden:
 
 <ol>
 <li>Wähle die am Wettbewerb teilnehmenden Bogenschützen.</li>
-<li>Erstelle die Gruppeneinteilung der Bogenschützen.</li>
+<li>Erstelle die Gruppeneinteilung.</li>
 <li>Gib die erzielten Punkte ein.</li>
 <li>Stelle sicher, dass die Ergebnis Kategorien und die Tie-Break Kriterien korrekt sind.</li>
 <li>Zeige das Ergebnis an.</li>
@@ -289,7 +289,7 @@ Anmerkung 1): Stelle sicher, dass die Regeln für die Gruppeneinteilung und die 
 
 ## Einstellungen
 
-Die Einstellungen sind sehr wichtigt. Sie ermöglichen es Dir wichtige Funktionen der App zu steuern. Nimm Dir die Zeit, die folgenden Informationen zu lesen. Du musst verstehen, wie die App-Einstellungen funktionieren und was sie für Dich tun können.
+Die Einstellungen sind sehr wichtigt. Sie ermöglichen es Dir wichtige Funktionen der App zu steuern. Nimm Dir die Zeit die folgenden Informationen sorgfältig durchzulesen. Du musst verstehen, wie die App-Einstellungen funktionieren und was sie für Dich tun können.
 
 Verwalte Einstellungen vom Startbildschirm. Klicke auf „Einstellungen“.
 
@@ -304,7 +304,8 @@ Die App zeigt beim ersten Start WA/IFAA-Bogenarten an. Du kannst diese vordefini
 Der Name einer Bogenart ist auf 8 Zeichen begrenzt und muss in Großbuchstaben geschrieben werden. 
 Die Anwendung wandelt gemischte / klein geschriebene Eingaben automatisch in Großbuchstaben um.
 
-Hinweis: Wenn Du vorhast Anmeldungen aus einer csv-Datei zu importieren, musst Du sicherstellen, dass die in der csv-Datei verwendeten Werte für Bogenarten in den Einstellungen definiert werden bevor Du den Import startest.
+Hinweis: Wenn Du vorhast Anmeldungen aus einer csv-Datei zu importieren, musst Du sicherstellen, dass die in der csv-Datei verwendeten Werte für Bogenarten in den Einstellungen definiert werden bevor Du den Import startest. Die Schreibweise in
+der csv-Datei ist egal. Die App wandelt die Werte automatisch in Grossbuchstaben um.
 
 
 ### Altersklassen
