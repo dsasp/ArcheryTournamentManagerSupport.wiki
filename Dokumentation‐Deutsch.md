@@ -509,7 +509,7 @@ Alle Daten werden lokal auf dem Gerät gespeichert. Wenn Sie die App entfernen, 
 Es gibt zwei Möglichkeiten Problem zu melden, Fragen zur App zu stellen oder Vorschläge zur Verbesserung der App zu machen.
 
 <ul>
-<li>Schicke eine E-Mail an die in der App unter 'Über Bogensport Turnier Manager' angezeigte E-Mail Adresse</li>
+<li>Schicke eine E-Mail an die in der App angegebenen E-Mail Adresse. Starte die App, klicke oben links auf 'Bogensport Turnier Manager', dann auf 'Über Bogensport Turnier Manager'. Dort wird die E-Mail Adresse angezeigt.</li>
 <li>Öffne einen Issue in diesem GitHub repository (falls du dich mit GitHub auskennst)</li>
 </ul>
 
