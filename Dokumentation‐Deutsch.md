@@ -324,7 +324,7 @@ Gross- und Kleinschreibung. Die in den Einstellungen definierte Altersklasse mus
 
 Ergebniskategorien legen fest, wie die Auswertung erfolgt. Die Kategorien bestimmen, welche Bogenschützen zusammen gewertet werden. Dies gilt sowohl für die Wettkampfergebnisse als auch für das Gesamtergebnis des Turniers.
 
-Die App verfügt über eine integrierte Ergebniskategorie namens „Alle zusammen“. In dieser Kategorie werden alle Bogenschützen zusammen gewertet, d.h. alle Bogenschützen, unabhängig von Geschlecht, Alter oder Bogenart, werden in der gleichen Ergebniskategorie geführt. Dies ist wahrscheinlich nicht das, was Du benötigst, aber Du kannst in der App ganz einfach eigene Kategorien definieren.
+Die App verfügt über eine vordefinieret Ergebniskategorie mit dem Namen „Alle zusammen“. Diese Kategorie fasst alle Bogenschützen zusammen, d.h. alle Bogenschützen, unabhängig von Geschlecht, Alter oder Bogenart, werden zusammen gewertet. Dies ist wahrscheinlich nicht was Du benötigst, aber Du kannst in der App ganz einfach eigene Kategorien definieren. 
 
 Wichtig: Bogenschützen werden nur dann im Ergebnis angezeigt, wenn es eine Kategorie gibt, die der App mitteilt, dass der Bogenschütze in das Ergebnis aufgenommen werden soll. Stelle sicher, dass Du Ergebniskategorien für alle Kombinationen von Geschlecht, Altersklasse und Bogenart definiert hast.
 
