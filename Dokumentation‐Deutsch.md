@@ -41,7 +41,7 @@ Ein Turnier besteht aus einem oder mehreren Turniertagen. An jedem Turniertag ka
 
 Es gibt immer nur ein „aktives Turnier“. Das aktive Turnier ist das Turnier, mit dem Du in der App arbeitest. 
 
-<b>Das aktive Turnier wird automatisch gespeicher, wenn Du die App schließt.</b> Wenn die App wieder geöffnet wird, wird der Zustand des aktiven Turniers zum Zeitpunkt des Schließens wiederhergestellt.
+<b>Das aktive Turnier wird automatisch gespeichert wenn Du die App schließt.</b> Wenn die App wieder geöffnet wird, wird der Zustand des aktiven Turniers zum Zeitpunkt des Schließens wiederhergestellt.
 
 Das aktive Turnier kann archiviert werden, und Du kannst das aktive Turnier aus dem Archiv wiederherstellen. Archiveinträge enthalten die Turnierdaten und die zum Zeitpunkt der Archivierung gültigen Einstellungen.
 
