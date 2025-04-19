@@ -334,9 +334,9 @@ Eine Ergebniskategorie hat die folgenden Eigenschaften
 
 <ul>
 <li>Name. Der Kategorie Name ist erforderlich. Lege einen sinnvollen Namen fest um die Kategorie später wiederzuerkennen. Der Name der Kategorie taucht als Überschrift im Ergebnis auf.</li>
-<li>Geschlecht. Geschlecht des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
-<li>Alter. Altersklasse des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
-<li>Bogen. Bogenart des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
+<li>Geschlecht. Geschlecht des Bogenschützen. Wähle einen oder mehrere Werte.</li>
+<li>Alter. Altersklasse des Bogenschützen. Wähle einen oder mehrere Werte.</li>
+<li>Bogen. Bogenart des Bogenschützen. Wähle einen oder mehrere Werte.</li>
 </ul>
 
 Deine Auswahl für Geschlecht, Alter und Bogenart bestimmt, welche Bogenschützen zusammen gewertet werden.
@@ -397,9 +397,9 @@ Eine Regel für automatische Gruppeneinteilung hat die folgenden Parameter
 <li>Name der Regel. Der Name der Regel ist erforderlich. Lege einen sinnvollen Namen fest, um die Regel später wiederzuerkennen.</li>
 <li>Regelbeschreibung. Optionale erweiterte Beschreibung der Regel.</li>
 <li>Gruppengröße. Die maximale Anzahl von Bogenschützen in einer Gruppe.</li>
-<li>Geschlecht. Geschlecht des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
-<li>Alter. Altersklasse des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
-<li>Bogen. Bogenart des Bogenschützen. Wähle eine oder mehrere Optionen.</li>
+<li>Geschlecht. Geschlecht des Bogenschützen. Wähle einen oder mehrere Werte.</li>
+<li>Alter. Altersklasse des Bogenschützen. Wähle einen oder mehrere Werte.</li>
+<li>Bogen. Bogenart des Bogenschützen. Wähle einen oder mehrere Werte.</li>
 </ul>
 
 Die Auswahl für Geschlecht, Alter und Bogen bestimmt, welche Bogenschützen bei der automatischen Gruppeneinteilung in eine Gruppe aufgenommen werden können. Die nach einer Regel erstellten Gruppen enthalten nur Bogenschützen mit diesen Eigenschaften.
