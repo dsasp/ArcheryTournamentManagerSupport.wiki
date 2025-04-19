@@ -86,8 +86,7 @@ Du kannst Anmeldungen aus einer csv-Datei importieren. Die Import-Funktion ist a
 
 Auf dem Import-Bildschirm werden wichtige Informationen über das Format der csv-Datei angezeigt. Lies die Informationen sorgfältig durch und stelle sicher, dass Deine Datei den Formatvorgaben entspricht.
 
-#### Schritte zum Importieren von Anmeldungen
-
+Schritte zum Importieren von Anmeldungen:
 <ol>
 <li>Stelle sicher, dass die Datei das erforderliche Format hat.</li>
 <li>Stelle sicher, dass die Datei die Erweiterung „.csv“ hat.</li>
