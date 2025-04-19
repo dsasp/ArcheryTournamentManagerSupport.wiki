@@ -518,5 +518,5 @@ Falls du ein Problem meldest stelle bitte sicher das folgende Information in der
 <ul>
 <li>Beschreibung des Problems mit einer Beschreibung der Schritte/Aktionen die zum Problem geführt haben.</li>
 <li>App Version (siehe 'Über Bogensport Turnier Manager')</li>
-<li>MacOS Version und Art Computers</li>
+<li>MacOS Version und Art des verwendeten Computers</li>
 </ul>
