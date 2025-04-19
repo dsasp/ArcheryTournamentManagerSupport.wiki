@@ -37,7 +37,7 @@ Du kannst die Pro-Version über einen In-App-Kauf erwerben. Lade die App aus dem
 
 ## Turnier
 
-Ein Turnier besteht aus einem oder mehreren Turniertagen. An jedem Turniertag kann es einen oder mehrere Wettbewerbe geben. ZU einem Turnier gehören auch die Turnier-Anmeldungen, d.h. alle Bogenschützen die sich für das Turnier angemeldet haben.
+Ein Turnier besteht aus einem oder mehreren Turniertagen. An jedem Turniertag kann es einen oder mehrere Wettbewerbe geben. Zu einem Turnier gehören auch die Turnier-Anmeldungen, d.h. alle Bogenschützen die sich für das Turnier angemeldet haben.
 
 Es gibt immer nur ein „aktives Turnier“. Das aktive Turnier ist das Turnier, mit dem Du in der App arbeitest. 
 
