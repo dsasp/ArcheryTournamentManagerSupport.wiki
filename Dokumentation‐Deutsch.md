@@ -64,7 +64,7 @@ Du kannst Bogenschützen bei Bedarf auch wieder vom Turnier abmelden. Dadurch wi
 
 Anmeldungen werden vom Startbildschirm aus verwaltet. Klicke auf der linken Seite auf 'Anmeldungen'.
 
-### Startnummer
+#### Startnummer
 
 Jeder Bogenschütze erhält bei der Anmeldung eine eindeutige Startnummer.
 
@@ -80,7 +80,7 @@ folgende Bedingungen zutreffen:
  
 Sind bereits Anmeldungen vorhanden werden neue Startnummern zugewiesen. Sind die Startnummern in der csv-Datei nicht eindeutig bekommst Du einen Hinweis. Du musst die Startnummern in der Datei korrigieren um den Import durchführen zu können.
 
-### Importieren von Anmeldungen
+#### Importieren von Anmeldungen
 
 Du kannst Anmeldungen aus einer csv-Datei importieren. Die Import-Funktion ist auf dem Anmeldungen-Bildschirm verfügbar. Klicke auf das Import-Symbol um den Import-Bildschirm zu öffnen.
 
