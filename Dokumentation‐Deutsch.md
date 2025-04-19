@@ -60,7 +60,7 @@ Du kannst Bogenschützen einzeln anmelden oder Anmeldungen aus einer csv-Datei (
 
 Die zu importierende csv-Datei muss ein bestimmtes Format haben. Details zum Format findest Du auf dem Importbildschirm.
 
-Du kannst Bogenschützen bei Bedarf auch wieder vom Turnier abmelden. Dadurch wird der/die Schütze(n) aus der Liste der angemeldeten Bogenschützen und aus allen Wettbewerben, Mannschaften und Ergebnissen entfernt.
+Du kannst Bogenschützen bei Bedarf auch wieder vom Turnier abmelden. Dadurch wird der/die Schütze(n) aus der Liste der angemeldeten Bogenschützen und aus allen Wettbewerben, Mannschaften und Ergebnissen des aktiven Turniers entfernt.
 
 Anmeldungen werden vom Startbildschirm aus verwaltet. Klicke auf der linken Seite auf 'Anmeldungen'.
 
