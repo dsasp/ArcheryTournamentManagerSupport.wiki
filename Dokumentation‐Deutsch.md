@@ -154,7 +154,7 @@ Jede Gruppe hat eine Nummer, d.h. die Gruppen heissen 'Gruppe 1', Gruppe 2, usw.
 
 Die Gruppeneinteilung kann manuell erfolgen oder Du kannst eine automatische, regelbasierte Gruppeneinteilung durchführen. Du kannst auch eine Kombination aus beiden Verfahren verwenden. Bitte beachte, dass Du die automatische Gruppeneinteilung ausführen musst bevor Du manuell Gruppen erstellst. Die automatische Gruppenzuweisung ist nur verfügbar solange keine Gruppen vorhanden sind.
 
-Du kannst Bogenschützen per 'Drag & Drop' zwischen Gruppen verschieben. Die Liste auf der rechten Seite des Gruppen Bildschirms zeigt alle Schützen die in keiner Gruppe sind. Verwende 'Drag & Drop' um Bogenschützen aus der Liste in eine Gruppe zu verschieben.
+Du kannst Bogenschützen per 'Drag & Drop' zwischen Gruppen verschieben. Die Liste auf der rechten Seite des Gruppen Bildschirms (Überschrift 'In keiner Gruppe') zeigt alle Schützen die in keiner Gruppe sind. Verwende 'Drag & Drop' um Bogenschützen aus der Liste in eine Gruppe zu verschieben. Alle Bogenschützen müssen einer Gruppe zugewiesen werden.
 
 <b>Die Anzahl der Bogenschützen in einer Gruppe wird beim manuellen Verschieben von Bogenschützen in eine Gruppe nicht überprüft.</b>. Es liegt an Dir sicherzustellen, dass die Anzahl der Schützen in einer Gruppe in Ordnung ist. Die aktuelle Anzahl der Bogenschützen in der Gruppe wird rechts neben der Gruppennummer angezeigt.
 
