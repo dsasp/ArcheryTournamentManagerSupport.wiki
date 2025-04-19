@@ -503,3 +503,20 @@ Hinweis: Überprüfe vor dem Drucken das Papierformat in den Einstellungen. Stel
 ## Informationen zum Datenschutz
 
 Alle Daten werden lokal auf dem Gerät gespeichert. Wenn Sie die App entfernen, werden alle Benutzerdaten gelöscht. Es findet keine automatische Übertragung von Daten auf andere Geräte statt. Die App kann offline genutzt werden, aber In-App-Käufe und der Zugriff auf die Dokumentation erfordern einen Internetzugang.
+
+## Probleme melden / Fragen / Verbesserungsvorschläge
+
+Es gibt zwei Möglichkeiten Problem zu melden, Fragen zur App zu stellen oder Vorschläge zur Verbesserung der App zu machen.
+
+<ul>
+<li>Schicke eine E-Mail an die in der App unter 'Über Bogensport Turnier Manager' angezeigte E-Mail Adresse</li>
+<li>Öffne einen Issue in diesem GitHub repository (falls du dich mit GitHub auskennst)</li>
+</ul>
+
+Falls du ein Problem meldest stelle bitte sicher das folgende Information in der E-Mail / im Issue vorhanden ist:
+
+<ul>
+<li>Beschreibung des Problems mit einer Beschreibung der Schritte/Aktionen die zum Problem geführt haben.</li>
+<li>App Version (siehe 'Über Bogensport Turnier Manager')</li>
+<li>MacOS Version und Art Computers</li>
+</ul>
