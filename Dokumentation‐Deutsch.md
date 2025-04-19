@@ -500,11 +500,11 @@ Du kannst den Druckdialog verwenden um Daten als PDF-Datei zu exportieren anstat
 
 Hinweis: Überprüfe vor dem Drucken das Papierformat in den Einstellungen. Stelle sicher, dass das Papierformat richtig eingestellt ist.
 
-## Informationen zum Datenschutz
+# Informationen zum Datenschutz
 
 Alle Daten werden lokal auf dem Gerät gespeichert. Wenn Sie die App entfernen, werden alle Benutzerdaten gelöscht. Es findet keine automatische Übertragung von Daten auf andere Geräte statt. Die App kann offline genutzt werden, aber In-App-Käufe und der Zugriff auf die Dokumentation erfordern einen Internetzugang.
 
-## Probleme melden / Fragen / Verbesserungsvorschläge
+# Probleme melden / Fragen / Verbesserungsvorschläge
 
 Es gibt zwei Möglichkeiten Problem zu melden, Fragen zur App zu stellen oder Vorschläge zur Verbesserung der App zu machen.
 
