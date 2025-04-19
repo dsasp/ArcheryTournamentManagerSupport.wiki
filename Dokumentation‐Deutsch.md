@@ -97,7 +97,7 @@ Anmerkung 1): Folgende Werte für Geschlecht sind in der csv-Datei erlaubt: „m
 
 Du kannst Mannschaften erstellen und Bogenschützen zu diesen Mannschaften hinzufügen. Die Wettkampfergebnisse enthalten dann auch die Mannschaftsergebnisse. Das Mannschaftsergebnis ist die Summe der Ergebnisse der Teammitglieder. Ein Bogenschütze kann immer nur in einer Mannschaft sein. Die Teammitglieder können jedes Alter oder Geschlecht haben und jeden Bogentyp verwenden.
 
-Verwalten Mannschaften auf dem Startbildschirm. Klicke auf der linken Seite auf „Mannschaften“.
+Gehe zum Startbildschirm und klicke auf der linken Seite auf „Mannschaften“ um Mannschaften zu verwalten.
 
 ### Turniertage
 
