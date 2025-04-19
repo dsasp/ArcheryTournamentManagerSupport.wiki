@@ -90,7 +90,7 @@ Schritte zum Importieren von Anmeldungen:
 <ol>
 <li>Stelle sicher, dass die Datei das erforderliche Format hat.</li>
 <li>Stelle sicher, dass die Datei die Erweiterung „.csv“ hat.</li>
-<li>Wähle das in der Datei verwendete Trennzeichen (Komma oder Semikolon).</li>
+<li>Wähle das in der Datei verwendete Trennzeichen. Komma oder Semikolon werden als Trennzeichen unterstützt.</li>
 <li>Markiere „Datei enthält eine Kopfzeile“ wenn die erste Zeile der Datei eine Kopfzeile ist.</li>
 <li>Klicke auf das Ordnersymbol um die Importdatei auszuwählen. Der Dialog zeigt nur '.csv'-Dateien an.
 Wähle die richtige Datei aus und klicke auf Öffnen.</li>
