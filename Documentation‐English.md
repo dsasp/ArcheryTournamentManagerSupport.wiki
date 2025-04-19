@@ -362,6 +362,7 @@ automatically convert mixed / lowercase input to uppercase.
 <p>
 Note: if you plan to import registrations from a csv file you must ensure
 values for bow style in the csv file are defined in settings before starting the import.
+The spelling in the csv file does not matter. The app automatically converts the values to capital letters.
 </p>
 
 
