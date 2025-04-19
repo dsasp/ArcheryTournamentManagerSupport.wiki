@@ -140,7 +140,7 @@ Du musst die Teilnehmer eines Wettbewerbs festlegen. Teilnehmer eines Wettkampfe
 
 Gehe zum Startbildschirm und klicke links auf „Wettbewerbname“, klicke anschliessend auf Teilnehmer 'Bearbeiten'.
 
-Der Bildschirm zur Verwaltung der Teilnehmer zeigt die Liste der für das Turnier angemeldeten Bogenschützen an. Bogenschützen, die bereits für den Wettbewerb ausgewählt wurden, haben ein grünes Symbol vor ihrem Namen. Bogenschützen, die nicht für den Wettbewerb ausgewählt sind, haben ein rotes Symbol.
+Der Bildschirm zur Verwaltung der Teilnehmer zeigt eine Liste der für das Turnier angemeldeten Bogenschützen an. Bogenschützen, die bereits für den Wettbewerb ausgewählt wurden, haben ein grünes Symbol vor ihrem Namen. Bogenschützen, die nicht für den Wettbewerb ausgewählt sind, haben ein rotes Symbol.
 
 Wähle Bogenschützen die Du zum Wettbewerb hinzufügen möchtest indem Du auf den Namen klickst. Halte die Befehlstaste (command-Taste) gedrückt und klicke auf mehrere Namen, um mehrere Bogenschützen auszuwählen. Klicke auf das Personensymbol mit dem „+“-Zeichen, um die Auswahl zum Wettbewerb hinzuzufügen. Klicke auf das Personensymbol mit dem „-“-Zeichen, um die ausgewählten Schützen aus dem Wettbewerb zu entfernen. Klicke auf „Fertig“, um den Bildschirm zu schließen.
 
@@ -148,8 +148,9 @@ Mit der Suchoption kannst du gezielt nach Schützen suchen. Gib einen Suchbegrif
 
 #### Gruppen 
 
-Bogenschützen, die an einem Wettbewerb teilnehmen, werden in Gruppen organisiert. Jede Gruppe bekommt eine Nummer, d.h.
-die Gruppen heissen 'Gruppe 1', Gruppe 2, usw.
+Bogenschützen, die an einem Wettbewerb teilnehmen, werden in Gruppen organisiert. Die Bogenschützen in einer Gruppe schiessen zusammen. 
+
+Jede Gruppe hat eine Nummer, d.h. die Gruppen heissen 'Gruppe 1', Gruppe 2, usw.
 
 Die Gruppeneinteilung kann manuell erfolgen oder Du kannst eine automatische, regelbasierte Gruppeneinteilung durchführen. Du kannst auch eine Kombination aus beiden Verfahren verwenden. Bitte beachte, dass Du die automatische Gruppeneinteilung ausführen musst bevor Du manuell Gruppen erstellst. Die automatische Gruppenzuweisung ist nur verfügbar solange keine Gruppen vorhanden sind.
 
