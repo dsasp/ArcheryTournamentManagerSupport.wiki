@@ -109,9 +109,9 @@ Gehe zum Startbildschirm und klicke auf der linken Seite auf „Mannschaften“ 
 
 ### Turniertage
 
-Ein Turniertag hat ein Datum und umfasst einen oder mehrere Wettkämpfe, die an diesem Tag stattfinden.
+Ein Turniertag umfasst einen oder mehrere Wettbewerbe.
 
-Verwalte Turniertage vom Startbildschirm aus. Klicken auf der linken Seite auf „Turnier“, um Turniertage zu erstellen, zu aktualisieren und zu löschen.
+Verwalte Turniertage vom Startbildschirm aus. Klicken auf der linken Seite auf „Turnier“, um Turniertage zu erstellen, zu aktualisieren und zu löschen. Dort kannst Du auch die Wettbewerbe für jeden Tag verwalten.
 
 
 ### Wettbewerbe
@@ -123,7 +123,7 @@ Der Wettbewerb-Bildschirm ermöglicht die Verwaltung der Teilnehmern, die Verwal
 Verwalte Wettbewerbe vom Startbildschirm aus.
 
 <ul>
-<li>Um Wettbewerbe zu erstellen oder zu löschen, klicke links auf „Turnier“.</li>
+<li>Um Wettbewerbe zu erstellen, zu bearbeiten oder zu löschen, klicke links auf „Turnier“.</li>
 <li>Um Teilnehmer, Bogenschützen-Gruppen und erzielte Punkte zu verwalten und das Ergebnis eines Wettkampfes anzuzeigen, klicke links auf „Wettbewerbname“.</li>
 </ul>
 
@@ -131,7 +131,7 @@ Verwalte Wettbewerbe vom Startbildschirm aus.
 
 Du musst die Teilnehmer eines Wettbewerbs festlegen. Teilnehmer eines Wettkampfes müssen für das Turnier angemeldet sein.
 
-Gehe zum Startbildschirm und klicke links auf den „Wettbewerbname“, dann klicke auf 'Teilnehmer'.
+Gehe zum Startbildschirm und klicke links auf „Wettbewerbname“, klicke anschliessend auf Teilnehmer 'Bearbeiten'.
 
 Der Bildschirm zur Verwaltung der Teilnehmer zeigt die Liste der für das Turnier angemeldeten Bogenschützen an. Bogenschützen, die bereits für den Wettbewerb ausgewählt wurden, haben ein grünes Symbol vor ihrem Namen. Bogenschützen, die nicht für den Wettbewerb ausgewählt sind, haben ein rotes Symbol.
 
