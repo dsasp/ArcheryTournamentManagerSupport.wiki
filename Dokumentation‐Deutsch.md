@@ -504,7 +504,7 @@ Hinweis: Überprüfe vor dem Drucken das Papierformat in den Einstellungen. Stel
 
 Alle Daten werden lokal auf dem Gerät gespeichert. Wenn Sie die App entfernen, werden alle Benutzerdaten gelöscht. Es findet keine automatische Übertragung von Daten auf andere Geräte statt. Die App kann offline genutzt werden, aber In-App-Käufe und der Zugriff auf die Dokumentation erfordern einen Internetzugang.
 
-# Probleme melden / Fragen / Verbesserungsvorschläge
+# Fragen, Probleme melden, Verbesserungsvorschläge
 
 Es gibt zwei Möglichkeiten Problem zu melden, Fragen zur App zu stellen oder Vorschläge zur Verbesserung der App zu machen.
 
