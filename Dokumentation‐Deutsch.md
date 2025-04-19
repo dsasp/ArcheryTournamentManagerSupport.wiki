@@ -70,7 +70,7 @@ Jeder Bogenschütze erhält bei der Anmeldung eine eindeutige Startnummer.
 
 Die App weist die Startnummer automatisch zu wenn Bogenschützen einzeln registriert werden. 
 
-Wenn Du Anmeldungen aus einer csv-Datei importierst verwendet die App die Startnummer aus der csv-Datei falls 
+Wenn Du Anmeldungen aus einer csv-Datei importierst verwendet die App die Startnummern aus der csv-Datei falls 
 folgende Bedingungen zutreffen: 
 
 <ul>
