@@ -105,11 +105,12 @@ Wähle die richtige Datei aus und klicke auf Öffnen.</li>
 
 Anmerkung 1): 
 
-Ein unbekannter Wert bedeutet bei „Altersklasse“ oder „Bogen“ dass der Wert in der Datei noch nicht in den Einstellungen konfiguriert wurde. Du musst die in der csv-Datei verwendeten Werte für Altersklasse und Bogen vor dem Import in den Einstellungen konfigurieren. Gross-/Kleinschreibung muss dabei beachtet werden.
+Ein unbekannter Wert bedeutet bei „Altersklasse“ oder „Bogen“ dass der Wert in der Datei noch nicht in den Einstellungen konfiguriert wurde. Du musst die in der csv-Datei verwendeten Werte für Altersklasse und Bogen vor dem Import in den Einstellungen konfigurieren, oder die Werte in der Datei anpassen. Gross-/Kleinschreibung muss dabei beachtet werden.
+Die in den Einstellungen konfigurierten Werte müsse genau den Werten in der Datei entsprechen.
 
-Bei Geschlecht sind nur bestimmte Werte in der csv-Datei erlaubt. Erlaubte Werte für Geschlecht sind:
+Für Geschlecht sind nur festgelegte Werte in der csv-Datei erlaubt. Erlaubte Werte für Geschlecht sind:
 „m"  „männlich“  „Männer“  „Herren“  „w“  „weiblich“  „Damen“  „Frauen“ oder „d“ bzw. „diverse“. 
-Gross-/Kleinschreibung wird hier ignoriert.
+Gross-/Kleinschreibung wird hier ignoriert, d.h. alle Schreibweisen für die obigen Werte sind in der Datei zulässig.
 </p>
 
 ### Mannschaften
