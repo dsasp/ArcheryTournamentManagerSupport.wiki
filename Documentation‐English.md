@@ -402,9 +402,9 @@ A result category has the following properties
 
 <ul>
 <li>Category name. Name is required. Set a useful name to recognize the category later on.</li>
-<li>Gender. Archer gender. Select one or multiple options.</li>
-<li>Age. Archer age group. Select one or multiple options.</li>
-<li>Bow style. Archer bow style. Select one or multiple options.</li>
+<li>Gender. Archer gender. Select one or multiple values.</li>
+<li>Age. Archer age group. Select one or multiple values.</li>
+<li>Bow style. Archer bow style. Select one or multiple values.</li>
 </ul>
 
 Your choice for gender, age and bow style determines which archers are scored together. 
@@ -446,7 +446,7 @@ Go to the result screen and click on 'Result Categories' at the top. You will se
 in the list. Checkmark it to include it in the result, uncheck to exclude.
 </p>
 
-#### Archers missing in the result
+#### Archers missing from result
 
 If you find some archers are not included in the result, you must check the bow styles and age groups
 of these archers and ensure there is a result category that covers them.
@@ -479,11 +479,11 @@ A grouping rule has the following parameters
 
 <ul>
 <li>Rule name. Rule name is required. Set a useful name to recognize the rule later on.</li>
-<li>Rule description. Optional extended group description.</li>
+<li>Rule description. Optional extended rule description.</li>
 <li>Group size. The maximum number of archers in a group.</li>
-<li>Gender. Archer gender. Select one or multiple options.</li>
-<li>Age. Archer age group. Select one or multiple options.</li>
-<li>Bow style. Archer bow style. Select one or multiple options.</li>
+<li>Gender. Archer gender. Select one or multiple values.</li>
+<li>Age. Archer age group. Select one or multiple values.</li>
+<li>Bow style. Archer bow style. Select one or multiple values.</li>
 </ul>
 
 Your choice for gender, age and bow style determines which archers can be put into
