@@ -108,14 +108,20 @@ if the file has no header row.</li>
 <li>Click on the folder icon to select the import file. The dialog does show '.csv' files only.</li>
 <li>Select the file then click on Open.</li>
 <li>Review the information shown. If the app was able to read the file, it will show the list of
-archers read from the file. Each row does show the archer name and columns for Gender 1), Age and Bow.
-A green checkmark indicates the value is OK. A red X does indicate the value is unknown.
-This is usually because values for 'Age' or 'Bow' are not yet configured in settings.
-You must configure values for age and bow used in the csv file before you can import them.</li>
+registrations read from the file. Each row does show archer name, gender , age and bow style.
+<ul>
+<li>A green checkmark indicates the value is OK.</li>
+<li>A red X does indicate the value is unknown or not permitted (see Note 1 below).</li>
+</ul>
 <li>Click on the import icon to import data shown.</li>
 </ol>
 
-Note 1): The value for Gender in the csv file can be any of 'm', 'male', 'men', 'gentlemen', 'f', 'female', 'ladies', 'women' or 'd' or 'diverse'. The value can be uppercase, lowercase or mixed case.
+Note 1):
+
+An unknown value for “Age” or “Bow” means that the value in the file has not yet been configured in the settings. You must configure "Bow" and "Gender" values used in the csv file in the app-settings before importing.
+Capitalization must be taken into account.
+
+Only certain values are permitted in the csv file for gender. Permitted values for gender are 'm' 'male' 'men' 'gentlemen' 'f'  'female' 'ladies' 'women' or 'd' or 'diverse'. Capitalization is ignored for gender.
 
 
 ### Teams
