@@ -207,9 +207,14 @@ Gehe zum Startbildschirm und klicke auf den Namen des Wettbewerbs auf der linken
 
 Auf dem Bildschirm für die Wertungseingabe kannst Du die erzielten Punkte und die Werte für die Tie-Break Kriterien eingeben.
 
-Der Wertungsbildschirm ist nach Gruppen gegliedert. Wenn Du den Wertungsbildschirm öffnest, sind alle Gruppen eingeklappt, d.h. es sind nur die Gruppennummern zu sehen. Klicke auf '>', um die Bogenschützen einer Gruppe anzuzeigen. Klicke auf '^', um die Schützen wieder auszublenden.
+Der Wertungsbildschirm ist nach Gruppen gegliedert. Wenn Du den Wertungsbildschirm öffnest, sind alle Gruppen eingeklappt, d.h. es sind nur die Gruppennamen zu sehen. Klicke auf '>', um die Bogenschützen einer Gruppe anzuzeigen. Klicke auf '^', um die Schützen wieder auszublenden.
 
-Der farbige Kreis vor jeder Gruppe zeigt den Status der Gruppe an. Rot bedeutet, dass keine Wertung vorhanden ist. Gelb bedeutet, dass bereits einige Wertungen eingegeben wurden. Grün bedeutet, dass die Wertungen für alle Bogenschützen in der Gruppe  vorhanden sind.
+Der farbige Kreis vor jeder Gruppe zeigt den Status der Gruppe an. 
+<ul>
+<li>Rot bedeutet, dass keine Wertung vorhanden ist.</li>
+<li>Gelb bedeutet, dass bereits einige Wertungen eingegeben wurden.</li>
+<li>Grün bedeutet, dass die Wertungen für alle Bogenschützen in der Gruppe vorhanden sind.</li>
+</ul>
 
 Verwende die Suchfunktion um gezielt Bogenschützen zu finden. <b>Gib den Suchtext ein und drücken dann die Eingabetaste.</b> Bei der Suche wird nicht zwischen Groß- und Kleinschreibung unterschieden. Klicke auf das 'X' in der Suchleiste, um den Suchtext zu löschen.
 
