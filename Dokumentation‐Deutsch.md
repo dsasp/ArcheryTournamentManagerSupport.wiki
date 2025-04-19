@@ -334,9 +334,9 @@ Eine Ergebniskategorie hat die folgenden Eigenschaften
 
 <ul>
 <li>Name. Der Kategorie Name ist erforderlich. Lege einen sinnvollen Namen fest um die Kategorie später wiederzuerkennen. Der Name der Kategorie taucht als Überschrift im Ergebnis auf.</li>
-<li>Geschlecht. Geschlecht des Bogenschützen. Wähle einen oder mehrere Werte.</li>
-<li>Alter. Altersklasse des Bogenschützen. Wähle einen oder mehrere Werte.</li>
-<li>Bogen. Bogenart des Bogenschützen. Wähle einen oder mehrere Werte.</li>
+<li>Geschlecht. Geschlecht der Bogenschützen. Wähle einen oder mehrere Werte.</li>
+<li>Alter. Altersklasse der Bogenschützen. Wähle einen oder mehrere Werte.</li>
+<li>Bogen. Bogenart der Bogenschützen. Wähle einen oder mehrere Werte.</li>
 </ul>
 
 Deine Auswahl für Geschlecht, Alter und Bogenart bestimmt, welche Bogenschützen zusammen gewertet werden.
@@ -397,18 +397,18 @@ Eine Regel für automatische Gruppeneinteilung hat die folgenden Parameter
 <li>Name der Regel. Der Name der Regel ist erforderlich. Lege einen sinnvollen Namen fest, um die Regel später wiederzuerkennen.</li>
 <li>Regelbeschreibung. Optionale erweiterte Beschreibung der Regel.</li>
 <li>Gruppengröße. Die maximale Anzahl von Bogenschützen in einer Gruppe.</li>
-<li>Geschlecht. Geschlecht des Bogenschützen. Wähle einen oder mehrere Werte.</li>
-<li>Alter. Altersklasse des Bogenschützen. Wähle einen oder mehrere Werte.</li>
+<li>Geschlecht. Geschlecht der Bogenschützen. Wähle einen oder mehrere Werte.</li>
+<li>Alter. Altersklasse der Bogenschützen. Wähle einen oder mehrere Werte.</li>
 <li>Bogen. Bogenart des Bogenschützen. Wähle einen oder mehrere Werte.</li>
 </ul>
 
-Die Auswahl für Geschlecht, Alter und Bogen bestimmt, welche Bogenschützen bei der automatischen Gruppeneinteilung in eine Gruppe aufgenommen werden können. Die nach einer Regel erstellten Gruppen enthalten nur Bogenschützen mit diesen Eigenschaften.
+Die Auswahl für Geschlecht, Alter und Bogen bestimmt welche Bogenschützen bei der automatischen Gruppeneinteilung in eine Gruppe aufgenommen werden können. Die nach einer Regel automatisch erstellten Gruppen enthalten nur Bogenschützen mit diesen Eigenschaften.
 
 #### Gruppierungsregel 'Zufällig'
 
 Die App enthält eine vordefinierten Regel namens 'Zufällig'. Diese Regel führt eine zufällige Zuweisung von Bogenschützen zu Gruppen durch. Wenn sie angewendet wird, werden alle Bogenschützen, die an einem Wettkampf teilnehmen, automatisch einer Gruppe zugewiesen. Du kannst nur den Wert für die Gruppengröße einstellen. Die Bogenschützen werden nach dem Zufallsprinzip ausgewählt und Gruppen mit der angegebenen Größe zugewiesen.
 
-Diese spezielle Gruppe kann nicht gelöscht werden und die Regel wird immer nach den benutzerdefinierten Regeln angewendet. Du kannst die Regel nicht per 'Drag & Drop' vom Ende der Liste verschieben.
+Diese spezielle Gruppe kann nicht gelöscht werden und die Regel wird immer als letzte Regeln angewendet. Du kannst die Regel auch nicht per 'Drag & Drop' vom Ende der Liste nach oben verschieben.
 
 #### Beispiel für eine Gruppierungsregel
 
@@ -431,15 +431,17 @@ Die neue Regel erscheint nun auf dem Bildschirm, auf dem Du die automatische Zuo
 
 #### Reihenfolge der Gruppierungsregeln
 
-Sobald Du die Gruppierungsregeln definiert hasts, solltest Du sie neu anordnen. Die Reihenfolge der Regeln legt die Reihenfolge fest, in der die Regeln angewendet werden. Die Regel ganz oben wird zuerst angewendet. Das Anordnen kann in den Einstellungen oder unmittelbar vor dem Start der automatischen Gruppenzuweisung vorgenommen werden.
+Sobald Du die Gruppierungsregeln definiert hast, solltest Du sie neu anordnen. Die Position legt die Reihenfolge fest, in der die Regeln angewendet werden. Die Regel ganz oben wird zuerst angewendet. 
 
-Die App wendet die erste Gruppierungsregel auf alle Bogenschützen an, die an einem Wettbewerb teilnehmen. Sobald dies abgeschlossen ist, wird die nächste Regel auf die verbleibenden Bogenschützen angewandt. Dieser Vorgang wird so lange wiederholt, bis alle Bogenschützen, die einer Regel entsprechen, zugeordnet wurden.
+Die App wendet die erste Regel auf alle Bogenschützen an, die an einem Wettbewerb teilnehmen. Sobald dies abgeschlossen ist, wird die nächste Regel auf die verbleibenden Bogenschützen angewandt. Dieser Vorgang wird so lange wiederholt, bis alle Bogenschützen, die einer ausgewählten Regel entsprechen, zugeordnet wurden.
+
+Das Anordnen kann in den Einstellungen oder unmittelbar vor dem Start der automatischen Gruppenzuweisung vorgenommen werden.
 
 #### Bogenschützen, die keiner Gruppe zugeordnet sind
 
 Es ist möglich, dass nach Abschluss der automatischen Gruppenzuordnung nicht alle Bogenschützen einer der Gruppen zugeordnet wurden. Nicht zugewiesene Schützen erscheinen dann rechts unter „In keiner Gruppe“.
 
-Wenn dies der Fall ist, musst Du die Bogenarten und Altersklassen dieser Bogenschützen überprüfen.
+Wenn dies der Fall ist, solltest Du zuerst die Bogenarten und Altersklassen dieser Bogenschützen überprüfen. 
 
 Stelle sicher, dass
 
@@ -453,19 +455,21 @@ Stelle sicher, dass
 Die erweiterten Einstellungen für automatische Gruppeneinteilung sind nicht unter Einstellungen verfügbar.
 Du kannst sie auf dem Bildschirm auswählen, auf dem Du die automatische Gruppenzuweisung startest.
 
-Auffüllen von Gruppen
+<b>Auffüllen von Gruppen</b>
 
 Die automatische Gruppenzuweisung erstellt Gruppen, die nur Schützen mit ausgewählten Eigenschaften enthalten. Die letzte Gruppe, die durch eine Regel erstellt wird, kann weniger Bogenschützen enthalten als in der Gruppengröße der Regel angegeben, da es möglicherweise nicht genügend Bogenschützen mit passenden Eigenschaften gibt.
 
 Aktiviere das Kontrollkästchen „Gruppen automatisch auffüllen“, um das Hinzufügen von Bogenschützen mit beliebigen Bogenstilen zur letzten, unvollständigen Gruppe, die durch eine Regel erstellt wurde, zu ermöglichen. Es werden so lange Bogenschützen hinzugefügt, bis die in der Regel festgelegte Gruppengröße erreicht ist. Geschlecht und Alter des Bogenschützen müssen mit der Regel übereinstimmen, aber der Bogenstil kann beliebig sein.
 
-Gruppeneinteilung nach Punktzahl
+<b>Gruppeneinteilung nach Punktzahl</b>
 
-Diese Funktion erlaubt es, das Ergebnis eines bereits abgeschlossenen Wettbewerbs für die Gruppenzuordnung zu berücksichtigen. Um diese Funktion nutzen zu können, muss es mindestens einen weiteren Wettbewerb geben.
+Diese Funktion erlaubt es, das Ergebnis eines vorherigen Wettbewerbs für die Gruppenzuordnung zu berücksichtigen. Um diese Funktion nutzen zu können, muss es mindestens einen weiteren Wettbewerb geben.
 
 Wenn Du das Häkchen bei „Gruppeneinteilung nach Punktzahl“ setzt, erhälst Du eine Liste von Wettbewerben, aus der Du auswählen kannst. Es werden nur Wettbewerbe mit einem Datum vor dem Datum des aktuellen Wettbewerbs angezeigt.
 
-Wähle den gewünschten Wettbewerb aus und starte dann die automatische Gruppenzuordnung. Die App wendet weiterhin die ausgewählte(n) Gruppierungsregel(n) an, führt aber auch eine Gruppenzuordnung auf der Grundlage der im zuvor ausgewählten Wettbewerb erzielten Punkte durch. Bogenschützen, die der Regel entsprechen, werden nach erzielten Punkten in absteigender Reihenfolge in Gruppen eingeteilt, d.h. die Bogenschützen mit der höchsten Punktzahl werden in einer Gruppe zusammengefasst.
+Wähle den gewünschten Wettbewerb aus und starte dann die automatische Gruppenzuordnung. Die App wendet weiterhin die ausgewählten Gruppierungsregeln an, berücksichtigt aber zusätzlich die im zuvor ausgewählten Wettbewerb erzielten Punkte. 
+
+Bogenschützen, die der Regel entsprechen, werden nach ihrer zuvor erzielten Punktzahl in absteigender Reihenfolge in Gruppen eingeteilt, d.h. Bogenschützen mit der höchsten Punktzahl kommen in die erste Gruppe. Die letzte Gruppe enthält die Bogenschützen mit der niedrigsten Punktzahl. Innerhalb einer Gruppe hat der erste Schütze die höchste Punktzahl.
 
 
 ### Punkte Gleichstand / Tie-Break Kriterien
