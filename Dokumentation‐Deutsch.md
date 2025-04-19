@@ -32,7 +32,7 @@ Die kostenlose Version hat die folgenden Einschränkungen:
 
 ### Pro Version kaufen
 
-Du kannst die Pro-Version über einen In-App-Kauf erwerben. Lade die App aus dem App Store herunter und installiere sie. Prüfe ob die App Deine Anforderungen erfüllt, und klicke dann auf dem Startbildschirm auf „Pro-Version kaufen“.
+Du kannst die Pro-Version über einen In-App-Kauf in der kostenlosen Version kaufen. Lade die App aus dem App Store herunter und installiere sie. Prüfe ob die App Deine Anforderungen erfüllt. Klicke für den Kauf auf dem Startbildschirm auf „Pro-Version kaufen“.
 
 
 ## Turnier
