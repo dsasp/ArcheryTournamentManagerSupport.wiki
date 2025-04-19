@@ -52,7 +52,7 @@ Klicke auf der linken Seite auf „Turnier“ um grundlegenden Turniereinstellun
 
 ### Anmeldungen
 
-Bogenschützen müssen zunächst für das Turnier angemeldet werden. Erst danach kannst Du sie als Teilnehmer an Wettbewerben eintragen oder zu Mannschaften hinzufügen. 
+Bogenschützen müssen zunächst für das Turnier angemeldet werden. Erst danach kannst Du sie als Teilnehmer an Wettbewerben eintragen und zu Mannschaften hinzufügen. 
 
 Während des Anmeldevorgangs werden Name, Geschlecht, Altersklasse, die verwendete Bogenart und optional Informationen über den Verein eines Bogenschützen erfasst.
 
