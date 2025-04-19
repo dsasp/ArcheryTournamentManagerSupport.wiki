@@ -37,25 +37,28 @@ Du kannst die Pro-Version über einen In-App-Kauf erwerben. Lade die App aus dem
 
 ## Turnier
 
-Ein Turnier besteht aus einem oder mehreren Turniertagen. Jeder Turniertag kann aus einem oder mehreren Wettbewerben bestehen. Ein Turnier enthält auch die Anmeldungen, d.h. die Bogenschützen, die sich für das Turnier angemeldet haben.
+Ein Turnier besteht aus einem oder mehreren Turniertagen. An jedem Turniertag kann es einen oder mehrere Wettbewerbe geben. ZU einem Turnier gehören auch die Turnier-Anmeldungen, d.h. alle Bogenschützen die sich für das Turnier angemeldet haben.
 
-Es gibt immer nur ein „aktives Turnier“. Das aktive Turnier ist das Turnier, mit dem Du in der App arbeitest. <b>Das aktive Turnier wird automatisch gespeichert, wenn Du die App schließt.</b> Wenn die App wieder geöffnet wird, wird der Zustand des aktiven Turniers zum Zeitpunkt des Schließens wiederhergestellt.
+Es gibt immer nur ein „aktives Turnier“. Das aktive Turnier ist das Turnier, mit dem Du in der App arbeitest. 
 
-Das aktive Turnier kann archiviert werden, und Du kannst das aktive Turnier aus dem Archiv, bei Bedarf, wiederherstellen. Archiveinträge enthalten die Turnierdaten und die zum Zeitpunkt der Archivierung gültigen Einstellungen.
+<b>Das aktive Turnier wird automatisch gespeicher, wenn Du die App schließt.</b> Wenn die App wieder geöffnet wird, wird der Zustand des aktiven Turniers zum Zeitpunkt des Schließens wiederhergestellt.
 
-Verwalte das aktive Turnier vom Startbildschirm aus.
-Auf der rechten Seite des Startbildschirms werden die Daten des aktiven Turniers angezeigt. Der Navigationsbereich auf der linken Seite bietet direkten Zugriff auf Elemente des aktiven Turniers und andere Funktionen.
-Klicke auf der linken Seite auf „Turnier“, um die grundlegenden Turniereinstellungen zu definieren und die Turniertage und Wettbewerbe an jedem Tag zu verwalten.
+Das aktive Turnier kann archiviert werden, und Du kannst das aktive Turnier aus dem Archiv wiederherstellen. Archiveinträge enthalten die Turnierdaten und die zum Zeitpunkt der Archivierung gültigen Einstellungen.
+
+Verwaltet wird das aktive Turnier vom Startbildschirm aus.
+Auf der rechten Seite des Startbildschirms werden wichtige Informationen des aktiven Turniers angezeigt. Der Bereich auf der linken Seite des Startbildschirms bietet direkten Zugriff auf Elemente des aktiven Turniers und andere wichtige Funktionen.
+
+Klicke auf der linken Seite auf „Turnier“ um grundlegenden Turniereinstellungen festzulegen und Turniertage mit Wettbewerben zu konfigurieren.
 
 ### Anmeldungen
 
-Bogenschützen müssen zunächst in der App für das Turnier angemeldet werden. Erst danach kannst Du sie als Teilnehmer an Wettbewerben eintragen oder zu Mannschaften hinzufügen. 
+Bogenschützen müssen zunächst für das Turnier angemeldet werden. Erst danach kannst Du sie als Teilnehmer an Wettbewerben eintragen oder zu Mannschaften hinzufügen. 
 
-Während des Anmeldeprozesses werden Name, Geschlecht, Altersklasse, die verwendete Bogenart und optional Informationen über den Verein eines Bogenschützen erfasst.
+Während des Anmeldevorgangs werden Name, Geschlecht, Altersklasse, die verwendete Bogenart und optional Informationen über den Verein eines Bogenschützen erfasst.
 
-Du kannst Bogenschützen einzeln anmelden oder Anmeldungen aus einer CSV-Datei (durch Komma getrennte Werte) importieren. Du kannst auch eine Kombination aus beide Verfahren verwenden.
+Du kannst Bogenschützen einzeln anmelden oder Anmeldungen aus einer csv-Datei (durch Komma getrennte Werte) importieren. Du kannst auch eine Kombination aus beide Verfahren verwenden.
 
-Die zu importierende CSV-Datei muss ein bestimmtes Format haben. Details zum Format findest Du auf dem Importbildschirm.
+Die zu importierende csv-Datei muss ein bestimmtes Format haben. Details zum Format findest Du auf dem Importbildschirm.
 
 Du kannst Bogenschützen bei Bedarf auch wieder vom Turnier abmelden. Dadurch wird der/die Schütze(n) aus der Liste der angemeldeten Bogenschützen und aus allen Wettbewerben, Mannschaften und Ergebnissen entfernt.
 
@@ -65,9 +68,9 @@ Anmeldungen werden vom Startbildschirm aus verwaltet. Klicke auf der linken Seit
 
 Jeder Bogenschütze erhält bei der Anmeldung eine eindeutige Startnummer.
 
-Die App weist die Startnummer automatisch zu wenn Bogenschützen einzeln registriert werden.
+Die App weist die Startnummer automatisch zu wenn Bogenschützen einzeln registriert werden. 
 
-Wenn Du Anmeldungen aus einer csv-Datei importierst, verwendet die App die Startnummer aus der csv-Datei nur dann, wenn die Startnummern in der csv-Datei eindeutig sind und zum Zeitpunkt des Imports noch keine Anmeldungen vorhanden sind.
+Hinweis: Wenn Du Anmeldungen aus einer csv-Datei importierst, verwendet die App die Startnummer aus der csv-Datei nur dann, wenn die Startnummern in der csv-Datei eindeutig sind und zum Zeitpunkt des Imports noch keine Anmeldungen vorhanden sind.
 
 Sobald Anmeldungen vorhanden sind, ignoriert die Anwendung die Startnummern in der csv-Datei und weist automatisch neue Startnummern zu.
 
