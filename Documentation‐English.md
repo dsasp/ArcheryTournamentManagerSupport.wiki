@@ -401,7 +401,7 @@ and bow style.</b>
 A result category has the following properties
 
 <ul>
-<li>Category name. Name is required. Set a useful name to recognize the category later on.</li>
+<li>Category name. Name is required. Set a useful name to recognize the category later on. The name does appear as heading in the result.</li>
 <li>Gender. Archer gender. Select one or multiple values.</li>
 <li>Age. Archer age group. Select one or multiple values.</li>
 <li>Bow style. Archer bow style. Select one or multiple values.</li>
@@ -534,7 +534,7 @@ Reordering can be done in app settings, or immediately before starting automated
 
 The app will apply the first grouping rule to all archers participating in a competition. Once this
 is completed, the next rule is applied to the remaining archers. This process is 
-repeated until all <b>archers matching a rule</b> have been assigned. 
+repeated until all archers matching a rule have been assigned. 
 
 #### Archers not assigned to a group
 
@@ -555,7 +555,7 @@ The following grouping options are not available on the settings screen.
 <br>
 You can select them on the screen where you start automated group assignment.
 
-Group padding
+<b>Group padding</b>
 <p>
 Automated group assignment does create groups including archers with selected properties only.
 The last group created by a rule can have less archers than specified in the rule's group size because
@@ -565,7 +565,7 @@ Checkmark 'Allow group padding', to allow adding of archers with any bow style t
 Archer gender and age must match the rule, but bow style can be anything.
 </p>
 
-Group by score
+<b>Group by score</b>
 <p>
 This feature allows to consider the result of an already completed competition for group assignment.
 There must be at least one other competition to use this feature.
@@ -574,8 +574,8 @@ If you checkmark 'Group by score', you will get a list of competitions to pick f
 You will only see competitions with a date before the date of the current competition.
 
 Select the competition you want to use, then start automated group assignment. 
-The app does still apply the selected grouping rule(s), but it will also perform group assignment based on points scored in the previously selected competition. Archers matching the rule are put into groups by points scored in descending order, i.e.
-archers with highest number of points scored will be in one group.
+
+Archers who comply with the rule are divided into groups in descending order according to their previous score, i.e. archers with the highest score are placed in the first group. The last group contains the archers with the lowest score. Within a group, the first archer has the highest score.
 </p>
 
 
