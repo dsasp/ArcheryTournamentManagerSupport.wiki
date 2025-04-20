@@ -133,11 +133,13 @@ Erlaubt sind Buchstaben, Zahlen und Sonderzeichen. Das Trennzeichen darf nicht e
 <li>Erlaubte Werte für das weibliche Geschlecht sind „w“ und „weiblich“, zusätzlich wird auch „Damen“ und „Frauen“ akzeptiert.</li>
 <li>Erlaubt sind auch „d“ und „diverse“.</li> 
 </ul>
-Gross-/Kleinschreibung wird bei Geschlecht ignoriert, 
-d.h. alle Schreibweisen für die obigen Werte sind in der csv-Datei zulässig.
 
+Gross-/Kleinschreibung wird bei Geschlecht ignoriert, d.h. alle Schreibweisen für die obigen Werte sind in der csv-Datei zulässig. Die erlaubten Eingabewerte für Geschlecht werden in der App immer auf "männlich", "weiblich" oder "diverse"
+abgebildet. 
 
+<p>
 Schritte zum Importieren von Anmeldungen:
+</p>
 <ol>
 <li>Stelle sicher, dass die Datei das erforderliche Format hat.</li>
 <li>Stelle sicher, dass die Datei die Erweiterung „.csv“ hat.</li>
