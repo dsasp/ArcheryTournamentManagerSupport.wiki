@@ -58,7 +58,9 @@ Während des Anmeldevorgangs werden Name, Geschlecht, Altersklasse, die verwende
 
 Du kannst Bogenschützen einzeln anmelden oder Anmeldungen aus einer csv-Datei (Datei mit durch Komma getrennten Werten) importieren. Du kannst auch eine Kombination aus beide Verfahren verwenden.
 
-Die zu importierende csv-Datei muss ein bestimmtes Format haben. Details zum Format findest Du auf dem Importbildschirm.
+Die zu importierende csv-Datei muss ein bestimmtes Format haben. Details zum Format findest Du auf dem Importbildschirm, und
+im nachfolgenden Abschnitt Importieren von Anmeldungen.
+
 
 Du kannst Bogenschützen bei Bedarf auch wieder vom Turnier abmelden. Dadurch wird der/die Schütze(n) aus der Liste der angemeldeten Bogenschützen und aus allen Wettbewerben, Mannschaften und Ergebnissen des aktiven Turniers entfernt.
 
@@ -84,7 +86,56 @@ Sind bereits Anmeldungen vorhanden werden neue Startnummern zugewiesen. Sind die
 
 Du kannst Anmeldungen aus einer csv-Datei importieren. Die Import-Funktion ist auf dem Anmeldungen-Bildschirm verfügbar. Klicke auf das Import-Symbol um den Import-Bildschirm zu öffnen.
 
-Auf dem Import-Bildschirm werden wichtige Informationen über das Format der csv-Datei angezeigt. Lies die Informationen sorgfältig durch und stelle sicher, dass Deine Datei den Formatvorgaben entspricht.
+Jede Zeile der csv-Datei muss folgende Datenfelder, getrennt durch Komma oder Semikolon, enthalten:
+
+<b>Startnummer, Nachname, Vorname, Bogenart, Altersklasse, Geschlecht</b>
+
+Das gewählte Trennzeichen, d.h. Komma oder Semikolon, darf nicht in den Datenfelder verwendet werden.
+
+Die erste Zeile der csv-Datei kann eine Kopfzeile sein, d.h. die Zeile enthält keine Daten sondern nur
+die Beschreibung/eine Überschrift der Datenfelder.
+
+Im Anschluss an das Datenfeld 'Geschlecht' können weitere Datenfelder in der Datei enthalten sein.
+Diese werden aber nicht berücksichtigt.
+
+<b>Startnummer</b>
+<br><br>
+Erlaubt ist eine positive, ganze Zahl. Die Startnummer muss eindeutig sein, d.h. sie darf in der Datei
+nicht mehrfach vergeben sein.
+
+<b>Nachname</b>
+
+Erlaubt sind Buchstaben, Zahlen und Sonderzeichen. Das Trennzeichen darf nicht enthalten sein.
+
+<b>Vorname</b>
+
+Erlaubt sind Buchstaben, Zahlen und Sonderzeichen. Das Trennzeichen darf nicht enthalten sein.
+
+<b>Bogenart</b>
+<ul>
+<li>Erlaubt sind Buchstaben, Zahlen und Sonderzeichen. Das Trennzeichen darf nicht enthalten sein.</li>
+<li>Die maximale Länge beträgt 8 Zeichen.</li> 
+<li>Die Schreibweise spielt keine Rolle. Buchstaben werden automatisch in Grossbuchstaben umgewandelt.</li>
+<li>Werte für Bogenart in der Datei müssen vor dem Importieren in den Einstellungen konfiguriert werden.</li> 
+</ul>
+
+<b>Altersklasse</b>
+<ul>
+<li>Erlaubt sind Buchstaben, Zahlen und Sonderzeichen. Das Trennzeichen darf nicht enthalten sein.</li>
+<li>Die maximale Länge beträgt 12 Zeichen.</li> 
+<li>Die Schreibweise ist wichtig. Gross-/Kleinschreibung wird berücksichtigt.</li>
+<li>Werte für Altersklasse in der Datei müssen vor dem Importieren in den Einstellungen konfiguriert werden.</li> 
+</ul>
+
+<b>Geschlecht<b>
+<ul>
+<li>Erlaubte Werte für das männliche Geschlecht sind „m" und „männlich“, zusätzlich wird auch „Männer“ und „Herren“ akzeptiert.</li>
+<li>Erlaubte Werte für das weibliche Geschlecht sind „w“ und „weiblich“, zusätzlich wird auch „Damen“ und „Frauen“ akzeptiert.</li>
+<li>Erlaubt sind auch „d“ und „diverse“.</li> 
+</ul>
+Gross-/Kleinschreibung wird bei Geschlecht ignoriert, 
+d.h. alle Schreibweisen für die obigen Werte sind in der csv-Datei zulässig.
+
 
 Schritte zum Importieren von Anmeldungen:
 <ol>
