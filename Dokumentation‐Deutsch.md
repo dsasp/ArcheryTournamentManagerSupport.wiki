@@ -93,7 +93,7 @@ Beispiele:
 
 `101, Mustermann, Erika, BHR, Erwachsene, weiblich`
 <br>
-`102, Mustermann, Hanse, LB, Erwachsene, männlich`
+`102, Mustermann, Hans, LB, Erwachsene, männlich`
 
 
 Das verwendete Trennzeichen, d.h. Komma oder Semikolon, darf nicht in den eigentlichen Daten/Werten vorkommen.
