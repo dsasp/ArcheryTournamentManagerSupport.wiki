@@ -219,7 +219,7 @@ Mit der Suchoption kannst du gezielt nach Schützen suchen. Gib einen Suchbegrif
 
 #### Gruppen 
 
-Bogenschützen, die an einem Wettbewerb teilnehmen, werden in Gruppen organisiert. Die Bogenschützen in einer Gruppe schiessen zusammen. Alle Bogenschützen müssen einer Gruppe zugewiesen werden.
+Bogenschützen, die an einem Wettbewerb teilnehmen, werden in Gruppen organisiert. Die Bogenschützen in einer Gruppe schiessen zusammen. Alle Bogenschützen im Wettbewerb sollten einer Gruppe zugewiesen werden.
 
 Jede Gruppe hat eine Nummer, d.h. die Gruppen heissen 'Gruppe 1', Gruppe 2, usw.
 
