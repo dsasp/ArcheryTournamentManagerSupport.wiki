@@ -221,8 +221,7 @@ Mit der Suchoption kannst du gezielt nach Schützen suchen. Gib einen Suchbegrif
 
 Definiere einen Filter um nur Anmeldungen mit ganz bestimmten Eigenschaften für die Teilnehmer-Auswahl anzuzeigen.
 
-Du kannst mit Hilfe der Filter Funktion die angezeigten Anmeldungen filtern. Das kann sehr hilfreich sein wenn Du z.B. nur
-Bogenschützen mit ganz bestimmten Eigenschaften als Teilnehmer eines Wettbewerbs festlegen möchtest.
+Du kannst mit Hilfe der Filter Funktion die angezeigten Anmeldungen sehr gezielt filtern. Das ist hilfreich, wenn Du nur Bogenschützen mit ganz bestimmten Eigenschaften als Teilnehmer eines Wettbewerbs festlegen möchtest.
 
 Um eine Filter zu definieren klickst Du
 oben auf 'Filter' und wähle auf dem nächsten Bildschirm die passenden Filter Kriterien. 
