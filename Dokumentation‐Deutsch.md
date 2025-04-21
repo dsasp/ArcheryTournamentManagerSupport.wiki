@@ -207,7 +207,7 @@ Verwalte Wettbewerbe vom Startbildschirm aus.
 
 #### Teilnehmer
 
-Du musst die Teilnehmer eines Wettbewerbs festlegen. Teilnehmer eines Wettkampfes müssen für das Turnier angemeldet sein.
+Du musst die Teilnehmer eines Wettbewerbs festlegen. Teilnehmer eines Wettkampfes werden aus den vorhandenen Turnier-Anmeldungen ausgewählt.
 
 Gehe zum Startbildschirm und klicke links auf „Wettbewerbname“, klicke anschliessend auf Teilnehmer 'Bearbeiten'.
 
