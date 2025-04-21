@@ -111,11 +111,11 @@ nicht mehrfach vergeben sein.
 
 <b>Nachname</b>
 
-Erlaubt sind Buchstaben, Zahlen und Sonderzeichen. Das Trennzeichen darf nicht enthalten sein.
+Erlaubt sind Buchstaben, Zahlen, und Leerzeichen und Sonderzeichen. Das Trennzeichen darf nicht enthalten sein.
 
 <b>Vorname</b>
 
-Erlaubt sind Buchstaben, Zahlen und Sonderzeichen. Das Trennzeichen darf nicht enthalten sein.
+Erlaubt sind Buchstaben, Zahlen, Leerzeichen und Sonderzeichen. Das Trennzeichen darf nicht enthalten sein.
 
 <b>Bogenart</b>
 <ul>
@@ -137,10 +137,10 @@ Erlaubt sind Buchstaben, Zahlen und Sonderzeichen. Das Trennzeichen darf nicht e
 <ul>
 <li>Erlaubte Werte für das männliche Geschlecht sind „m" und „männlich“, zusätzlich wird auch „Männer“ und „Herren“ akzeptiert.</li>
 <li>Erlaubte Werte für das weibliche Geschlecht sind „w“ und „weiblich“, zusätzlich wird auch „Damen“ und „Frauen“ akzeptiert.</li>
-<li>Erlaubt sind auch „d“ und „diverse“.</li> 
+<li>Zusätzlich erlaubt ist auch „d“ und „diverse“.</li> 
 </ul>
 
-Gross-/Kleinschreibung wird bei den Werten im Datenfeld Geschlecht ignoriert. Alle Schreibweisen für die obigen Werte sind in der csv-Datei zulässig. Die Eingabewerte für Geschlecht in der csv-Datei werden beim Importieren, je nach Wert, entweder in "männlich", "weiblich" oder in "diverse" umgewandelt.
+Gross-/Kleinschreibung wird bei 'Geschlecht' ignoriert, d.h. alle Schreibweisen für die obigen Werte sind in der csv-Datei zulässig. Die Eingabewerte für Geschlecht in der csv-Datei werden beim Importieren, je nach Wert, entweder in "männlich", "weiblich" oder in "diverse" umgewandelt.
 
 
 <p>
@@ -149,13 +149,13 @@ Schritte zum Importieren von Anmeldungen:
 <ol>
 <li>Stelle sicher, dass die Datei das erforderliche Format hat.</li>
 <li>Stelle sicher, dass die Datei die Erweiterung „.csv“ hat.</li>
-<li>Wähle das in der Datei verwendete Trennzeichen. Komma oder Semikolon werden als Trennzeichen unterstützt.</li>
+<li>Wähle das in der Datei verwendete Trennzeichen (Komma oder Semikolon).</li>
 <li>Markiere „Datei enthält eine Kopfzeile“ wenn die erste Zeile der Datei eine Kopfzeile ist.</li>
 <li>Klicke auf das Ordnersymbol um die Importdatei auszuwählen. Der Dialog zeigt nur '.csv'-Dateien an.
 Wähle die richtige Datei aus und klicke auf Öffnen.</li>
 <li>Überprüfe die angezeigten Informationen. Wenn die Anwendung die Datei lesen konnte, siehst Du eine Liste der in der Datei enthaltenen Anmeldedaten. Jede Zeile enthält den Namen des Bogenschützen und Spalten für Geschlecht, Altersklasse und Bogen. 
 <ul>
-<li>Ein grünes Häkchen bedeutet, dass der Wert in Ordnung ist.</li>
+<li>Ein grünes Häkchen bedeutet, dass der Wert erkannt wurde und gültig ist.</li>
 <li>Ein rotes X bedeutet, dass der Wert unbekannt oder nicht erlaubt ist ( siehe Anmerkung 1 unten )</li> 
 </ul>
 <li>Klicke auf das Import-Symbol um die angezeigten Daten zu importieren.</li>
@@ -164,12 +164,12 @@ Wähle die richtige Datei aus und klicke auf Öffnen.</li>
 
 Anmerkung 1): 
 
-Ein unbekannter Wert bedeutet bei „Altersklasse“ oder „Bogen“ dass der Wert in der Datei noch nicht in den Einstellungen konfiguriert wurde. Du musst die in der csv-Datei verwendeten Werte für Altersklasse und Bogen vor dem Import in den Einstellungen konfigurieren, oder die Werte in der Datei anpassen. Gross-/Kleinschreibung muss dabei beachtet werden.
-Die in den Einstellungen konfigurierten Werte müsse genau den Werten in der Datei entsprechen.
+Ein rotes X bedeutet bei „Altersklasse“ und „Bogen“ dass der Wert in der Datei noch nicht in den Einstellungen konfiguriert wurde. Du musst alle in der csv-Datei vorkommenden Werte für Altersklasse und Bogen vor dem Import in den Einstellungen konfigurieren, oder die Werte in der Datei anpassen.
 
 Für Geschlecht sind nur festgelegte Werte in der csv-Datei erlaubt. Erlaubte Werte für Geschlecht sind:
 „m"  „männlich“  „Männer“  „Herren“  „w“  „weiblich“  „Damen“  „Frauen“ oder „d“ bzw. „diverse“. 
 Gross-/Kleinschreibung wird hier ignoriert, d.h. alle Schreibweisen für die obigen Werte sind in der Datei zulässig.
+Ein rotes X bei Geschlecht bedeutet dass der Wert in der Datei keiner der obengenannten Werte ist. 
 </p>
 
 ### Mannschaften
