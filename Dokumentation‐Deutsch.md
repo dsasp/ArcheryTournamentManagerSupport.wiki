@@ -7,7 +7,7 @@ Eine Anwendung zur Verwaltung von Bogensport Turnieren
 <li>Verwaltet Bogenturniere jeder Größe. Verwende die App, um Deine Vereinsmeisterschaften mit nur wenigen Bogenschützen zu verwalten oder verwalte ein mehrtägiges Turnier mit mehreren Wettbewerben an jedem Tag.</li>
 <li>Definiere Turniertage und die an jedem Tag stattfindenden Wettbewerbe.</li>
 <li>Verwalte Turnieranmeldungen. Gib Anmeldungen einzeln ein und importiere Anmeldungen aus einer CSV-Datei.</li>
-<li>Konfiguriere Bogenarten und Altersgruppen für das Turnier oder verwende vordefinierte Werte.</li>
+<li>Konfiguriere Bogenarten und Altersgruppen für das Turnier, oder verwende vordefinierte Werte.</li>
 <li>Gruppenverwaltung. Teile Bogenschützen manuell in Gruppen ein oder verwende die automatische, regelbasierte Gruppeneinteilung. Die Regeln für die Gruppeneinteilung können in der App definiert werden.</li>
 <li>Konfiguriere die Turnierauswertung. Du legst fest, welche Bogenschützen gemeinsam gewertet werden. Die Regeln dafür können einfach in der App definiert werden.</li>
 <li>Team-Unterstützung. Definiere Mannschaften und zeige die Mannschaftsergebnisse an.</li>
@@ -61,8 +61,7 @@ Du kannst Bogenschützen einzeln anmelden oder Anmeldungen aus einer csv-Datei (
 Die zu importierende csv-Datei muss ein bestimmtes Format haben. Details zum Format findest Du auf dem Importbildschirm, und
 im nachfolgenden Abschnitt Importieren von Anmeldungen.
 
-
-Du kannst Bogenschützen bei Bedarf auch wieder vom Turnier abmelden. Dadurch wird der/die Schütze(n) aus der Liste der angemeldeten Bogenschützen und aus allen Wettbewerben, Mannschaften und Ergebnissen des aktiven Turniers entfernt.
+Du kannst Bogenschützen jederzeit wieder vom Turnier abmelden. Dadurch wird der/die Schütze(n) aus der Liste der angemeldeten Bogenschützen und aus allen Wettbewerben, Mannschaften und Ergebnissen des aktiven Turniers entfernt.
 
 Anmeldungen werden vom Startbildschirm aus verwaltet. Klicke auf der linken Seite auf 'Anmeldungen'.
 
@@ -86,17 +85,24 @@ Sind bereits Anmeldungen vorhanden werden neue Startnummern zugewiesen. Sind die
 
 Du kannst Anmeldungen aus einer csv-Datei importieren. Die Import-Funktion ist auf dem Anmeldungen-Bildschirm verfügbar. Klicke auf das Import-Symbol um den Import-Bildschirm zu öffnen.
 
-Jede Zeile der csv-Datei muss folgende Datenfelder, getrennt durch Komma oder Semikolon, enthalten:
+Jede Zeile der csv-Datei muss die folgenden Datenfelder, getrennt durch Komma oder Semikolon, enthalten:
 
 <b>Startnummer, Nachname, Vorname, Bogenart, Altersklasse, Geschlecht</b>
 
-Das gewählte Trennzeichen, d.h. Komma oder Semikolon, darf nicht in den Datenfelder verwendet werden.
+Beispiele: 
+
+`101, Mustermann, Erika, BHR, Erwachsene, weiblich`
+<br>
+`102, Mustermann, Hanse, LB, Erwachsene, männlich`
+
+
+Das verwendete Trennzeichen, d.h. Komma oder Semikolon, darf nicht in den eigentlichen Daten/Werten vorkommen.
+In einer Datei darf nur eines der möglichen Trennzeichen, d.h. Komma oder Semikolon, verwendet werden.
 
 Die erste Zeile der csv-Datei kann eine Kopfzeile sein, d.h. die Zeile enthält keine Daten sondern nur
 die Beschreibung/eine Überschrift der Datenfelder.
 
-Im Anschluss an das Datenfeld 'Geschlecht' können weitere Datenfelder in der Datei enthalten sein.
-Diese werden aber nicht berücksichtigt.
+Im Anschluss an das Datenfeld 'Geschlecht' können weitere Datenfelder, ebenfalls durch Trennzeichen getrennt, in der Datei enthalten sein. Diese werden aber nicht berücksichtigt.
 
 <b>Startnummer</b>
 <br><br>
