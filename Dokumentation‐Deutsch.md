@@ -217,13 +217,12 @@ Wähle Bogenschützen die Du zum Wettbewerb hinzufügen möchtest indem Du auf d
 
 Mit der Suchoption kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (z.B. Startnummer, Vorname, Nachname) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen. <b>Die Suchfunktion durchsucht nur die gerade sichtbaren Anmeldungen.</b>. 
 
-<b>Angezeigte Anmeldungen filtern</>
+<b>Angezeigte Anmeldungen filtern</b>
 
 Du kannst mittels der Filter Funktion die angezeigten Anmeldungen filtern. Das kann nützlich sein wenn Du nur
 Bogenschützen mit ganz bestimmten Eigenschaften als Teilnehmer eines Wettbewerbs festlegen möchtest.
 
 Definiere einen Filter um nur Anmeldungen mit ganz bestimmten Eigenschaften für die Teilnehmer-Auswahl anzuzeigen.
-
 
 Klicke oben auf 'Filter' und wähle die Filter Kriterien. Klicke auf 'Anwenden'. Du siehst jetzt nur noch Anmeldungen
 die den von dir gewählten Kriterien entsprechen.
@@ -232,7 +231,7 @@ Zum zurücksetzten des Filters einfach auf 'Filter zurücksetzen' klicken.
 
 Beispiel:
 
-Das Bespiel nimmt an, dass die Altersgruppe 'Senioren' und die Bogenarten 'BHR' und 'LB' existieren.
+Das Bespiel nimmt an, dass die Altersklasse 'Senioren' und die Bogenarten 'BHR' und 'LB' in den Einstellungen existieren.
 
 Du hast, im Rahmen Deines Turniers, einen Wettbewerb an dem nur Senioren/Seniorinnen mit den Bogenarten BHR und LB teilnehmen.
 
