@@ -227,7 +227,7 @@ Definiere einen Filter um nur Anmeldungen mit ganz bestimmten Eigenschaften für
 Klicke oben auf 'Filter' und wähle die Filter Kriterien. Klicke auf 'Anwenden'. Du siehst jetzt nur noch Anmeldungen
 die den von dir gewählten Kriterien entsprechen.
 
-Zum zurücksetzten des Filters einfach auf 'Filter zurücksetzen' klicken.
+Zum Zurücksetzten des Filters auf 'Filter zurücksetzen' klicken. Es werden danach wieder alle Anmeldungen angezeigt.
 
 Beispiel:
 
