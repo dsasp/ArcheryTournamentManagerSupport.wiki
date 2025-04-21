@@ -215,7 +215,39 @@ Der Bildschirm zur Verwaltung der Teilnehmer zeigt eine Liste der für das Turni
 
 Wähle Bogenschützen die Du zum Wettbewerb hinzufügen möchtest indem Du auf den Namen klickst. Halte die Befehlstaste (command-Taste) gedrückt und klicke auf mehrere Namen, um mehrere Bogenschützen auszuwählen. Klicke auf das Personensymbol mit dem „+“-Zeichen, um die Auswahl zum Wettbewerb hinzuzufügen. Klicke auf das Personensymbol mit dem „-“-Zeichen, um die ausgewählten Schützen aus dem Wettbewerb zu entfernen. Klicke auf „Fertig“, um den Bildschirm zu schließen.
 
-Mit der Suchoption kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (z.B. Startnummer, Vorname, Nachname) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen.
+Mit der Suchoption kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (z.B. Startnummer, Vorname, Nachname) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen. <b>Die Suchfunktion durchsucht nur die gerade sichtbaren Anmeldungen.</b>. 
+
+<b>Angezeigte Anmeldungen filtern</>
+
+Du kannst mittels der Filter Funktion die angezeigten Anmeldungen filtern. Das kann nützlich sein wenn Du nur
+Bogenschützen mit ganz bestimmten Eigenschaften als Teilnehmer eines Wettbewerbs festlegen möchtest.
+
+Definiere einen Filter um nur Anmeldungen mit ganz bestimmten Eigenschaften für die Teilnehmer-Auswahl anzuzeigen.
+
+
+Klicke oben auf 'Filter' und wähle die Filter Kriterien. Klicke auf 'Anwenden'. Du siehst jetzt nur noch Anmeldungen
+die den von dir gewählten Kriterien entsprechen.
+
+Zum zurücksetzten des Filters einfach auf 'Filter zurücksetzen' klicken.
+
+Beispiel:
+
+Das Bespiel nimmt an, dass die Altersgruppe 'Senioren' und die Bogenarten 'BHR' und 'LB' existieren.
+
+Du hast, im Rahmen Deines Turniers, einen Wettbewerb an dem nur Senioren/Seniorinnen mit den Bogenarten BHR und LB teilnehmen.
+
+<ul>
+<li>Klicke auf 'Filter'</li>
+<li>Wähle 'Senioren' als Alterklasse</li>
+<li>Wähle 'BHR' und 'LB' als Bogenart</li>
+<li>Wähle 'männlich' und 'weiblich' als Geschlecht</li>
+<li>Klicke auf 'Anwenden'</li>
+</ul>
+
+Der Bildschirm für die Auswahl der Teilnehmer zeigt jetzt nur noch angemeldete Bogenschützen mit den obigen
+Eigenschaften an. Klicke auf 'Alles auswählen' und füge die Auswahl zu den Teilnehmern hinzu.
+
+Der obige Vorgang kann ggfs. mehrfach wiederholt werden.
 
 #### Gruppen 
 
