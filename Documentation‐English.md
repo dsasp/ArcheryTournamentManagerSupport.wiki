@@ -258,18 +258,15 @@ The above steps can be repeated several times if necessary. This allows you to f
 
 #### Archer groups
 
-Archers participating in a competition are organized in groups. 
+Archers taking part in a competition are organized into groups. The archers in a group shoot together. All archers in the competition should be assigned to a group.
 
-Group assignment can be done manually or you can run automated, rule-based group assignment. You can also
-use a combination of both. Please note that you need to run automated group assignment before creating
-groups manually. Automated group assignment is only available if no groups exist. 
+Each group has a number, i.e. the groups are called 'Group 1', Group 2, etc.
 
-You can move archers between groups using drag & drop. The list on the right of the Groups screen
-does list the archers who are in no group. Use drag & drop to move archers from the list into a group.
+The grouping can be done manually or you can do an automatic, rule-based grouping. You can also use a combination of both methods. Please note that you must perform the automatic group assignment before you create groups manually. The automatic group assignment is only available as long as no groups exist.
 
-<b>The number of archers in a group is not checked when manually moving archers into a group.</b>
-It is on you to ensure that the number of archers in a group is ok. The current number of archers
-in the group is displayed to the right to the group name.
+You can move archers between groups by 'drag & drop'. The list on the right side of the groups screen (heading 'In no group') shows all archers that are not in any group. Use 'Drag & Drop' to move archers from the list to a group.
+
+The number of archers in a group is not checked when manually moving archers into a group. It is up to you to ensure that the number of archers in a group is correct. The current number of archers in the group is displayed to the right of the group number.
 
 You can remove groups if the group is empty.
 
