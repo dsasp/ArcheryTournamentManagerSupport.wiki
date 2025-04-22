@@ -70,7 +70,7 @@ During the registration process you capture archer name, gender, age group, bow 
 You can register archers individually or you can import registrations from a CSV (comma separated values) file. You can also 
 use a combination of both. 
 
-The CSV file for import must have a specific format. Please check information displayed on the import screen for details.
+The CSV file for import must have a specific format. Please check information in section 'Importing registrations' below.
 
 You can deregister archer(s) if needed. This does remove archer(s) from all competitions, teams and results.
 
