@@ -146,10 +146,12 @@ Allowed are letters, numbers, spaces and special characters. The separator must 
 <li>Permitted values for the female gender are “f” and “female”, “ladies” and “women” are also accepted.</li>
 <li>Values “d” and ‘diverse’ are also permitted.</li>
 </ul>
-Upper/lower case is ignored for 'Gender', i.e. all spellings for the above values are permitted in the csv file. The input values for gender in the csv file are converted to either “male”, “female” or “diverse” during import, depending on the value.
+
+Upper/lower case is ignored for 'Gender', i.e. all spellings for the above values are permitted in the csv file.
+The input values for gender in the csv file are converted to either “male”, “female” or “diverse” during import, depending on the value.
 
 
-
+<p>
 <b>Steps for importing registrations</b>
 
 <ul>
@@ -167,10 +169,12 @@ Upper/lower case is ignored for 'Gender', i.e. all spellings for the above value
 <li>Click on the import icon to import the displayed data.</li>
 </ul>
 
+</p>
+
 <p>
 Note 1):
 
-A red X for “Age group” and “Arc” means that the value in the file has not yet been configured in the settings. You must configure all values in the csv file for the age group and bow style in the settings before importing, or adjust the values in the file.
+A red X for “Age group” and “Bow” means that the value in the file has not yet been configured in the settings. You must configure all values in the csv file for the age group and bow style in the settings before importing, or adjust the values in the file.
 </p>
 
 
