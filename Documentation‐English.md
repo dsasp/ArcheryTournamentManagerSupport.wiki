@@ -125,20 +125,34 @@ Allowed are letters, numbers, spaces and special characters. The separator must 
 Allowed are letters, numbers, spaces and special characters. The separator must not be included.
 
 
+<b>Bow style</b>
+<ul>
+<li>Letters, numbers and special characters are permitted. The separator must not be included.</li>
+<li>The maximum length is 8 characters.</li>
+<li>The spelling does not matter. Letters are automatically converted to capital letters.</li>
+<li>Values for bow type in the file must be configured in the settings before importing.</li>
+</ul>
 
 
+<b>Age group</b>
+
+<ul>
+<li>Letters, numbers and special characters are permitted. The separator must not be included.</li>
+<li>The maximum length is 12 characters.</li>
+<li>The spelling is important. Upper/lower case is taken into account.</li>
+<li>Values for age group in the file must be configured in the settings before importing.</li>
+</ul>
 
 
+<b>Gender</b>
+<ul>
+<li>Permitted values for the male gender are “m” and “male”, “men” and “gentlemen” are also accepted.</li>
+<li>Permitted values for the female gender are “f” and “female”, “ladies” and “women” are also accepted.</li>
+<li>Values “d” and ‘diverse’ are also permitted.</li>
+</ul>
+Upper/lower case is ignored for 'Gender', i.e. all spellings for the above values are permitted in the csv file. The input values for gender in the csv file are converted to either “male”, “female” or “diverse” during import, depending on the value.
 
 
-
-#### Importing registrations 
-
-You can import registrations from a csv file. Registration import is available on the registration screen.
-Click on the import icon to open the import screen.
-
-The import screen does show some critical information about the format of the csv file. <b>Read the information carefully
-and ensure your file does meet the format specifications.</b>
 
 Steps to import registrations from a file
 <ol>
