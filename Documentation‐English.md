@@ -208,25 +208,6 @@ Manage competitions from the start screen.
 <li>to manage participants, archer groups, archer scores and to display the result of a competition click on 'competition name' on the left.</li>
 </ul>
 
-#### Participants
-
-You must define the participants of a competition. 
-Participants in a competition must be registered for the tournament.
-
-Go to the start screen and click on the 'competition name' on the left. Then click on 'Participants'.
-
-The screen to manage participants does show the list of archers registered for the tournament. Archers
-selected for the competition do have a green icon in front of their name. Archers not selected for
-the competition do have a red icon.
-
-Select the archers you want to add to the competition by clicking on the name. Press and hold 'command' and 
-click on multiple names to select multiple archers. Click on the person icon w/ the '+' badge to add the
-selection to the competition. Click on the person icon w/ the '-' badge to remove selected archers from the
-competition. Click 'Done' to close the screen.
-
-Use the search option to find specific archers. Type a a search term (e.g. starting number, first name, last name)
-into the search field. Click on X to clear the search.
-
 
 #### Participants
 
@@ -244,8 +225,32 @@ You can use the search option to search for specific archers. Enter a search ter
 
 <b>The search function only searches the currently visible registrations.</b> If the filter is active, filtered out registrations are not included in the search.
 
+#### Filter displayed registrations
 
+Define a filter to only display registrations with very specific properties for the selection of participants.
 
+You can use the filter function to restrict the entries displayed. This is helpful if you only want to specify archers with certain characteristics as participants in a competition.
+
+To define a filter, click on 'Filter' at the top and select the appropriate properties on the next screen. Then click on 'Apply'. Only registrations with the selected properties will be displayed.
+
+To reset the filter, click on 'Reset filter'. All registered archers will then be displayed again.
+
+Example:
+
+The example assumes that the age group 'Seniors' and the bow types 'BHR' and 'LB' exist in the settings.
+
+As part of your tournament, you have a competition in which only seniors with the bow types BHR and LB take part.
+
+<ul>
+<li>Click on 'Filter'</li>
+<li>Select 'Seniors' as age group</li>
+<li>Select 'BHR' and 'LB' as bow type</li>
+<li>Select 'male' and 'female' as gender</li>
+<li>Click on 'Apply'</li>
+</ul>
+The participants selection screen will now only show registered archers with the above characteristics. Click on 'Select all' and add the selection as participants.
+
+The above steps can be repeated several times if necessary. This allows you to find specific archers with certain characteristics in the registrations, and to add them as participants to the competition. 
 
 
 
