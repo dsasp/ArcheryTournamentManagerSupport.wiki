@@ -168,7 +168,7 @@ Ein rotes X bedeutet bei „Altersklasse“ und „Bogen“ dass der Wert in der
 Für Geschlecht sind nur festgelegte Werte in der csv-Datei erlaubt. Erlaubte Werte für Geschlecht sind:
 „m"  „männlich“  „Männer“  „Herren“  „w“  „weiblich“  „Damen“  „Frauen“ oder „d“ bzw. „diverse“. 
 Gross-/Kleinschreibung wird hier ignoriert, d.h. alle Schreibweisen für die obigen Werte sind in der Datei zulässig.
-Ein rotes X bei Geschlecht bedeutet dass der Wert in der Datei keiner der obengenannten Werte ist. 
+Ein rotes X bei Geschlecht bedeutet, dass der Wert in der Datei keiner der oben genannten erlaubten Werte ist. 
 </p>
 
 ### Mannschaften
