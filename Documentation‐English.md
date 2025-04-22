@@ -233,7 +233,7 @@ You can use the filter function to restrict the entries displayed. This is helpf
 
 To define a filter, click on 'Filter' at the top and select the appropriate properties on the next screen. Then click on 'Apply'. Only registrations with the selected properties will be displayed.
 
-To reset the filter, click on 'Reset filter'. All registered archers will then be displayed again.
+To reset the filter, click on 'Clear filter'. All registered archers will then be displayed again.
 
 Example:
 
