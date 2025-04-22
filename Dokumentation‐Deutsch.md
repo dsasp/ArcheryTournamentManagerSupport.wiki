@@ -105,8 +105,8 @@ Im Anschluss an das Datenfeld 'Geschlecht' können weitere Datenfelder, ebenfall
 
 <b>Startnummer</b>
 <br><br>
-Erlaubt ist eine positive, ganze Zahl. Die Startnummer muss eindeutig sein, d.h. sie darf in der Datei
-nicht mehrfach vergeben sein.
+Erlaubt sind nur Zahlen. Die Startnummer ist eine positive, ganze Zahl.
+Die Startnummer muss eindeutig sein, d.h. sie darf in der Datei nicht mehrfach vorkommen.
 
 <b>Nachname</b>
 
