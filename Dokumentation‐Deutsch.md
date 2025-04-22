@@ -211,11 +211,15 @@ Du musst die Teilnehmer eines Wettbewerbs festlegen. Teilnehmer eines Wettkampfe
 
 Gehe zum Startbildschirm und klicke links auf „Wettbewerbname“, klicke anschliessend auf Teilnehmer 'Bearbeiten'.
 
-Der Bildschirm zur Verwaltung der Teilnehmer zeigt eine Liste der für das Turnier angemeldeten Bogenschützen an. Bogenschützen, die bereits für den Wettbewerb ausgewählt wurden, haben ein grünes Symbol vor ihrem Namen. Bogenschützen, die nicht für den Wettbewerb ausgewählt sind, haben ein rotes Symbol.
+Der Bildschirm zur Verwaltung der Teilnehmer zeigt die für das Turnier angemeldeten Bogenschützen. Das grünes Symbol bedeutet
+der Bogenschütze nimmt am Wettbewerb teil. Angemeldete Bogenschützen, die nicht für den Wettbewerb ausgewählt sind, sind mit einem roten Symbol markiert.
 
-Wähle Bogenschützen die Du zum Wettbewerb hinzufügen möchtest indem Du auf den Namen klickst. Halte die Befehlstaste (command-Taste) gedrückt und klicke auf mehrere Namen, um mehrere Bogenschützen auszuwählen. Klicke auf das Personensymbol mit dem „+“-Zeichen, um die Auswahl zum Wettbewerb hinzuzufügen. Klicke auf das Personensymbol mit dem „-“-Zeichen, um die ausgewählten Schützen aus dem Wettbewerb zu entfernen. Klicke auf „Fertig“, um den Bildschirm zu schließen.
+Klicke auf den Namen um einen Bogenschützen auszuwählen. Halte die Befehlstaste (command-Taste) gedrückt und klicke auf mehrere Namen, um mehrere Bogenschützen auszuwählen. Klicke anschliessend auf das Personensymbol mit dem „+“-Zeichen, um die ausgewählten Bogenschützen zum Wettbewerb hinzuzufügen. 
 
-Mit der Suchoption kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (z.B. Startnummer, Vorname, Nachname) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen. <b>Die Suchfunktion durchsucht nur die gerade sichtbaren Anmeldungen.</b>. 
+Klicke auf das Personensymbol mit dem „-“-Zeichen, um ausgewählte Schützen aus dem Wettbewerb zu entfernen. 
+Klicke auf „Fertig“, um den Bildschirm zu schließen.
+
+Mit der Suchoption kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (z.B. Startnummer, Vorname, Nachname) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen. <b>Wichtig: die Suchfunktion durchsucht nur die gerade sichtbaren Anmeldungen.</b>Bei aktivem Filter werden ausgefilterte Anmeldungen bei der Suche nicht berücksichtigt. 
 
 <b>Angezeigte Anmeldungen filtern</b>
 
