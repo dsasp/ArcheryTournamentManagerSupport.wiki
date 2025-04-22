@@ -250,8 +250,9 @@ As part of your tournament, you have a competition in which only seniors with th
 </ul>
 The participants selection screen will now only show registered archers with the above characteristics. Click on 'Select all' and add the selection as participants.
 
+<p>
 The above steps can be repeated several times if necessary. This allows you to find specific archers with certain characteristics in the registrations, and to add them as participants to the competition. 
-
+</p>
 
 
 
