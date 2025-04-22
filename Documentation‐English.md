@@ -258,7 +258,7 @@ The above steps can be repeated several times if necessary. This allows you to f
 
 #### Archer groups
 
-Archers taking part in a competition are organized into groups. The archers in a group shoot together. All archers in the competition should be assigned to a group.
+Archers taking part in a competition are organized into groups. The archers in a group shoot together. All archers in the competition must be assigned to a group. Only archers who are in a group can be scored and will be part of the result.
 
 Each group has a number, i.e. the groups are called 'Group 1', Group 2, etc.
 
