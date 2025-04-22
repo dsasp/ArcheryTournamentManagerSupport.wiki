@@ -89,6 +89,44 @@ the start numbers in the csv file are unique and no registrations exist at the t
 If registrations exist, the app will ignore start numbers in the csv file and automatically assign
 new start numbers.
 
+#### Importing registrations
+
+You can import registrations from a csv file. The import function is available on the registration screen. Click on the import icon to open the import screen.
+
+Each line of the csv file must contain the following data fields, separated by a comma or semicolon:
+
+<b>Start number, Last name, First name, Bow style, Age group, Gender</b>
+
+Examples:
+
+`101, Doe, Jane, BHR, adult, female`
+`102, Doe, John, LB, adult, male`
+
+The separator used, i.e. comma or semicolon, must not appear in the actual data/values. Only one of the possible separators, i.e. comma or semicolon, may be used in a file.
+
+The first line of the csv file can be a header line, i.e. the line does not contain any data but only the description/heading of the data fields.
+
+Following the data field 'Gender', the file may contain further data fields, also separated by separators. However, these are not taken into account.
+
+<b>Start number</b>
+
+Only numbers are permitted. The start number is a positive, whole number. The start number must be unique, i.e. it must not appear more than once in the file.
+
+<b>Last name<b>
+
+Allowed are letters, numbers, spaces and special characters. The separator must not be included.
+
+<b>First name</b>
+
+Allowed are letters, numbers, spaces and special characters. The separator must not be included.
+
+
+
+
+
+
+
+
 
 #### Importing registrations 
 
