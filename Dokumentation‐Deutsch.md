@@ -58,10 +58,9 @@ Während des Anmeldevorgangs werden Name, Geschlecht, Altersklasse, die verwende
 
 Du kannst Bogenschützen einzeln anmelden oder Anmeldungen aus einer csv-Datei (Datei mit durch Komma getrennten Werten) importieren. Du kannst auch eine Kombination aus beide Verfahren verwenden.
 
-Die zu importierende csv-Datei muss ein bestimmtes Format haben. Details zum Format findest Du auf dem Importbildschirm, und
-im nachfolgenden Abschnitt Importieren von Anmeldungen.
+Die zu importierende csv-Datei muss ein festgelegtes Format haben. Details zum Format findest im nachfolgenden Abschnitt 'Importieren von Anmeldungen'.
 
-Du kannst Bogenschützen jederzeit wieder vom Turnier abmelden. Dadurch wird der/die Schütze(n) aus der Liste der angemeldeten Bogenschützen und aus allen Wettbewerben, Mannschaften und Ergebnissen des aktiven Turniers entfernt.
+Du kannst Bogenschützen jederzeit wieder vom Turnier abmelden. Abmelden entfernt die Bogenschützen aus allen Wettbewerben, Mannschaften und Ergebnissen des aktiven Turniers.
 
 Anmeldungen werden vom Startbildschirm aus verwaltet. Klicke auf der linken Seite auf 'Anmeldungen'.
 
@@ -71,12 +70,12 @@ Jeder Bogenschütze erhält bei der Anmeldung eine eindeutige Startnummer.
 
 Die App weist die Startnummer automatisch zu wenn Bogenschützen einzeln registriert werden. 
 
-Wenn Du Anmeldungen aus einer csv-Datei importierst verwendet die App die Startnummern aus der csv-Datei falls 
+Wenn Anmeldungen aus einer csv-Datei importiert werden verwendet die App die Startnummern aus der csv-Datei falls 
 folgende Bedingungen zutreffen: 
 
 <ul>
-<li>Die Startnummern in der csv-Datei sind eindeutig, und</li>
-<li>zum Zeitpunkt des Imports sind noch keine Anmeldungen vorhanden</li>
+<li>Startnummern in der csv-Datei sind eindeutig, und</li>
+<li>Zum Zeitpunkt des Imports sind noch keine Anmeldungen vorhanden</li>
 </ul>
  
 Sind bereits Anmeldungen vorhanden werden neue Startnummern zugewiesen. Sind die Startnummern in der csv-Datei nicht eindeutig bekommst Du einen Hinweis. Du musst die Startnummern in der Datei korrigieren um den Import durchführen zu können.
