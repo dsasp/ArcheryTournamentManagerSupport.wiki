@@ -125,7 +125,6 @@ Allowed are letters, numbers, spaces and special characters. The separator must 
 
 Allowed are letters, numbers, spaces and special characters. The separator must not be included.
 
-
 <b>Bow style</b>
 <ul>
 <li>Letters, numbers and special characters are permitted. The separator must not be included.</li>
@@ -134,16 +133,13 @@ Allowed are letters, numbers, spaces and special characters. The separator must 
 <li>Values for bow type in the file must be configured in the settings before importing.</li>
 </ul>
 
-
 <b>Age group</b>
-
 <ul>
 <li>Letters, numbers and special characters are permitted. The separator must not be included.</li>
 <li>The maximum length is 12 characters.</li>
 <li>The spelling is important. Upper/lower case is taken into account.</li>
 <li>Values for age group in the file must be configured in the settings before importing.</li>
 </ul>
-
 
 <b>Gender</b>
 <ul>
@@ -155,30 +151,29 @@ Upper/lower case is ignored for 'Gender', i.e. all spellings for the above value
 
 
 
-Steps to import registrations from a file
-<ol>
-<li>Make sure the file does have the required format.</li>
-<li>Make sure the file has extension '.csv'.</li>
-<li>Select the separator character used in the file (comma or semicolon).</li> 
-<li>Checkmark 'File has header row' if the first row in the file is a header row. Leave the option unchecked
-if the file has no header row.</li>
-<li>Click on the folder icon to select the import file. The dialog does show '.csv' files only.</li>
-<li>Select the file then click on Open.</li>
-<li>Review the information shown. If the app was able to read the file, it will show the list of
-registrations read from the file. Each row does show archer name, gender , age and bow style.
-<ul>
-<li>A green checkmark indicates the value is OK.</li>
-<li>A red X does indicate the value is unknown or not permitted (see Note 1 below).</li>
-</ul>
-<li>Click on the import icon to import data shown.</li>
-</ol>
+<b>Steps for importing registrations</b>
 
+<ul>
+<li>Make sure that the file has the required format.</li>
+<li>Make sure that the file has the extension “.csv”.</li>
+<li>Select the separator used in the file (comma or semicolon).</li>
+<li>Select “File contains a header line” if the first line of the file is a header line.</li>
+<li>Click on the folder icon to select the import file. The dialog only shows '.csv' files.</li>
+<li>Select the correct file and click on Open.</li>
+<li>Check the information displayed. If the application was able to read the file, you will see a list of the registrations contained in the file. Each line contains the archer's name and columns for gender, age group and bow.</li>
+<ul>
+<li>A green checkmark means that the value has been recognized and is valid.</li>
+<li>A red X means that the value is unknown or not allowed ( see note 1 below )</li>
+</ul>
+<li>Click on the import icon to import the displayed data.</li>
+</ul>
+
+<p>
 Note 1):
 
-An unknown value for “Age” or “Bow” means that the value in the file has not yet been configured in the settings. You must configure "Bow" and "Gender" values used in the csv file in the app-settings before importing.
-Capitalization must be taken into account.
+A red X for “Age group” and “Arc” means that the value in the file has not yet been configured in the settings. You must configure all values in the csv file for the age group and bow style in the settings before importing, or adjust the values in the file.
+</p>
 
-Only certain values are permitted in the csv file for gender. Permitted values for gender are 'm' 'male' 'men' 'gentlemen' 'f'  'female' 'ladies' 'women' or 'd' or 'diverse'. Capitalization is ignored for gender.
 
 
 ### Teams
