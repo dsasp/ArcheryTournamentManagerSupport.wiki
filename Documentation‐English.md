@@ -104,6 +104,7 @@ Each line of the csv file must contain the following data fields, separated by a
 Examples:
 
 `101, Doe, Jane, BHR, adult, female`
+<br>
 `102, Doe, John, LB, adult, male`
 
 The separator used, i.e. comma or semicolon, must not appear in the actual data/values. Only one of the possible separators, i.e. comma or semicolon, may be used in a file.
