@@ -255,7 +255,7 @@ Eigenschaften in den Anmeldungen finden, und zum Wettbewerb hinzufügen.
 
 #### Gruppen 
 
-Bogenschützen, die an einem Wettbewerb teilnehmen, werden in Gruppen organisiert. Die Bogenschützen in einer Gruppe schiessen zusammen. Alle Bogenschützen im Wettbewerb sollten einer Gruppe zugewiesen werden.
+Bogenschützen, die an einem Wettbewerb teilnehmen, werden in Gruppen organisiert. Die Bogenschützen in einer Gruppe schiessen zusammen. Alle Bogenschützen, die an dem Wettbewerb teilnehmen, müssen einer Gruppe zugeordnet werden. Nur Bogenschützen, die in einer Gruppe sind, können gewertet werden und gehen in das Ergebnis ein.
 
 Jede Gruppe hat eine Nummer, d.h. die Gruppen heissen 'Gruppe 1', Gruppe 2, usw.
 
