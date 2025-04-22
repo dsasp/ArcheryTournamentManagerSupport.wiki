@@ -228,6 +228,27 @@ Use the search option to find specific archers. Type a a search term (e.g. start
 into the search field. Click on X to clear the search.
 
 
+#### Participants
+
+You must define the participants of a competition. Participants in a competition are selected from the existing tournament registrations.
+
+Go to the start screen and click on “Competition name” on the left, then click on Participants "Edit”.
+
+The participants screen shows the archers registered for the tournament. The green symbol means the archer is taking part in the competition. Registered archers who are not selected for the competition are marked with a red symbol.
+
+Click on the name to select an archer. Hold down the command key and click on several names to select several archers. Then click on the person symbol with the “+” sign to add the selected archers to the competition.
+
+Click on the person symbol with the “-” sign to remove selected archers from the competition. Click on “Done” to close the screen.
+
+You can use the search option to search for specific archers. Enter a search term (e.g. start number, first name, last name) in the search field. Click on X to delete the search term.
+
+<b>The search function only searches the currently visible registrations.</b> If the filter is active, filtered out registrations are not included in the search.
+
+
+
+
+
+
 
 #### Archer groups
 
