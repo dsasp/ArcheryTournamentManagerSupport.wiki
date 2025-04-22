@@ -401,11 +401,11 @@ The following steps need to be done for each competition:
 </p>
 
 <ol>
-<li>Define archers participating in the competition.</li>
+<li>Define the archers participating in the competition.</li>
 <li>Assign archers to groups.</li>
 <li>Enter scores.</li>
-<li>Ensure evaluation rules and tie-break rules are correct.</li>
-<li>View result.</li>
+<li>Ensure result categories and tie-break rules are correct.</li>
+<li>Display the result.</li>
 </ol>
 
 <p>
@@ -413,7 +413,7 @@ For a multi-day / multi-competition tournament you can also
 </p>
 
 <ul>
-<li>View overall result</li>
+<li>Display the overall result</li>
 </ul>
 
 <p>
