@@ -72,8 +72,7 @@ use a combination of both.
 
 The CSV file for import must have a specific format. Please check information displayed on the import screen for details.
 
-You can deregister archer(s) if needed. This does remove archer(s) from the list of registered archers and from all
-competitions, teams and results.
+You can deregister archer(s) if needed. This does remove archer(s) from all competitions, teams and results.
 
 Manage registrations from the start screen. Click on 'Registrations' on the left.
 
