@@ -81,6 +81,8 @@ Each archer receives a unique start number when being registered.
 
 The app automatically assigns the start number when archers are registered individually.
 
+If you import registrations from a csv file, the allocation of the start number depends on various conditions (see section 'Importing registrations' below).
+
 
 #### Search
 
@@ -89,12 +91,6 @@ You can use the search function to search for specific archers. Enter a search t
 #### Sorting
 
 You can display archers sorted by properties. To do this, click on the symbol for sorting (arrow up,arrow down) and select the type of sorting.
-
-
-
-
-
-
 
 
 #### Importing registrations
