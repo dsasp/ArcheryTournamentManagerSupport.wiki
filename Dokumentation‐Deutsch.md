@@ -230,10 +230,10 @@ Klicke auf „Fertig“, um den Bildschirm zu schließen.
 
 Mit der Suchoption kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (Startnummer, Vorname, Nachname, Bogenart oder Altersklasse) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen.
 
-Die Suchfunktion durchsucht nur die gerade sichtbaren Bogenschützen. 
+<b>Die Suchfunktion durchsucht nur die gerade sichtbaren Bogenschützen.</b>
 Bei aktivem Filter werden die ausgefilterten, d.h. nicht sichtbaren, Bogenschützen nicht berücksichtigt. 
 
-#### Teilnehmer mittels Filter auswählen
+#### Teilnehmer mit Hilfe eines Filters festlegen
 
 Definiere einen Filter um nur Bogenschützen mit einer Kombination bestimmter Eigenschaften anzuzeigen.
 
