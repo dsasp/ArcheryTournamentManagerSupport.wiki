@@ -228,7 +228,7 @@ You can use the search option to search for specific archers. Enter a search ter
 
 #### Filter displayed registrations
 
-Define a filter to only display registrations with very specific properties for the selection of participants.
+Define a filter to display only archers who have a certain combination of characteristics.
 
 You can use the filter function to restrict the entries displayed. This is helpful if you only want to specify archers with certain characteristics as participants in a competition.
 
