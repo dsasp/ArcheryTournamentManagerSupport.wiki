@@ -88,6 +88,8 @@ Jede Zeile der csv-Datei muss die folgenden Datenfelder, getrennt durch Komma od
 
 <b>Startnummer, Nachname, Vorname, Bogenart, Altersklasse, Geschlecht</b>
 
+Bitte beachten: <b>Alle Datenfelder müssen einen gültigen Wert enthalten.</b> Leere Datenfelder sind nicht erlaubt.
+
 Beispiele: 
 
 `101, Mustermann, Erika, BHR, Erwachsene, weiblich`
@@ -110,12 +112,12 @@ Die Startnummer muss eindeutig sein, d.h. sie darf in der Datei nicht mehrfach v
 
 <b>Nachname</b>
 
-Nachname muss vorhanden sein. Erlaubt sind Buchstaben, Zahlen und Sonderzeichen. 
+Erlaubt sind Buchstaben, Zahlen und Sonderzeichen. 
 Das Trennzeichen darf nicht enthalten sein.
 
 <b>Vorname</b>
 
-Vorname muss vorhanden sein. Erlaubt sind Buchstaben, Zahlen und Sonderzeichen. Das Trennzeichen darf nicht enthalten sein.
+Erlaubt sind Buchstaben, Zahlen und Sonderzeichen. Das Trennzeichen darf nicht enthalten sein.
 
 <b>Bogenart</b>
 <ul>
