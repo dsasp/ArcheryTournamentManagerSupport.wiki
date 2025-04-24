@@ -215,7 +215,7 @@ Manage competitions from the start screen.
 </ul>
 
 
-#### Participants
+#### Define Participants
 
 You must define the participants of a competition. Participants in a competition are selected from the existing tournament registrations.
 
@@ -233,15 +233,15 @@ You can use the search function to search for specific archers. Enter a search t
 
 <b>The search function only searches the currently visible archers.</b> If a filter is active, filtered out archers are not included in the search.
 
-#### Select participants using a filter
+#### Define participants using a filter
 
-Define a filter to display only archers who have a certain combination of characteristics.
+Use a filter to display only archers with certain characteristics.
 
-You can use the filter function to restrict the entries displayed. This is helpful if you only want to specify archers with certain characteristics as participants in a competition.
+This is useful if you only want archers with certain characteristics to take part in the competition.
 
-To define a filter, click on 'Filter' icon (3 horizontal lines) at the top and select the appropriate properties on the next screen. Then click on 'Apply'. Only registrations with the selected properties will be displayed.
+To set a filter, click on the 'filter' icon (3 horizontal lines) at the top, then select the appropriate characteristics on the next screen. Then click on 'Apply'. Only registrations with the selected characteristics will be displayed. Click 'Select all' and click the person symbol with the “+” sign to add the selected archers to the competition.
 
-To reset the filter, click on 'Clear filter' icon. All registered archers will then be displayed again.
+To reset the filter, click on 'Clear filter' icon.
 
 Example:
 
