@@ -267,11 +267,10 @@ Du hast, im Rahmen Deines Turniers, einen Wettbewerb an dem nur Senioren/Seniori
 <li>Wähle 'Senioren' als Alterklasse</li>
 <li>Wähle 'BHR' und 'LB' als Bogenart</li>
 <li>Wähle 'männlich' und 'weiblich' als Geschlecht</li>
-<li>Klicke auf 'Anwenden'</li>
+<li>Klicke auf 'Anwenden'.Der Bildschirm für die Teilnehmer Auswahl zeigt jetzt nur noch Bogenschützen mit den gewählten Eigenschaften an. </li>
+<li>Klicke auf 'Alles auswählen'</li>
+<li>Füge die Auswahl durch Klicken auf das Personensymbol mit dem „+“-Zeichen als Teilnehmer hinzu.</li>
 </ul>
-
-Der Bildschirm für die Auswahl der Teilnehmer zeigt jetzt nur noch angemeldete Bogenschützen mit den obigen
-Eigenschaften an. Klicke auf 'Alles auswählen' und füge die Auswahl als Teilnehmern hinzu.
 
 Der obige Vorgang kann ggfs. mehrfach wiederholt werden. Damit lassen sich gezielt Bogenschützen mit bestimmten
 Eigenschaften in den Anmeldungen finden, und zum Wettbewerb hinzufügen.
