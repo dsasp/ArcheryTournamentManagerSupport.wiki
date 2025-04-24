@@ -62,6 +62,16 @@ Die zu importierende csv-Datei muss ein festgelegtes Format haben. Details zum F
 
 Du kannst Bogenschützen jederzeit wieder vom Turnier abmelden. Abmelden entfernt die Bogenschützen aus allen Wettbewerben, Mannschaften und Ergebnissen des aktiven Turniers.
 
+#### Startnummer
+
+Jeder Bogenschütze erhält bei der Anmeldung eine eindeutige Startnummer.
+
+Die App weist die Startnummer automatisch zu wenn Bogenschützen einzeln registriert werden. 
+
+Falls Du Anmeldungen aus einer csv-Datei importierst hängt die Vergabe der Startnummer von verschiedenen Bedingungen ab (siehe Abschnitt 'Importieren von Anmeldungen' unten).
+
+
+
 #### Suchen
 
 Mit der Suchfunktion kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (Startnummer, Vorname, Nachname, Bogenart oder Altersklasse) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen.
@@ -74,11 +84,6 @@ Klicke dazu auf das Symbol für Sortierung (Pfeil nach oben, Pfeil nach unten), 
 
 Anmeldungen werden vom Startbildschirm aus verwaltet. Klicke auf der linken Seite auf 'Anmeldungen'.
 
-#### Startnummer
-
-Jeder Bogenschütze erhält bei der Anmeldung eine eindeutige Startnummer.
-
-Die App weist die Startnummer automatisch zu wenn Bogenschützen einzeln registriert werden. 
 
 
 #### Importieren von Anmeldungen
