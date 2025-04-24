@@ -74,9 +74,13 @@ The CSV file for import must have a specific format. Please check information in
 
 You can deregister archer(s) if needed. This does remove archer(s) from all competitions, teams and results.
 
-<b>Search funktion</b>
+#### Search funktion
 
 You can use the search function to search for specific archers. Enter a search term (start number, first name, last name, bow style or age group) in the search field. Click on X to delete the search term.
+
+#### Sorting
+
+You can display archers sorted by properties. To do this, click on the symbol for sorting and select the type of sorting.
 
 
 Manage registrations from the start screen. Click on 'Registrations' on the left.
