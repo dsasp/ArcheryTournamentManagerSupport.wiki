@@ -100,6 +100,8 @@ Each line of the csv file must contain the following data fields, separated by a
 
 <b>Start number, Last name, First name, Bow style, Age group, Gender</b>
 
+<b>Please note:</b> All data fields must contain a valid value. Empty data fields are not permitted.
+
 Examples:
 
 `101, Doe, Jane, BHR, adult, female`
