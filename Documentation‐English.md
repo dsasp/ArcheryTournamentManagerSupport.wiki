@@ -86,7 +86,7 @@ If you import registrations from a csv file, the allocation of the start number 
 
 #### Search
 
-You can use the search function to search for specific archers. Enter a search term (start number, first name, last name, bow style or age group) in the search field. Click on X to delete the search term.
+You can use the search function to search for specific archers. Enter a search term (start number, first name, last name, bow style, age group or club name) in the search field. Click on X to delete the search term.
 
 #### Sorting
 
