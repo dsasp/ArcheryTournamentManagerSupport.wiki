@@ -80,7 +80,7 @@ You can use the search function to search for specific archers. Enter a search t
 
 #### Sorting
 
-You can display archers sorted by properties. To do this, click on the symbol for sorting and select the type of sorting.
+You can display archers sorted by properties. To do this, click on the symbol for sorting (arrow up,arrow down) and select the type of sorting.
 
 
 Manage registrations from the start screen. Click on 'Registrations' on the left.
