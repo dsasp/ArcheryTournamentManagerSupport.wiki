@@ -66,7 +66,6 @@ tournament settings and to manage tournament days and competitions on each day.
 You need to register archers for the tournament before you can assign them to competitions or add them to teams.
 During the registration process you capture archer name, gender, age group, bow style and optional club information. 
 
-
 You can register archers individually or you can import registrations from a CSV (comma separated values) file. You can also 
 use a combination of both. 
 
@@ -74,7 +73,7 @@ The CSV file for import must have a specific format. Please check information in
 
 You can deregister archer(s) if needed. This does remove archer(s) from all competitions, teams and results.
 
-#### Search funktion
+#### Search
 
 You can use the search function to search for specific archers. Enter a search term (start number, first name, last name, bow style or age group) in the search field. Click on X to delete the search term.
 
@@ -83,7 +82,7 @@ You can use the search function to search for specific archers. Enter a search t
 You can display archers sorted by properties. To do this, click on the symbol for sorting (arrow up,arrow down) and select the type of sorting.
 
 
-Manage registrations from the start screen. Click on 'Registrations' on the left.
+
 
 
 #### Start number
@@ -92,14 +91,9 @@ Each archer receives a unique start number when being registered.
 
 The app automatically assigns the start number when archers are registered individually.
 
-If registrations are imported from a csv file, the app uses the start numbers from the csv file if the following conditions apply:
 
-<ul>
-<li>Start numbers in the csv file are unique, and</li>
-<li>There are no registrations at the time of the import</li>
-</ul>
+Manage registrations from the start screen. Click on 'Registrations' on the left.
 
-If registrations already exist, new start numbers are assigned. If the start numbers in the csv file are not unique, you will receive a message. You must correct the start numbers in the file to be able to carry out the import.
 
 #### Importing registrations
 
@@ -126,6 +120,16 @@ Following the data field 'Gender', the file may contain further data fields, als
 <b>Start number</b>
 
 Only numbers are permitted. The start number is a positive, whole number. The start number must be unique, i.e. it must not appear more than once in the file.
+
+The start numbers from the csv file is used only if the following conditions apply:
+
+<ul>
+<li>Start numbers in the csv file are unique, and</li>
+<li>There are no registrations at the time of the import</li>
+</ul>
+
+If registrations already exist, new start numbers are assigned. If the start numbers in the csv file are not unique, you will receive a message. You must correct the start numbers in the file to be able to carry out the import.
+
 
 <b>Last name<b>
 
