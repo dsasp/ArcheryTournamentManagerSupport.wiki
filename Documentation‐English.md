@@ -246,7 +246,7 @@ Use a filter to display only archers with certain characteristics.
 
 This is useful if you only want archers with certain characteristics to take part in the competition.
 
-To set a filter, click on the 'filter' icon (3 horizontal lines) at the top, then select the appropriate characteristics on the next screen. Then click on 'Apply'. Only registrations with the selected characteristics will be displayed. Click 'Select all' and click the person symbol with the “+” sign to add the selected archers to the competition.
+To set a filter, click on the 'filter' icon (3 horizontal lines) at the top, then select the appropriate characteristics on the next screen. Then click on 'Apply'. Only archers with the selected characteristics will be displayed. 
 
 To reset the filter, click on 'Clear filter' icon.
 
@@ -261,7 +261,7 @@ As part of your tournament, you have a competition in which only seniors (both, 
 <li>Select 'Seniors' as age group</li>
 <li>Select 'BHR' and 'LB' as bow styles</li>
 <li>Select 'male' and 'female' as gender</li>
-<li>Click on 'Apply'. Only registered archers with the above characteristics are displayed.</li>
+<li>Click on 'Apply'. Only archers with the above characteristics are displayed.</li>
 <li>Click on 'Select all'</li>
 <li>Click the person icon with the "+" sign to add the selection as participants.</li>
 </ul>
