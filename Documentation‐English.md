@@ -176,9 +176,8 @@ The input values for gender in the csv file are converted to either “male”, 
 <p>
 Note 1):
 
-A red X for “Age group” and “Bow” means that the value in the file has not yet been configured in the settings. You must configure all values in the csv file for the age group and bow style in the settings before importing, or adjust the values in the file.
+A red X for “Age group” and “Bow” means that the value in the file has not yet been configured in the settings. You must configure all values in the csv file for the age group and bow style in the settings before importing, or adjust the values in the file. Otherwise, the red X marks an invalid value.
 </p>
-
 
 
 ### Teams
@@ -233,9 +232,9 @@ Define a filter to only display registrations with very specific properties for 
 
 You can use the filter function to restrict the entries displayed. This is helpful if you only want to specify archers with certain characteristics as participants in a competition.
 
-To define a filter, click on 'Filter' at the top and select the appropriate properties on the next screen. Then click on 'Apply'. Only registrations with the selected properties will be displayed.
+To define a filter, click on 'Filter' icon (3 horizontal lines) at the top and select the appropriate properties on the next screen. Then click on 'Apply'. Only registrations with the selected properties will be displayed.
 
-To reset the filter, click on 'Clear filter'. All registered archers will then be displayed again.
+To reset the filter, click on 'Clear filter' icon. All registered archers will then be displayed again.
 
 Example:
 
