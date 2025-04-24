@@ -215,7 +215,7 @@ Manage competitions from the start screen.
 </ul>
 
 
-#### Define Participants
+#### Define participants
 
 You must define the participants of a competition. Participants in a competition are selected from the existing tournament registrations.
 
