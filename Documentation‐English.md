@@ -117,7 +117,8 @@ Following the data field 'Gender', the file may contain further data fields, als
 
 <b>Start number</b>
 
-Only numbers are permitted. The start number is a positive, whole number. The start number must be unique, i.e. it must not appear more than once in the file.
+Only numbers are permitted. The start number is a positive, whole number. Zero is not allowed. 
+The start number must be unique, i.e. it must not appear more than once in the file.
 
 The start numbers from the csv file is used only if the following conditions apply:
 
