@@ -252,14 +252,14 @@ To reset the filter, click on 'Clear filter' icon.
 
 Example:
 
-The example assumes that the age group 'Seniors' and the bow types 'BHR' and 'LB' exist in the settings.
+The example assumes that the age group 'Seniors' and the bow styles 'BHR' and 'LB' exist in the settings.
 
-As part of your tournament, you have a competition in which only seniors (both, male and female) using the bow style BHR and LB take part.
+As part of your tournament, you have a competition in which only seniors (both, male and female) using bow styles BHR or LB take part.
 
 <ul>
 <li>Click on 'Filter'</li>
 <li>Select 'Seniors' as age group</li>
-<li>Select 'BHR' and 'LB' as bow type</li>
+<li>Select 'BHR' and 'LB' as bow styles</li>
 <li>Select 'male' and 'female' as gender</li>
 <li>Click on 'Apply'. Only registered archers with the above characteristics are displayed.</li>
 <li>Click on 'Select all'</li>
