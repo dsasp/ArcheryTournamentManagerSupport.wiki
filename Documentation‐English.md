@@ -120,11 +120,11 @@ Only numbers are permitted. The start number is a positive, whole number. The st
 
 <b>Last name<b>
 
-Allowed are letters, numbers, spaces and special characters. The separator must not be included.
+Allowed are letters, numbers and special characters. The separator must not be included.
 
 <b>First name</b>
 
-Allowed are letters, numbers, spaces and special characters. The separator must not be included.
+Allowed are letters, numbers and special characters. The separator must not be included.
 
 <b>Bow style</b>
 <ul>
