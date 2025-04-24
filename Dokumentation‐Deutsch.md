@@ -243,18 +243,18 @@ Klicke auf „Fertig“, um den Bildschirm zu schließen.
 Mit der Suchoption kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (Startnummer, Vorname, Nachname, Bogenart oder Altersklasse) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen.
 
 <b>Die Suchfunktion durchsucht nur die gerade sichtbaren Bogenschützen.</b>
-Bei aktivem Filter werden die ausgefilterten, d.h. nicht sichtbaren, Bogenschützen nicht berücksichtigt. 
+Ist ein Filter gesetzt, werden die ausgefilterten, d.h. nicht sichtbaren, Bogenschützen nicht durchsucht. 
 
 #### Teilnehmer mit Hilfe eines Filters festlegen
 
 Definiere einen Filter um nur Bogenschützen mit einer Kombination bestimmter Eigenschaften anzuzeigen.
 
-Du kannst mit Hilfe der Filter Funktion die angezeigten Bogenschützen gezielt einschränken. Das ist hilfreich, wenn Du nur Bogenschützen mit ganz bestimmten Eigenschaften als Teilnehmer eines Wettbewerbs festlegen möchtest.
+Du kannst mit Hilfe eines Filters die angezeigten Bogenschützen gezielt einschränken. Das ist hilfreich, wenn Du nur Bogenschützen mit ganz bestimmten Eigenschaften als Teilnehmer eines Wettbewerbs festlegen möchtest.
 
 Um eine Filter zu definieren klickst Du oben auf das Filter Symbol (3 horizontale Linien) und wählst auf dem nächsten Bildschirm die passenden Eigenschaften. 
-Klicke anschliessend auf 'Anwenden'. Es werden nur noch Anmeldungen mit den gewählten Eigenschaften angezeigt.
+Klicke anschliessend auf 'Anwenden'. Es werden nur noch Bogenschützen mit den gewählten Eigenschaften angezeigt.
 
-Zum Zurücksetzten des Filters auf das 'Filter zurücksetzen' Symbol klicken. Es werden danach wieder alle Anmeldungen angezeigt.
+Zum Zurücksetzten des Filters auf das 'Filter zurücksetzen' Symbol klicken.
 
 Beispiel:
 
