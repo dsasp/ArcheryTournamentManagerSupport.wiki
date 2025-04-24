@@ -88,7 +88,7 @@ Jede Zeile der csv-Datei muss die folgenden Datenfelder, getrennt durch Komma od
 
 <b>Startnummer, Nachname, Vorname, Bogenart, Altersklasse, Geschlecht</b>
 
-<b>Bitte beachten:</b>Alle Datenfelder müssen einen gültigen Wert enthalten. Leere Datenfelder sind nicht erlaubt.
+<b>Bitte beachten:</b> Alle Datenfelder müssen einen gültigen Wert enthalten. Leere Datenfelder sind nicht erlaubt.
 
 Beispiele: 
 
