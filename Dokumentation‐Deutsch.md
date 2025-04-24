@@ -88,7 +88,7 @@ Jede Zeile der csv-Datei muss die folgenden Datenfelder, getrennt durch Komma od
 
 <b>Startnummer, Nachname, Vorname, Bogenart, Altersklasse, Geschlecht</b>
 
-Bitte beachten: <b>Alle Datenfelder müssen einen gültigen Wert enthalten.</b> Leere Datenfelder sind nicht erlaubt.
+<b>Bitte beachten:</b>Alle Datenfelder müssen einen gültigen Wert enthalten. Leere Datenfelder sind nicht erlaubt.
 
 Beispiele: 
 
@@ -231,10 +231,10 @@ Definiere einen Filter um nur Anmeldungen mit ganz bestimmten Eigenschaften für
 
 Du kannst mit Hilfe der Filter Funktion die angezeigten Anmeldungen gezielt einschränken. Das ist hilfreich, wenn Du nur Bogenschützen mit ganz bestimmten Eigenschaften als Teilnehmer eines Wettbewerbs festlegen möchtest.
 
-Um eine Filter zu definieren klickst Du oben auf 'Filter' und wählst auf dem nächsten Bildschirm die passenden Eigenschaften. 
+Um eine Filter zu definieren klickst Du oben auf das Filter Symbol (3 horizontale Linien) und wählst auf dem nächsten Bildschirm die passenden Eigenschaften. 
 Klicke anschliessend auf 'Anwenden'. Es werden nur noch Anmeldungen mit den gewählten Eigenschaften angezeigt.
 
-Zum Zurücksetzten des Filters auf 'Filter zurücksetzen' klicken. Es werden danach wieder alle Anmeldungen angezeigt.
+Zum Zurücksetzten des Filters auf das 'Filter zurücksetzen' Symbol klicken. Es werden danach wieder alle Anmeldungen angezeigt.
 
 Beispiel:
 
