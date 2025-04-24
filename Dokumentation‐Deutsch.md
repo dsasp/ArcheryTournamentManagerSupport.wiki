@@ -62,6 +62,10 @@ Die zu importierende csv-Datei muss ein festgelegtes Format haben. Details zum F
 
 Du kannst Bogenschützen jederzeit wieder vom Turnier abmelden. Abmelden entfernt die Bogenschützen aus allen Wettbewerben, Mannschaften und Ergebnissen des aktiven Turniers.
 
+<b>Suchfunktion</b>
+
+Mit der Suchoption kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (Startnummer, Vorname, Nachname, Bogenart oder Altersklasse) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen.
+
 Anmeldungen werden vom Startbildschirm aus verwaltet. Klicke auf der linken Seite auf 'Anmeldungen'.
 
 #### Startnummer
@@ -209,27 +213,31 @@ Verwalte Wettbewerbe vom Startbildschirm aus.
 
 #### Teilnehmer festlegen
 
-Du musst die Teilnehmer eines Wettbewerbs festlegen. Teilnehmer eines Wettkampfes werden aus den vorhandenen Turnier-Anmeldungen ausgewählt.
+Du musst die Teilnehmer eines Wettbewerbs festlegen. 
+Die Teilnehmer werden aus den vorhandenen Turnier Anmeldungen ausgewählt.
 
 Gehe zum Startbildschirm und klicke links auf „Wettbewerbname“, klicke anschliessend auf Teilnehmer 'Bearbeiten'.
 
 Der Bildschirm zur Verwaltung der Teilnehmer zeigt die für das Turnier angemeldeten Bogenschützen. Das grünes Symbol bedeutet
 der Bogenschütze nimmt am Wettbewerb teil. Angemeldete Bogenschützen, die nicht für den Wettbewerb ausgewählt sind, sind mit einem roten Symbol markiert.
 
-Klicke auf den Namen um einen Bogenschützen auszuwählen. Halte die Befehlstaste (command-Taste) gedrückt und klicke auf mehrere Namen, um mehrere Bogenschützen auszuwählen. Klicke anschliessend auf das Personensymbol mit dem „+“-Zeichen, um die ausgewählten Bogenschützen zum Wettbewerb hinzuzufügen. 
+Klicke auf den Namen um einen Bogenschützen auszuwählen. Halte die Befehlstaste (command-Taste) gedrückt und klicke auf mehrere Namen, um mehrere Bogenschützen auszuwählen. Klicke anschliessend auf das Personensymbol mit dem „+“-Zeichen, um die ausgewählten Bogenschützen zum Wettbewerb hinzuzufügen. Durch klicken auf das Personensymbol mit dem "-" Zeichen werden ausgewählte Bogenschützen aus dem Wettbewerb entfernt.
 
 Klicke auf das Personensymbol mit dem „-“-Zeichen, um ausgewählte Schützen aus dem Wettbewerb zu entfernen. 
 Klicke auf „Fertig“, um den Bildschirm zu schließen.
 
-Mit der Suchoption kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (z.B. Startnummer, Vorname, Nachname) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen.
+<b>Suchfunktion</b>
 
-<b>Die Suchfunktion durchsucht nur die gerade sichtbaren Anmeldungen.</b> Bei aktivem Filter werden ausgefilterte Anmeldungen bei der Suche nicht berücksichtigt. 
+Mit der Suchoption kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (Startnummer, Vorname, Nachname, Bogenart oder Altersklasse) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen.
 
-#### Angezeigte Bogenschützen filtern
+Die Suchfunktion durchsucht nur die gerade sichtbaren Bogenschützen. 
+Bei aktivem Filter werden die ausgefilterten, d.h. nicht sichtbaren, Bogenschützen nicht berücksichtigt. 
 
-Definiere einen Filter um nur Bogenschützen mit einer Kombination ausgewählter Eigenschaften für die Auswahl als Teilnehmer eines Wettbewerbs anzuzeigen.
+#### Teilnehmer mittels Filter auswählen
 
-Du kannst mit Hilfe der Filter Funktion die angezeigten Anmeldungen gezielt einschränken. Das ist hilfreich, wenn Du nur Bogenschützen mit ganz bestimmten Eigenschaften als Teilnehmer eines Wettbewerbs festlegen möchtest.
+Definiere einen Filter um nur Bogenschützen mit einer Kombination bestimmter Eigenschaften anzuzeigen.
+
+Du kannst mit Hilfe der Filter Funktion die angezeigten Bogenschützen gezielt einschränken. Das ist hilfreich, wenn Du nur Bogenschützen mit ganz bestimmten Eigenschaften als Teilnehmer eines Wettbewerbs festlegen möchtest.
 
 Um eine Filter zu definieren klickst Du oben auf das Filter Symbol (3 horizontale Linien) und wählst auf dem nächsten Bildschirm die passenden Eigenschaften. 
 Klicke anschliessend auf 'Anwenden'. Es werden nur noch Anmeldungen mit den gewählten Eigenschaften angezeigt.
