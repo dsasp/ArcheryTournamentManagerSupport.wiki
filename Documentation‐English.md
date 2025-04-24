@@ -74,6 +74,11 @@ The CSV file for import must have a specific format. Please check information in
 
 You can deregister archer(s) if needed. This does remove archer(s) from all competitions, teams and results.
 
+<b>Search funktion</b>
+
+You can use the search function to search for specific archers. Enter a search term (start number, first name, last name, bow style or age group) in the search field. Click on X to delete the search term.
+
+
 Manage registrations from the start screen. Click on 'Registrations' on the left.
 
 
@@ -222,11 +227,13 @@ Click on the name to select an archer. Hold down the command key and click on se
 
 Click on the person symbol with the “-” sign to remove selected archers from the competition. Click on “Done” to close the screen.
 
-You can use the search option to search for specific archers. Enter a search term (e.g. start number, first name, last name) in the search field. Click on X to delete the search term.
+<b>Search funktion</b>
 
-<b>The search function only searches the currently visible registrations.</b> If the filter is active, filtered out registrations are not included in the search.
+You can use the search function to search for specific archers. Enter a search term (start number, first name, last name, bow style or age group) in the search field. Click on X to delete the search term.
 
-#### Filter displayed registrations
+<b>The search function only searches the currently visible archers.</b> If a filter is active, filtered out archers are not included in the search.
+
+#### Select participants using a filter
 
 Define a filter to display only archers who have a certain combination of characteristics.
 
