@@ -110,11 +110,12 @@ Die Startnummer muss eindeutig sein, d.h. sie darf in der Datei nicht mehrfach v
 
 <b>Nachname</b>
 
-Erlaubt sind Buchstaben, Zahlen, und Leerzeichen und Sonderzeichen. Das Trennzeichen darf nicht enthalten sein.
+Nachname muss vorhanden sein. Erlaubt sind Buchstaben, Zahlen und Sonderzeichen. 
+Das Trennzeichen darf nicht enthalten sein.
 
 <b>Vorname</b>
 
-Erlaubt sind Buchstaben, Zahlen, Leerzeichen und Sonderzeichen. Das Trennzeichen darf nicht enthalten sein.
+Vorname muss vorhanden sein. Erlaubt sind Buchstaben, Zahlen und Sonderzeichen. Das Trennzeichen darf nicht enthalten sein.
 
 <b>Bogenart</b>
 <ul>
@@ -163,7 +164,7 @@ Wähle die richtige Datei aus und klicke auf Öffnen.</li>
 
 Anmerkung 1): 
 
-Ein rotes X bedeutet bei „Altersklasse“ und „Bogen“ dass der Wert in der Datei noch nicht in den Einstellungen konfiguriert wurde. Du musst alle in der csv-Datei vorkommenden Werte für Altersklasse und Bogen vor dem Import in den Einstellungen konfigurieren, oder die Werte in der Datei anpassen.
+Ein rotes X bedeutet bei „Altersklasse“ und „Bogen“ dass der Wert in der Datei noch nicht in den Einstellungen konfiguriert wurde. Du musst alle in der csv-Datei vorkommenden Werte für Altersklasse und Bogen vor dem Import in den Einstellungen konfigurieren, oder die Werte in der Datei anpassen. Ansonsten markiert das rote X einen ungültigen Wert.
 
 Für Geschlecht sind nur festgelegte Werte in der csv-Datei erlaubt. Erlaubte Werte für Geschlecht sind:
 „m"  „männlich“  „Männer“  „Herren“  „w“  „weiblich“  „Damen“  „Frauen“ oder „d“ bzw. „diverse“. 
