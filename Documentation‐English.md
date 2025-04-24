@@ -230,15 +230,15 @@ Go to the start screen and click on “Competition name” on the left, then cli
 
 The participants screen shows the archers registered for the tournament. The green symbol means the archer is taking part in the competition. Registered archers who are not selected for the competition are marked with a red symbol.
 
-Click on the name to select an archer. Hold down the command key and click on several names to select several archers. Then click on the person symbol with the “+” sign to add the selected archers to the competition.
+Click on the name to select an archer. Hold down the command key and click on several names to select several archers. Then click on the person icon with the “+” sign to add the selected archers to the competition.
 
-Click on the person symbol with the “-” sign to remove selected archers from the competition. Click on “Done” to close the screen.
+Click on the person icon with the “-” sign to remove selected archers from the competition. Click on “Done” to close the screen.
 
 <b>Search funktion</b>
 
-You can use the search function to search for specific archers. Enter a search term (start number, first name, last name, bow style or age group) in the search field. Click on X to delete the search term.
+You can use the search function to find specific archers. Enter a search term (start number, first name, last name, bow style or age group) in the search field. Click on X to delete the search term.
 
-<b>The search function only searches the currently visible archers.</b> If a filter is active, filtered out archers are not included in the search.
+<b>The search function only searches the currently visible archers.</b> If a filter is set, filtered out archers are not included in the search.
 
 #### Define participants using a filter
 
@@ -261,14 +261,11 @@ As part of your tournament, you have a competition in which only seniors with th
 <li>Select 'Seniors' as age group</li>
 <li>Select 'BHR' and 'LB' as bow type</li>
 <li>Select 'male' and 'female' as gender</li>
-<li>Click on 'Apply'</li>
+<li>Click on 'Apply'. Only registered archers with the above characteristics are displayed.</li>
+<li>Click on 'Select all'</li>
+<li>Click the person icon with the "+" sign to add the selection as participants.</li>
 </ul>
-The participants selection screen will now only show registered archers with the above characteristics. Click on 'Select all' and add the selection as participants.
-
-<p>
-The above steps can be repeated several times if necessary. This allows you to find specific archers with certain characteristics in the registrations, and to add them as participants to the competition. 
-</p>
-
+The above steps can be repeated several times if necessary. This allows you to find archers with certain characteristics, and add them as participants to the competition. 
 
 
 #### Archer groups
