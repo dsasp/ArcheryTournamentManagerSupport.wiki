@@ -73,6 +73,15 @@ The CSV file for import must have a specific format. Please check information in
 
 You can deregister archer(s) if needed. This does remove archer(s) from all competitions, teams and results.
 
+Manage registrations from the start screen. Click on 'Registrations' on the left.
+
+#### Start number
+
+Each archer receives a unique start number when being registered.
+
+The app automatically assigns the start number when archers are registered individually.
+
+
 #### Search
 
 You can use the search function to search for specific archers. Enter a search term (start number, first name, last name, bow style or age group) in the search field. Click on X to delete the search term.
@@ -85,14 +94,7 @@ You can display archers sorted by properties. To do this, click on the symbol fo
 
 
 
-#### Start number
 
-Each archer receives a unique start number when being registered.
-
-The app automatically assigns the start number when archers are registered individually.
-
-
-Manage registrations from the start screen. Click on 'Registrations' on the left.
 
 
 #### Importing registrations
