@@ -71,10 +71,9 @@ Die App weist die Startnummer automatisch zu wenn Bogenschützen einzeln registr
 Falls Du Anmeldungen aus einer csv-Datei importierst hängt die Vergabe der Startnummer von verschiedenen Bedingungen ab (siehe Abschnitt 'Importieren von Anmeldungen' unten).
 
 
-
 #### Suchen
 
-Mit der Suchfunktion kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (Startnummer, Vorname, Nachname, Bogenart oder Altersklasse) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen.
+Mit der Suchfunktion kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (Startnummer, Vorname, Nachname, Bogenart, Altersklasse, oder Verein) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen.
 
 #### Sortieren
 
