@@ -62,9 +62,15 @@ Die zu importierende csv-Datei muss ein festgelegtes Format haben. Details zum F
 
 Du kannst Bogenschützen jederzeit wieder vom Turnier abmelden. Abmelden entfernt die Bogenschützen aus allen Wettbewerben, Mannschaften und Ergebnissen des aktiven Turniers.
 
-<b>Suchfunktion</b>
+#### Suchen
 
-Mit der Suchoption kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (Startnummer, Vorname, Nachname, Bogenart oder Altersklasse) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen.
+Mit der Suchfunktion kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (Startnummer, Vorname, Nachname, Bogenart oder Altersklasse) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen.
+
+#### Sortieren
+
+Du kannst dir Bogenschützen nach Eigenschaften sortiert anzeigen lassen.
+Klicke dazu auf das Symbol für Sortierung (Pfeil nach oben, Pfeil nach unten), und wähle die Art der Sortierung aus
+
 
 Anmeldungen werden vom Startbildschirm aus verwaltet. Klicke auf der linken Seite auf 'Anmeldungen'.
 
