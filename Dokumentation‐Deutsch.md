@@ -91,7 +91,7 @@ Du kannst Anmeldungen aus einer csv-Datei importieren. Die Import-Funktion ist a
 
 Jede Zeile der csv-Datei muss die folgenden Datenfelder, getrennt durch Komma oder Semikolon, enthalten:
 
-&nbsp;&nbsp;<b>Startnummer, Nachname, Vorname, Bogenart, Altersklasse, Geschlecht</b>
+&nbsp;&nbsp;&nbsp;<b>Startnummer, Nachname, Vorname, Bogenart, Altersklasse, Geschlecht</b>
 
 <b>Bitte beachten:</b> Alle Datenfelder müssen einen gültigen Wert enthalten. Leere Datenfelder sind nicht erlaubt.
 
