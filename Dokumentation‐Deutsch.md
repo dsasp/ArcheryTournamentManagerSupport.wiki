@@ -97,9 +97,13 @@ Jede Zeile der csv-Datei muss die folgenden Datenfelder, getrennt durch Komma od
 
 Beispiele: 
 
-`101, Mustermann, Erika, BHR, Erwachsene, weiblich`
+`101, Musterfrau, Erika, BHR, Erwachsene, weiblich`
 <br>
-`102, Mustermann, Hans, LB, Erwachsene, männlich`
+`102, Mustermann, Erich, LB, Erwachsene, männlich`
+<br>
+`103, Mustermann, Frank, LB, Erwachsene, m`
+<br>
+`104, Musterfrau, Monika, BHR, Erwachsene, w`
 
 
 Das verwendete Trennzeichen, d.h. Komma oder Semikolon, darf nicht in den eigentlichen Daten/Werten vorkommen.
