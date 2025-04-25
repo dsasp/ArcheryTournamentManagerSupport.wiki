@@ -318,9 +318,9 @@ Der Gruppen-Bildschirm unterstützt 'Drag & Drop'. Klicke auf ein Element, versc
 
 Mit 'Drag & Drop' kannst Du 
 <ul>
-<li>Bogenschützen zwischen Gruppen verschieben</li>
-<li>Bogenschützen aus der Liste der Bogenschützen ohne Gruppe (rechts) in eine Gruppe verschieben</li>
-<li>Bogenschützen aus einer Gruppe in die Liste der Bogenschützen ohne Gruppe verschieben</li>
+<li>Einen Bogenschützen zwischen Gruppen verschieben</li>
+<li>Einen Bogenschützen aus der Liste der Bogenschützen ohne Gruppe (rechts) in eine Gruppe verschieben</li>
+<li>Einen Bogenschützen aus einer Gruppe in die Liste der Bogenschützen ohne Gruppe verschieben</li>
 <li>Die Reihenfolge der Gruppen anpassen</li>
 </ul>
 
