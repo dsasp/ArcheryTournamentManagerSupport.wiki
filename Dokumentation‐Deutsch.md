@@ -292,23 +292,25 @@ Danach auf Gruppen 'Bearbeiten' klicken um den Gruppen-Bildschirm zu öffnen.
  
 Die Regeln für die automatische Gruppeneinteilung werden in 'Einstellungen' definiert.
 
-#### Gruppeneinteilung
+#### Gruppen-Bildschirm
 
 Die Gruppeneinteilung erfolgt auf dem Gruppen-Bildschirm. Der Gruppen-Bildschirm unterstützt 'Drag & Drop" und hat
 eine Suchfunktion. 
 
 <b>Suchfunktion</b>
 
-Die Suche erfolgt, je nachdem was du als Suchbereich ausgewählt hast, entweder in den Gruppen oder
-in der Liste der Bogenschützen die noch keiner Gruppe zugewiesen wurden.
+Für die Suche musst Du zunächst den Suchbereich festlegen. Du kannst entweder in den Gruppen, oder
+in der Liste der Bogenschützen die noch keiner Gruppe zugewiesen wurden, suchen.
 
-Lege zuerst den Suchbereich fest, klicke auf 'Suche in...' und wähle den passenden Suchbereich:
+Klicke auf 'Suche in...' und wähle den passenden Suchbereich:
 <ul>
 <li>Gruppen - die Suche erfolgt in den Gruppen (linke Seite)</li>
 <li>Schützen - die Suche erfolgt in der Liste der Schützen die in keiner Gruppe sind (rechte Seite)</li>
 </ul>
 
-Gib den Suchtext eine und drücke dann die Eingabetaste um die Suche zu starten.
+Du kannst den Suchbereich jederzeit ändern.
+
+Gib den Suchtext ein und <b>drücke dann die Eingabetaste um die Suche zu starten.</b>
 
 
 <b>Drag & Drop</b>
