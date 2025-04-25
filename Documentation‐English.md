@@ -79,7 +79,7 @@ Manage registrations from the start screen. Click on 'Registrations' on the left
 
 Each archer receives a unique start number when being registered.
 
-The app automatically assigns the start number when archers are registered individually.
+The app automatically assigns the start number when archers are registered individually. Automatically assigned start number have at least 3 digits (101, 102, ...).
 
 If you import registrations from a csv file, the allocation of the start number depends on various conditions (see section 'Importing registrations' below).
 
