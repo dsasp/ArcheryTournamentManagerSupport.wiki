@@ -288,7 +288,7 @@ can easily define rule(s) for automated assignment of archers to groups.
 Manage archer groups from the groups screen. 
 Go to the start screen and click on the competition name on the left to open the screen. Then click Groups 'Edit'.
 
-### Groups screen
+#### Groups screen
 
 Groups are assigned on the groups screen. The groups screen supports “drag & drop” and has a search function.
 
