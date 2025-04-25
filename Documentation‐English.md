@@ -285,8 +285,41 @@ You can remove groups if the group is empty.
 The app come with one built-in rule for arbitrary automated group assignment. This is likely not what you want, but you
 can easily define rule(s) for automated assignment of archers to groups.
 
-Manage archer groups from the competition groups screen. 
+Manage archer groups from the groups screen. 
 Go to the start screen and click on the competition name on the left to open the screen. Then click Groups 'Edit'.
+
+### Groups screen
+
+Groups are assigned on the groups screen. The groups screen supports “drag & drop” and has a search function.
+
+<b>Search function</b>
+
+To search, you must first define the search scope.
+
+Click on 'Search in...' and select the search scope:
+
+<ul>
+<li>Groups - the search takes place in the groups (left side)</li>
+<li>Archers - the search is carried out in the list of shooters who are not in any group (right-hand side)</li>
+</ul>
+You can change the search scope at any time.
+
+Enter the search text and then <b>press enter to start the search.</b>
+
+<b>Drag & Drop</b>
+
+The group screen supports 'Drag & Drop'. Click on an element, move the element to the desired location while holding down the mouse button and then release the mouse button.
+
+You can use 'drag & drop' to 
+
+<ul>
+<li>move an archer between groups</li>
+<li>move an archer from the list of archers without a group (right) to a group</li>
+<li>move an archer from a group to the list of archers without a group (on the right)</li>
+<li>rearrange the order of groups</li>
+<ul>
+
+To change the order of the archers within a group, you must edit the group. To do this, click on the 'Edit' symbol of the group.
 
 
 #### Excluding groups from archer assignment
