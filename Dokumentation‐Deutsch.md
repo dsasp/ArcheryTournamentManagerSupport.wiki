@@ -299,10 +299,9 @@ eine Suchfunktion.
 
 <b>Suchfunktion</b>
 
-Für die Suche musst Du zunächst den Suchbereich festlegen. Du kannst entweder in den Gruppen, oder
-in der Liste der Bogenschützen die noch keiner Gruppe zugewiesen wurden, suchen.
+Für die Suche musst Du zunächst den Suchbereich festlegen. 
 
-Klicke auf 'Suche in...' und wähle den passenden Suchbereich:
+Klicke auf 'Suche in...' und wähle den Suchbereich:
 <ul>
 <li>Gruppen - die Suche erfolgt in den Gruppen (linke Seite)</li>
 <li>Schützen - die Suche erfolgt in der Liste der Schützen die in keiner Gruppe sind (rechte Seite)</li>
@@ -315,7 +314,7 @@ Gib den Suchtext ein und <b>drücke dann die Eingabetaste um die Suche zu starte
 
 <b>Drag & Drop</b>
 
-Der Gruppen-Bildschirm unterstützt 'Drag & Drop'. Klicke auf ein Element, verschiebe das Element bei gedrückter Maustaste an den gewünschten Ort, und lass die MausTaste dann los.
+Der Gruppen-Bildschirm unterstützt 'Drag & Drop'. Klicke auf ein Element, verschiebe das Element bei gedrückter Maustaste an den gewünschten Ort, und lass die Maustaste dann los.
 
 Du kannst Bogenschützen per 'Drag & Drop' 
 <ul>
@@ -326,7 +325,8 @@ Du kannst Bogenschützen per 'Drag & Drop'
 
 Du kannst auch Gruppen per 'Drag & Drop' verschieben. 
 
-Um die Reihenfolge der Bogenschützen innerhalb einer Gruppe zu verändern musst Du die Gruppe bearbeiten.
+Um die Reihenfolge der Bogenschützen innerhalb einer Gruppe zu verändern musst Du die Gruppe bearbeiten. Klicke dazu
+auf das 'Bearbeiten' Symbol der Gruppe.
 
 <b>Die Anzahl der Bogenschützen in einer Gruppe wird beim manuellen Verschieben von Bogenschützen in eine Gruppe nicht überprüft.</b>. Es liegt an Dir sicherzustellen, dass die Anzahl der Schützen in einer Gruppe in Ordnung ist. Die aktuelle Anzahl der Bogenschützen in der Gruppe wird rechts neben der Gruppennummer angezeigt.
 
