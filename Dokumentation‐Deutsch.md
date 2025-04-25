@@ -320,7 +320,7 @@ Mit 'Drag & Drop' kannst Du
 <ul>
 <li>Bogenschützen zwischen Gruppen verschieben</li>
 <li>Bogenschützen aus der Liste der Bogenschützen ohne Gruppe (rechts) in eine Gruppe verschieben</li>
-<li>Bogenschützen aus einer Gruppe in die Liste der Bogenschützen ohne Gruppe (rechts) verschieben</li>
+<li>Bogenschützen aus einer Gruppe in die Liste der Bogenschützen ohne Gruppe verschieben</li>
 <li>Die Reihenfolge der Gruppen anpassen</li>
 </ul>
 
