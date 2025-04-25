@@ -317,7 +317,7 @@ You can use 'drag & drop' to
 <li>move an archer from the list of archers without a group (right) to a group</li>
 <li>move an archer from a group to the list of archers without a group (on the right)</li>
 <li>rearrange the order of groups</li>
-<ul>
+</ul>
 
 To change the order of the archers within a group, you must edit the group. To do this, click on the 'Edit' symbol of the group.
 
