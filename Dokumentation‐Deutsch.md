@@ -66,9 +66,9 @@ Du kannst Bogenschützen jederzeit wieder vom Turnier abmelden. Abmelden entfern
 
 Jeder Bogenschütze erhält bei der Anmeldung eine eindeutige Startnummer.
 
-Die App weist die Startnummer automatisch zu wenn Bogenschützen einzeln registriert werden. 
+Die App weist die Startnummer automatisch zu wenn Bogenschützen einzeln registriert werden. Automatisch zugewiesene Startnummern sind mindestens 3-stellig (101, 102, ...).
 
-Falls Du Anmeldungen aus einer csv-Datei importierst hängt die Vergabe der Startnummer von verschiedenen Bedingungen ab (siehe Abschnitt 'Importieren von Anmeldungen' unten).
+Falls Du Anmeldungen aus einer csv-Datei importierst hängt die Vergabe der Startnummern von verschiedenen Bedingungen ab (siehe Abschnitt 'Importieren von Anmeldungen' unten).
 
 
 #### Suchen
