@@ -290,7 +290,7 @@ Go to the start screen and click on the competition name on the left to open the
 
 #### Groups screen
 
-Groups are assigned on the groups screen. The groups screen supports “drag & drop” and has a search function.
+Groups are managed from the groups screen. The groups screen supports “drag & drop” and has a search function.
 
 <b>Search function</b>
 
