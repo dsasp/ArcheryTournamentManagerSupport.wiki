@@ -283,17 +283,53 @@ Jede Gruppe hat eine Nummer, d.h. die Gruppen heissen 'Gruppe 1', Gruppe 2, usw.
 
 Die Gruppeneinteilung kann manuell erfolgen oder Du kannst eine automatische, regelbasierte Gruppeneinteilung durchführen. Du kannst auch eine Kombination aus beiden Verfahren verwenden. Bitte beachte, dass Du die automatische Gruppeneinteilung ausführen musst bevor Du manuell Gruppen erstellst. Die automatische Gruppenzuweisung ist nur verfügbar solange keine Gruppen vorhanden sind.
 
-Du kannst Bogenschützen per 'Drag & Drop' zwischen Gruppen verschieben. Die Liste auf der rechten Seite des Gruppen Bildschirms (Überschrift 'In keiner Gruppe') zeigt alle Schützen die in keiner Gruppe sind. Verwende 'Drag & Drop' um Bogenschützen aus der Liste in eine Gruppe zu verschieben. 
-
-<b>Die Anzahl der Bogenschützen in einer Gruppe wird beim manuellen Verschieben von Bogenschützen in eine Gruppe nicht überprüft.</b>. Es liegt an Dir sicherzustellen, dass die Anzahl der Schützen in einer Gruppe in Ordnung ist. Die aktuelle Anzahl der Bogenschützen in der Gruppe wird rechts neben der Gruppennummer angezeigt.
-
-Du kannst Gruppen entfernen wenn die Gruppe leer ist.
+Leere Gruppen können gelöscht werden.
 
 Die App enthält eine vordefinierte Regel für eine zufällige automatische Gruppeneinteilung. Dies ist wahrscheinlich nicht das, was Du benötigst, aber Du kannst einfach eigene Regeln für die automatische Zuweisung von Schützen zu Gruppen definieren.
 
 Um Gruppen zu verwalten gehst Du zum Startbildschirm und klickst auf den Namen des Wettbewerbs auf der linken Seite.
-Auf dem Wettbewerb-Bildschirm klickst Du dann auf Gruppen 'Bearbeiten'. 
+Danach auf Gruppen 'Bearbeiten' klicken um den Gruppen-Bildschirm zu öffnen.
+ 
 Die Regeln für die automatische Gruppeneinteilung werden in 'Einstellungen' definiert.
+
+#### Gruppeneinteilung
+
+Die Gruppeneinteilung erfolgt auf dem Gruppen-Bildschirm. Der Gruppen-Bildschirm unterstützt 'Drag & Drop" und hat
+eine Suchfunktion. 
+
+<b>Suchfunktion</b>
+
+Die Suche erfolgt, je nachdem was du als Suchbereich ausgewählt hast, entweder in den Gruppen oder
+in der Liste der Bogenschützen die noch keiner Gruppe zugewiesen wurden.
+
+Lege zuerst den Suchbereich fest, klicke auf 'Suche in...' und wähle den passenden Suchbereich:
+<ul>
+<li>Gruppen - die Suche erfolgt in den Gruppen (linke Seite)</li>
+<li>Schützen - die Suche erfolgt in der Liste der Schützen die in keiner Gruppe sind (rechte Seite)</li>
+</ul>
+
+Gib den Suchtext eine und drücke dann die Eingabetaste um die Suche zu starten.
+
+
+<b>Drag & Drop</b>
+
+Der Gruppen-Bildschirm unterstützt 'Drag & Drop'. Klicke auf ein Element, verschiebe das Element bei gedrückter Maustaste an den gewünschten Ort, und lass die MausTaste dann los.
+
+Du kannst Bogenschützen per 'Drag & Drop' 
+<ul>
+<li>zwischen Gruppen verschieben</li>
+<li>aus der Liste der Bogenschützen ohne Gruppe (rechts) in eine Gruppe verschieben</li>
+<li>aus einer Gruppe in die Liste der Bogenschützen ohne Gruppe (rechts) verschieben</li>
+</ul>
+
+Du kannst auch Gruppen per 'Drag & Drop' verschieben. 
+
+Um die Reihenfolge der Bogenschützen innerhalb einer Gruppe zu verändern musst Du die Gruppe bearbeiten.
+
+<b>Die Anzahl der Bogenschützen in einer Gruppe wird beim manuellen Verschieben von Bogenschützen in eine Gruppe nicht überprüft.</b>. Es liegt an Dir sicherzustellen, dass die Anzahl der Schützen in einer Gruppe in Ordnung ist. Die aktuelle Anzahl der Bogenschützen in der Gruppe wird rechts neben der Gruppennummer angezeigt.
+
+
+
 
 #### Gruppennummern von der Zuweisung ausschließen
 
