@@ -111,7 +111,7 @@ Examples:
 <br>
 `103, Doe, John, LB, Adult, male`
 <br>
-`103, Doe, Frank, LB, Adult, m`
+`104, Doe, Frank, LB, Adult, m`
 
 The separator used, i.e. comma or semicolon, must not appear in the actual data/values. Only one of the possible separators, i.e. comma or semicolon, may be used in a file.
 
