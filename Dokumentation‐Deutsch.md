@@ -99,11 +99,11 @@ Beispiele:
 
 `101, Musterfrau, Erika, BHR, Erwachsene, weiblich`
 <br>
-`102, Mustermann, Erich, LB, Erwachsene, männlich`
+`102, Musterfrau, Monika, BHR, Senioren, w`
 <br>
-`103, Mustermann, Frank, LB, Erwachsene, m`
+`103, Mustermann, Erich, LB, Erwachsene, männlich`
 <br>
-`104, Musterfrau, Monika, BHR, Erwachsene, w`
+`104, Mustermann, Frank, LB, Erwachsene, m`
 
 
 Das verwendete Trennzeichen, d.h. Komma oder Semikolon, darf nicht in den eigentlichen Daten/Werten vorkommen.
