@@ -316,14 +316,14 @@ Gib den Suchtext ein und <b>drücke dann die Eingabetaste um die Suche zu starte
 
 Der Gruppen-Bildschirm unterstützt 'Drag & Drop'. Klicke auf ein Element, verschiebe das Element bei gedrückter Maustaste an den gewünschten Ort, und lass die Maustaste dann los.
 
-Du kannst Bogenschützen per 'Drag & Drop' 
+Mit 'Drag & Drop' kannst Du 
 <ul>
-<li>zwischen Gruppen verschieben</li>
-<li>aus der Liste der Bogenschützen ohne Gruppe (rechts) in eine Gruppe verschieben</li>
-<li>aus einer Gruppe in die Liste der Bogenschützen ohne Gruppe (rechts) verschieben</li>
+<li>Bogenschützen zwischen Gruppen verschieben</li>
+<li>Bogenschützen aus der Liste der Bogenschützen ohne Gruppe (rechts) in eine Gruppe verschieben</li>
+<li>Bogenschützen aus einer Gruppe in die Liste der Bogenschützen ohne Gruppe (rechts) verschieben</li>
+<li>Die Reihenfolge der Gruppen anpassen</li>
 </ul>
 
-Du kannst auch Gruppen per 'Drag & Drop' verschieben. 
 
 Um die Reihenfolge der Bogenschützen innerhalb einer Gruppe zu verändern musst Du die Gruppe bearbeiten. Klicke dazu
 auf das 'Bearbeiten' Symbol der Gruppe.
