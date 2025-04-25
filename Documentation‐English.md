@@ -299,8 +299,8 @@ To search, you must first define the search scope.
 Click on 'Search in...' and select the search scope:
 
 <ul>
-<li>Groups - the search takes place in the groups (left side)</li>
-<li>Archers - the search is carried out in the list of shooters who are not in any group (right-hand side)</li>
+<li>Groups - to search in groups (left side)</li>
+<li>Archers - to search in the list of archers who are not in any group (right-hand side)</li>
 </ul>
 You can change the search scope at any time.
 
