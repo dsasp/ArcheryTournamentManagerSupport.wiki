@@ -99,15 +99,19 @@ You can import registrations from a csv file. The import function is available o
 
 Each line of the csv file must contain the following data fields, separated by a comma or semicolon:
 
-<b>Start number, Last name, First name, Bow style, Age group, Gender</b>
+&nbsp;&nbsp;&nbsp;<b>Start number, Last name, First name, Bow style, Age group, Gender</b>
 
 <b>Please note:</b> All data fields must contain a valid value. Empty data fields are not permitted.
 
 Examples:
 
-`101, Doe, Jane, BHR, adult, female`
+`101, Doe, Jane, BHR, Adult, female`
 <br>
-`102, Doe, John, LB, adult, male`
+`102, Doe, Monica, BHR, Senior, f`
+<br>
+`103, Doe, John, LB, Adult, male`
+<br>
+`103, Doe, Frank, LB, Adult, m`
 
 The separator used, i.e. comma or semicolon, must not appear in the actual data/values. Only one of the possible separators, i.e. comma or semicolon, may be used in a file.
 
