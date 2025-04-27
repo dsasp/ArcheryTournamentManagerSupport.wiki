@@ -718,9 +718,7 @@ Archers who comply with the rule are divided into groups in descending order acc
 There might be scenarios where multiple archers do have the same number of points scored.
 The app supports two criteria (tie-breakers) to define how to deal with such scenarios.
 
-A tie-breaker is a positive number. It is on you to define what the number means. You can e.g. use the number of misses,
-the number of shots w/ highest possible score, or something else. It you have to ensure the value is
-somehow captured for every archer during a competition. 
+A tie-breaker is a positive number. You can e.g. use the number of misses, the number of shots w/ highest possible score, or something else. It you have to ensure the value is somehow captured for every archer during a competition. 
 
 Tie-breaker values are entered on the scoring screen, i.e. you enter them when entering points scored.
 
@@ -729,6 +727,21 @@ The name is displayed on the scoring screen and in the results.
 
 You must specify if a higher value of the tie-breaker is better (check the option), or if a lower
 value is better (uncheck the option). 
+
+Tie-break criteria are defined on the settings screen.
+
+<b>Example:</b>
+<p>
+You want to use the number of shots with the highest possible score (e.g. 20 points) and the number of misses as tie-break criteria for your tournament. 
+</p>
+<ul>
+<li>Go to the start screen and click on Settings</li>
+<li>Enter '20s' as name for 'Tie-breaker 1'</li>
+<li>Make sure 'Higher is better' is checked</li>
+<li>Enter 'Misses' as name for 'Tie-breaker 2'</li>
+<li>Make sure 'Higher is better' is not marked.</li>
+<li>Click Done to save your input and to close settings</li>
+</ul>
 
 
 ### Paper size
