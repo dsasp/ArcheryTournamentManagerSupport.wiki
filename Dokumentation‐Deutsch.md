@@ -654,10 +654,16 @@ Die App vergleicht zunächst die Gesamtpunktzahl um das Ergebnis eines Wettkampf
 
 Die Werte für die Kriterien werden auf dem Wertungsbildschirm zusammen mit den erzielten Punkte eingegeben.
 
-Du kannst für jeden Tie-Break Kriterium einen Namen festlegen. Die Länge des Namens ist auf 6 Zeichen begrenzt. Der Name wird auf dem Wertungsbildschirm und in den Ergebnissen angezeigt (siehe auch Anmerkung 1 unten).
+Du kannst für jeden Tie-Break Kriterium einen Namen festlegen. Die Länge des Namens ist auf 6 Zeichen begrenzt. Der Name wird auf dem Wertungsbildschirm und in den Ergebnissen angezeigt.
 
-Du musst auch angeben, ob ein höherer Wert des Tie-Break Kriteriums besser ist (die Option ankreuzen) oder ob ein niedrigerer Wert besser ist (die Option nicht ankreuzen).
+Optionen:
+<ul>
+<li>Im Ergebnis anzeigen. Markiere diese Option wenn du den Wert in Ergebnissen anzeigen möchtest. Im Ergebnis erscheint dann eine Spalte mit dem Wert.</li>
+<li>Höherer Wert ist besser. Markieren diese Option wenn ein höherer Wert des Kriteriums besser ist. Entferne die Markierung wenn ein niedrigere Wert besser ist.</li>
+</ul>
 
+Hinweis: Du kannst die Anzeige der Tie-break Kriterien in Ergebnissen unterdrücken (z.B. wenn Du sie nicht verwendest).
+Auf dem Bildschirm für die Eingabe der Punkte werden die Tie-Break Kriterien aber immer angezeigt.
 
 <b>Beispiel:</b>
 
@@ -668,15 +674,16 @@ Du möchtest die Anzahl der Schüsse mit der höchstmöglichen Punktzahl (z.B. 2
 <ul>
 <li>Gehe zum Startbildschirm und klicke auf Einstellungen</li>
 <li>Gib '20er' als Namen für 'Kriterium 1' ein</li>
-<li>Stelle sicher, dass „Höher ist besser“ aktiviert ist</li>
+<li>Stelle sicher, dass "Im Ergebnis anzeigen" ausgewählt ist</li>
+<li>Stelle sicher, dass „Höher ist besser“ ausgewählt ist</li>
 <li>Gib '0er' als Namen für 'Kriterium 2' ein</li>
-<li>Stelle sicher, dass 'Höher ist besser' nicht markiert ist</li>
-<li>Klicke auf „Fertig“, um die Eingaben zu speichern</li>
+<li>Stelle sicher, dass "Im Ergebnis anzeigen" ausgewählt ist</li>
+<li>Stelle sicher, dass 'Höher ist besser' <b>nicht</b> ausgewählt ist</li>
+<li>Klicke auf „Fertig“, um die Einstellungen zu speichern</li>
 </ul>
 
 Die Spaltenüberschriften für die Tie-Break Kriterien auf dem Wertungsbildschirm und in den Ergebnissen lauten nun '20er' und '0er'.
 
-Anmerkung 1: Wenn Du die Tie-Break Kriterien nicht verwendest und nicht möchtest, dass sie auf einem <b>gedruckten Ergebnis</b> angezeigt werden, kannst Du die Namen löschen (Leerzeichen eingeben) und sicherstellen, dass die Werte auf 0 gesetzt sind (was der Standardwert ist). Dadurch wird verhindert, dass Tie-Break Kriterien auf gedruckten Ergebnissen erscheinen. Auf dem Auswertungsbildschirm und den Ergebnisbildschirmen werden die Tie-Break Kriterien aber weiterhin angezeigt.
 
 ### Papierformat
 
