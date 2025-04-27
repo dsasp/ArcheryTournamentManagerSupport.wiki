@@ -648,13 +648,33 @@ Bogenschützen, die der Regel entsprechen, werden nach ihrer zuvor erzielten Pun
 
 Es kann vorkommen, dass mehrere Bogenschützen die gleiche Punktzahl erreichen. Die App unterstützt zwei Kriterien (Tie-Break Kriterien), um zu definieren, wie mit solchen Szenarien umgegangen werden soll.
 
-Ein Tie-Break Kriterium ist eine positive Zahl. Es liegt an Dir zu definieren, was diese Zahl bedeutet (z.B. Anzahl der Fehlschüsse, Anzahl der Schüsse mit höchstmöglicher Punktzahl, usw.), und Du musst sicherstellen, dass der Wert irgendwie für jeden Bogenschützen während eines Wettkampfs erfasst wird. 
+Ein Tie-Break Kriterium ist eine positive Zahl. Du kannst die Anzahl der Fehlschüsse, die Anzahl der Schüsse mit höchstmöglicher Punktzahl, oder etwas anderes verwenden. 
 
 Die Werte für die Kriterien werden auf dem Wertungsbildschirm zusammen mit den erzielten Punkte eingegeben.
 
 Du kannst für jeden Tie-Break Kriterium einen Namen festlegen. Die Länge des Namens ist auf 6 Zeichen begrenzt. Der Name wird auf dem Wertungsbildschirm und in den Ergebnissen angezeigt.
 
 Du musst auch angeben, ob ein höherer Wert des Tie-Break Kriteriums besser ist (die Option ankreuzen) oder ob ein niedrigerer Wert besser ist (die Option nicht ankreuzen).
+
+
+<b>Beispiel:</b>
+
+<p>
+Du möchtest die Anzahl der Schüsse mit der höchstmöglichen Punktzahl (z.B. 20 Punkte) und die Anzahl der Fehlschüsse als Tie-Break Kriterien für Dein Turnier verwenden.
+</p>
+
+<ul>
+<li>Gehe zum Startbildschirm und klicke auf Einstellungen</li>
+<li>Gib '20er' als Namen für 'Kriterium 1' ein</li>
+<li>Stelle sicher, dass „Höher ist besser“ aktiviert ist</li>
+<li>Gib '0er' als Namen für 'Kriterium 2' ein</li>
+<li>Stelle sicher, dass 'Höher ist besser' nicht markiert ist</li>
+<li>Klicke auf „Fertig“, um die Eingaben zu speichern</li>
+</ul>
+
+Die Spaltenüberschriften für die Tie-Break-Kriterien auf dem Wertungsbildschirm und in den Ergebnissen lauten nun '20er' und '0er'.
+
+Bemerkung 1: Wenn Du die Tie-Break-Kriterien nicht verwendest und nicht möchtest, dass sie auf einem gedruckten Ergebnis angezeigt werden, kannst Du Leerzeichen für die Namen eingeben und sicherstellen, dass die Werte auf 0 gesetzt sind (was der Standardwert ist). Dadurch wird verhindert, dass Tie-Break Kriterien auf gedruckten Ergebnissen angezeigt werden. Auf dem Auswertungsbildschirm und den Ergebnisbildschirmen werden die Tie-Break Kriterien aber weiterhin angezeigt.
 
 ### Papierformat
 
