@@ -693,6 +693,20 @@ Vergewissere Dich, dass das Papierformat dem in Deinem Drucker verwendeten entsp
 
 Gib einen optionalen Veranstaltername ein. Der Name wird auf gedruckten Dokumenten und anderen Bildschirmen der Anwendung angezeigt, wenn er angegeben wurde.
 
+
+## Archiv
+
+Die App bietet die Möglichkeit das aktive Turnier mit den zum Zeitpunkt der Archivierung gültigen Einstellungen ins Archiv zu sichern.
+
+Du kannst ein archiviertes Turnier mit seinen Einstellungen später wieder aus dem Archiv laden. Das gerade aktive Turnier und die Einstellungen werden dabei überschrieben.
+
+Die Archiv-Funktion ist auf dem Startbildschirm verfügbar. 
+
+Klicke auf 'Turnier archivieren' um den aktuellen Zustand des aktive Turnier mit aktuellen Einstellungen zu archivieren.
+
+Klicke auf 'Archiv', suche den Eintrag den die wiederherstellen möchtest und klicke auf 'Laden'. Bestätige den Vorgang.
+
+
 ## Drucken / PDF-Export
 
 Die App unterstützt das Drucken von Anmeldungen, Gruppen, Ergebnisse für einen Wettbewerb, und das Drucken des Gesamtergebnisses. Es wird ein Druckersymbol angezeigt wenn Informationen gedruckt werden können.
