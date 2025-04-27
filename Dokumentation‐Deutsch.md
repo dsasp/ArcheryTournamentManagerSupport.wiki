@@ -674,9 +674,9 @@ Du möchtest die Anzahl der Schüsse mit der höchstmöglichen Punktzahl (z.B. 2
 <li>Klicke auf „Fertig“, um die Eingaben zu speichern</li>
 </ul>
 
-Die Spaltenüberschriften für die Tie-Break-Kriterien auf dem Wertungsbildschirm und in den Ergebnissen lauten nun '20er' und '0er'.
+Die Spaltenüberschriften für die Tie-Break Kriterien auf dem Wertungsbildschirm und in den Ergebnissen lauten nun '20er' und '0er'.
 
-Anmerkung 1: Wenn Du die Tie-Break Kriterien nicht verwendest und nicht möchtest, dass sie auf einem <b>gedruckten Ergebnis</b>angezeigt werden, kannst Du die Namen löschen (Leerzeichen eingeben) und sicherstellen, dass die Werte auf 0 gesetzt sind (was der Standardwert ist). Dadurch wird verhindert, dass Tie-Break Kriterien auf gedruckten Ergebnissen angezeigt werden. Auf dem Auswertungsbildschirm und den Ergebnisbildschirmen werden die Tie-Break Kriterien aber weiterhin angezeigt.
+Anmerkung 1: Wenn Du die Tie-Break Kriterien nicht verwendest und nicht möchtest, dass sie auf einem <b>gedruckten Ergebnis</b> angezeigt werden, kannst Du die Namen löschen (Leerzeichen eingeben) und sicherstellen, dass die Werte auf 0 gesetzt sind (was der Standardwert ist). Dadurch wird verhindert, dass Tie-Break Kriterien auf gedruckten Ergebnissen erscheinen. Auf dem Auswertungsbildschirm und den Ergebnisbildschirmen werden die Tie-Break Kriterien aber weiterhin angezeigt.
 
 ### Papierformat
 
