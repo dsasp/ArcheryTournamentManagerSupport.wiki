@@ -773,6 +773,19 @@ The parameter should be set automatically based on you system region setting, bu
 Enter an optional organization name.
 The organization name, if provided, will show on printed docs and other screens of the app.
 
+## Archive
+
+The app offers the option of saving the active tournament with the settings valid at the time of archiving.
+
+You can also restore an archived tournament with its settings from the archive. The currently active tournament and the settings will be overwritten.
+
+The archive function is available on the start screen. 
+
+Click on 'Archive tournament' to archive the current state of the active tournament with the current settings. 
+
+Click on 'Archive', find the archive record you want to restore and click 'Load'. Confirm loading the archive record.
+
+
 
 ## Printing
 
