@@ -730,6 +730,7 @@ There are two columns for tie-break values on the scoring screen and in each res
 The default column header is 'TB1' and 'TB2'. You can customize the headings (see below). 
 
 You can set a name for each tie-breaker. Name length is limited to 6 character. 
+
 The name is displayed on the scoring screen and in results.
 
 Options:
@@ -749,8 +750,10 @@ You want to use the number of shots with the highest possible score (e.g. 20 poi
 <ul>
 <li>Go to the start screen and click on Settings</li>
 <li>Enter '20s' as name for 'Tie-breaker 1'</li>
+<li>Make sure 'Show in result' is checked</li>
 <li>Make sure 'Higher is better' is checked</li>
 <li>Enter 'Misses' as name for 'Tie-breaker 2'</li>
+<li>Make sure 'Show in result' is checked</li>
 <li>Make sure 'Higher is better' is not marked.</li>
 <li>Click Done to save your input and to close settings</li>
 </ul>
