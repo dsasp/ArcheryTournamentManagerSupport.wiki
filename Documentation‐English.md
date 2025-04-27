@@ -730,10 +730,15 @@ There are two columns for tie-break values on the scoring screen and in each res
 The default column header is 'TB1' and 'TB2'. You can customize the headings (see below). 
 
 You can set a name for each tie-breaker. Name length is limited to 6 character. 
-The name is displayed on the scoring screen and in the results ( see also note 1 below )
+The name is displayed on the scoring screen and in results.
 
-You must specify if a higher value of the tie-breaker is better (check the option), or if a lower
-value is better (uncheck the option). 
+Options:
+
+<ul>
+<li>Show in results. Select this option if you want to display the value in the results. A column with the value will then appear in the result.</li>
+<li>Higher value is better. Check this option if a higher value of the criterion is better. Uncheck this option if a lower value is better.</li>
+</ul>
+Note: You can suppress the display of tie-break criteria in results (e.g. if you do not use them). However, the tie-break criteria will always be displayed on the scoring screen.
 
 Tie-break criteria are defined on the settings screen.
 
@@ -751,11 +756,6 @@ You want to use the number of shots with the highest possible score (e.g. 20 poi
 </ul>
 
 The column headers for tie-break values on the scoring screen and in results are now '20s' and 'Misses'.
-
-Note 1: If you do not use the tie-break criteria, and you do not want them to show on a <b>printed
-result</b>, you can put blanks for the tie-breaker names and make sure tie-break values are set to 0 (which
-is the default). This does prevent tie-break values from showing on <b>printed results</b>. 
-The scoring screen and result screens will still show the tie-break values. 
 
 
 ### Paper size
