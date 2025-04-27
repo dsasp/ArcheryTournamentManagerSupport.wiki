@@ -741,6 +741,7 @@ Options:
 </ul>
 Note: You can suppress the display of tie-break criteria in results (e.g. if you do not use them). However, the tie-break criteria will always be displayed on the scoring screen.
 
+
 Tie-break criteria are defined on the settings screen.
 
 <b>Example:</b>
@@ -755,7 +756,7 @@ You want to use the number of shots with the highest possible score (e.g. 20 poi
 <li>Enter 'Misses' as name for 'Tie-breaker 2'</li>
 <li>Make sure 'Show in result' is checked</li>
 <li>Make sure 'Higher is better' is not marked.</li>
-<li>Click Done to save your input and to close settings</li>
+<li>Click Done to save settings</li>
 </ul>
 
 The column headers for tie-break values on the scoring screen and in results are now '20s' and 'Misses'.
