@@ -718,12 +718,19 @@ Archers who comply with the rule are divided into groups in descending order acc
 There might be scenarios where multiple archers do have the same number of points scored.
 The app supports two criteria (tie-breakers) to define how to deal with such scenarios.
 
-A tie-breaker is a positive number. You can e.g. use the number of misses, the number of shots w/ highest possible score, or something else. It you have to ensure the value is somehow captured for every archer during a competition. 
+A tie-breaker is a positive number. 
+You can use the number of misses, the number of shots w/ highest possible score, or something else. 
+
+The app first compares the total number of points to obtain the result of a competition. 
+If two or more archers have the same number of points, 'Tie-breaker 1' is scored. 
+If there is still no clear result, 'Tie-breaker 2' is also evaluated. 
 
 Tie-breaker values are entered on the scoring screen, i.e. you enter them when entering points scored.
+There are two columns for tie-break values on the scoring screen and in each result screen. 
+The default column header is 'TB1' and 'TB2'. You can customize the headings (see below). 
 
 You can set a name for each tie-breaker. Name length is limited to 6 character. 
-The name is displayed on the scoring screen and in the results.
+The name is displayed on the scoring screen and in the results (see note 1) )
 
 You must specify if a higher value of the tie-breaker is better (check the option), or if a lower
 value is better (uncheck the option). 
@@ -742,6 +749,13 @@ You want to use the number of shots with the highest possible score (e.g. 20 poi
 <li>Make sure 'Higher is better' is not marked.</li>
 <li>Click Done to save your input and to close settings</li>
 </ul>
+
+The column headers for tie-break values on the scoring screen and in results are now '20s' and 'Misses'.
+
+Note 1: If you do not use the tie-break criteria, and you do not want them to show on a <b>printed
+result</b>, you can put blanks for the tie-breaker names and make sure values are set to zero (which
+is the default). This does prevent tie-break values from showing on <b>printed result</b>. 
+The scoring screen and result screens will still show the tie-break values. 
 
 
 ### Paper size
