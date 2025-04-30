@@ -446,7 +446,7 @@ Die empfohlene Reihenfolge der Schritte zur Verwaltung eines Turniers ist:
 Die folgenden Schritte müssen für jeden Wettbewerb durchgeführt werden:
 
 <ol>
-<li>Wähle die am Wettbewerb teilnehmenden Bogenschützen.</li>
+<li>Wähle die am Wettbewerb <a href="#participants">teilnehmende Bogenschützen</a>.</li>
 <li>Erstelle die <a href="#groups">Gruppeneinteilung</a>.</li>
 <li>Gib die erzielten Punkte ein.</li>
 <li>Stelle sicher, dass die <a href="#result_categories">Ergebnis Kategorien</a> und die <a href="#tiebreak">Tie-Break Kriterien</a> korrekt sind.</li>
