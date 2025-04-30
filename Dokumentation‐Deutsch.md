@@ -213,9 +213,9 @@ Der Wettbewerb ist die Einheit mit der Du die meiste Zeit arbeiten wirst wenn Du
 Ein Wettbewerb umfasst
 <ul>
 <li>Teilnehmer, alle Bogenschützen die am Wettkampf teilnehmen.</li>
-<li>Gruppen, die Teilnehmer werden in Gruppen eingeteilt.</li>
+<li><a href="#groups">Gruppen</a>, die Teilnehmer werden in Gruppen eingeteilt.</li>
 <li>Wertungen, die erzielten Punkte der Teilnehmer.</li>
-<li>Ergebnis, das Ergebnis des Wettbewerbs.</li>
+<li><a href="#result">Ergebnis</a>, das Ergebnis des Wettbewerbs.</li>
 </ul>
 
 Der Wettbewerb-Bildschirm ermöglicht die Verwaltung der Teilnehmern, die Verwaltung der Bogenschützen-Gruppen, die Eingabe der erzielten Punkte und die Anzeige des Wettbewerbsergebnisses.
