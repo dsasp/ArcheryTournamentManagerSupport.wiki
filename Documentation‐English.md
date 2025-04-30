@@ -60,7 +60,7 @@ Manage the active tournament from the start screen. Click on 'Tournament' on the
 tournament settings and to manage tournament days and competitions on each day.
 
 
-### Registrations
+<h3 id="registrations">Registrations</h3>
 
 You need to register archers for the tournament before you can assign them to competitions or add them to teams.
 During the registration process you capture archer name, gender, age group, bow style and optional club information. 
@@ -195,7 +195,7 @@ A red X for “Age group” and “Bow” means that the value in the file has n
 </p>
 
 
-### Teams
+<h3 id="teams">Teams</h3>
 
 You can create teams and add archers to these teams. Competition results will include the team results. 
 The team score is the sum of the team member scores.
@@ -204,14 +204,15 @@ Team members can be of any age or gender, and can use any bow type.
 
 Manage teams from the start screen. Click on 'Teams' on the left.
 
-### Tournament day
+<h3 id="tournament_day">Tournament day</h3>
 
 A tournament day has a date and comprises one or multiple competitions taking place on that date.
 
 Manage tournament days from the start screen. Click on 'Tournament' on the left to create, update and
 delete tournament days.
 
-### Competitions
+
+<h3 id="competitions">Competitions</h3>
 
 A competition is the unit you will be working with most of the time when using the app.
 
@@ -499,7 +500,7 @@ The spelling in the csv file does not matter. The app automatically converts the
 </p>
 
 
-### Age groups
+<h3 id="age_groups">Age groups</h3>
 
 The age groups used in a tournament. 
 
