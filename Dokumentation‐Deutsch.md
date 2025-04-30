@@ -34,8 +34,7 @@ Die kostenlose Version hat die folgenden Einschränkungen:
 
 Du kannst die Pro-Version über einen In-App-Kauf in der kostenlosen Version kaufen. Lade die App aus dem App Store herunter und installiere sie. Prüfe ob die App Deine Anforderungen erfüllt. Klicke für den Kauf auf dem Startbildschirm auf „Pro-Version kaufen“.
 
-
-## Turnier
+<h2 id="tournament">Turnier</h2>
 
 Ein Turnier besteht aus einem oder mehreren Turniertagen. An jedem Turniertag kann es einen oder mehrere Wettbewerbe geben. Zu einem Turnier gehören auch Anmeldungen, d.h. die Bogenschützen die sich für das Turnier angemeldet haben.
 
@@ -50,7 +49,7 @@ Auf der rechten Seite des Startbildschirms werden wichtige Informationen des ger
 
 Klicke auf der linken Seite auf „Turnier“ um grundlegenden Turniereinstellungen festzulegen und die Turniertage mit Wettbewerben zu konfigurieren.
 
-### Anmeldungen
+<h3 id="registrations">Anmeldungen</h3>
 
 Bogenschützen müssen zunächst für das Turnier angemeldet werden. Erst danach kannst Du sie als Teilnehmer an Wettbewerben eintragen und zu Mannschaften hinzufügen. 
 
@@ -206,8 +205,7 @@ Ein Turniertag umfasst einen oder mehrere Wettbewerbe.
 
 Verwalte Turniertage vom Startbildschirm aus. Klicken auf der linken Seite auf „Turnier“, um Turniertage zu erstellen, zu aktualisieren und zu löschen. Dort kannst Du auch die Wettbewerbe für jeden Tag verwalten.
 
-
-### Wettbewerbe
+<h3 id="competitions">Wettbewerbe</h3>
 
 Der Wettbewerb ist die Einheit mit der Du die meiste Zeit arbeiten wirst wenn Du die die App verwendest.
 Ein Wettbewerb umfasst
@@ -422,7 +420,7 @@ Auf dem Ergebnisbildschirm kannst Du
 Das Gesamtergebnis des Turnier kannst Du vom Startbildschirm anzeigen lassen. Klicke dort auf 'Gesamtergebnis'.
 
 
-## Schritte zur Verwaltung eines Turniers
+<h2 id="steps">Schritte zur Verwaltung eines Turniers</h2>
 
 Die empfohlene Reihenfolge der Schritte zur Verwaltung eines Turniers ist:
 
@@ -458,8 +456,7 @@ Bei einem mehrtägigen Turnier mit mehreren Wettbewerben kannst Du auch ein Gesa
 
 Anmerkung 1): Stelle sicher, dass die Regeln für die Gruppeneinteilung und die Ergebniskategorien aktualisiert werden, wenn neue Altersgruppen oder neue Bogenarten hinzugefügt werden, nachdem die Regeln/Kategorien definiert wurden.
 
-
-## Einstellungen
+<h2 id="settings">Einstellungen</h2>
 
 Die Einstellungen sind sehr wichtigt. Sie ermöglichen es Dir wichtige Funktionen der App zu steuern. Nimm Dir die Zeit die folgenden Informationen sorgfältig durchzulesen. Du musst verstehen, wie die App-Einstellungen funktionieren und was sie für Dich tun können.
 
@@ -467,7 +464,7 @@ Verwalte Einstellungen vom Startbildschirm. Klicke auf „Einstellungen“.
 
 Hinweis: Der Zugriff auf die Einstellungen ist auch von verschiedenen anderen Bildschirmen aus über das Zahnradsymbol möglich.
 
-### Bogenarten
+<h3 id="bowstyles">Bogenarten</h3>
 
 Die in einem Turnier verwendeten Bogenarten/-stile.
 
@@ -492,7 +489,7 @@ berücksichtigt.
 Hinweis: Wenn Du Anmeldungen aus einer CSV-Datei importieren möchtest, musst Du sicherstellen, dass die Werte für die Altersklassen in der csv-Datei in den Einstellungen definiert werden bevor Du den Import startest. Achte dabei auf 
 Gross- und Kleinschreibung. Die in den Einstellungen definierte Altersklasse muss genau dem Wert in der Datei entsprechen.
 
-### Ergebniskategorien
+<h3 id="result_categories">Ergebniskategorien</h3>
 
 Ergebniskategorien legen fest, wie die Auswertung erfolgt. Die Kategorien bestimmen, welche Bogenschützen zusammen gewertet werden. Dies gilt sowohl für die Wettkampfergebnisse als auch für das Gesamtergebnis des Turniers.
 
@@ -551,7 +548,7 @@ Bogenschützen werden nur dann im Ergebnis angezeigt, wenn es eine entsprechende
 Hinweis: Die App zeigt am unteren Rand des Ergebnisbildschirms einen Hinweis an wenn es Bogenschützen gibt, die für den Wettbewerb angemeldet sind, aber nicht im Ergebnis erscheinen.
 
 
-### Regel für die automatische Gruppeneinteilung
+<h3 id="grouping_rules">Regeln für die automatische Gruppeneinteilung</h3>
 
 Die Gruppierungsregeln legen fest, wie Bogenschützen bei der automatischen Gruppeneinteilung den Gruppen zugewiesen werden.
 
@@ -643,8 +640,7 @@ Wähle den gewünschten Wettbewerb aus und starte dann die automatische Gruppenz
 
 Bogenschützen, die der Regel entsprechen, werden nach ihrer zuvor erzielten Punktzahl in absteigender Reihenfolge in Gruppen eingeteilt, d.h. Bogenschützen mit der höchsten Punktzahl kommen in die erste Gruppe. Die letzte Gruppe enthält die Bogenschützen mit der niedrigsten Punktzahl. Innerhalb einer Gruppe hat der erste Schütze die höchste Punktzahl.
 
-
-### Punkte Gleichstand / Tie-Break Kriterien
+<h3 id="tiebreak">Punkte Gleichstand / Tie-Break Kriterien</h3>
 
 Es kann vorkommen, dass mehrere Bogenschützen die gleiche Punktzahl erreichen. Die App unterstützt zwei Kriterien (Tie-Break Kriterien), um zu definieren, wie mit solchen Szenarien umgegangen werden soll.
 
@@ -693,8 +689,7 @@ Vergewissere Dich, dass das Papierformat dem in Deinem Drucker verwendeten entsp
 
 Gib einen optionalen Veranstaltername ein. Der Name wird auf gedruckten Dokumenten und anderen Bildschirmen der Anwendung angezeigt, wenn er angegeben wurde.
 
-
-## Archiv
+<h2 id="archive">Archiv</h2>
 
 Die App bietet die Möglichkeit das aktive Turnier mit den zum Zeitpunkt der Archivierung gültigen Einstellungen ins Archiv zu sichern.
 
