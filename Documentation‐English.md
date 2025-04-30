@@ -446,7 +446,7 @@ The following steps need to be done for each competition:
 </p>
 
 <ol>
-<li>Define the archers participating in the competition.</li>
+<li>Define the <a href="#participants">archers participating</a> in the competition.</li>
 <li>Assign archers to <a href="#groups">groups</a>.</li>
 <li>Enter <a href="#scores">scores</a>.</li>
 <li>Ensure result categories and <a href="#tiebreak">tie-break rules</a> are correct.</li>
