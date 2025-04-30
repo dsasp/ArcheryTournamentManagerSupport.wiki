@@ -426,7 +426,7 @@ Das Gesamtergebnis des Turnier kannst Du vom Startbildschirm anzeigen lassen. Kl
 Die empfohlene Reihenfolge der Schritte zur Verwaltung eines Turniers ist:
 
 <ol>
-<li>Konfiguriere die Einstellungen.</li>
+<li>Konfiguriere die <a href="#settings">Einstellungen</a>.</li>
 <ul>
 <li>Konfiguriere die benutzerdefinierten Bogenarten und Altersgruppen, oder verwende die vordefinierten Werte. Es wird empfohlen, diesen Schritt vor der Konfiguration der Regeln für die Gruppeneinteilung und vor dem Erstellen der Ergebnis Kategorien durchzuführen.</li>
 <li>Konfiguriere die Regeln für die automatische Gruppeneinteilung. 1)</li>
@@ -439,7 +439,7 @@ Die empfohlene Reihenfolge der Schritte zur Verwaltung eines Turniers ist:
 <li>Konfiguriere die Turniereinstellungen (Turniername, Beschreibung, Start Datum).</li>
 <li>Definiere Turniertage und die Wettbewerbe an jedem Tag.</li>
 </ul>
-<li>Bearbeite die Turnier Anmeldungen.</li>
+<li>Bearbeite die Turnier <a href="#registrations">Anmeldungen</a>.</li>
 <li>Definiere Mannschaften.</li>
 </ol>
 
@@ -449,8 +449,8 @@ Die folgenden Schritte müssen für jeden Wettbewerb durchgeführt werden:
 <li>Wähle die am Wettbewerb teilnehmenden Bogenschützen.</li>
 <li>Erstelle die Gruppeneinteilung.</li>
 <li>Gib die erzielten Punkte ein.</li>
-<li>Stelle sicher, dass die Ergebnis Kategorien und die Tie-Break Kriterien korrekt sind.</li>
-<li>Zeige das Ergebnis an.</li>
+<li>Stelle sicher, dass die <a href="#result_categories">Ergebnis Kategorien</a> und die <a href="#tiebreak">Tie-Break Kriterien</a> korrekt sind.</li>
+<li>Zeige das <a href="#result">Ergebnis</a> an.</li>
 </ol>
 
 Bei einem mehrtägigen Turnier mit mehreren Wettbewerben kannst Du auch ein Gesamtergebnis anzeigen.
