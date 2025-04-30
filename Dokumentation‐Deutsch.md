@@ -428,10 +428,10 @@ Die empfohlene Reihenfolge der Schritte zur Verwaltung eines Turniers ist:
 <ol>
 <li>Konfiguriere die <a href="#settings">Einstellungen</a>.</li>
 <ul>
-<li>Konfiguriere die benutzerdefinierten Bogenarten und Altersgruppen, oder verwende die vordefinierten Werte. Es wird empfohlen, diesen Schritt vor der Konfiguration der Regeln für die Gruppeneinteilung und vor dem Erstellen der Ergebnis Kategorien durchzuführen.</li>
-<li>Konfiguriere die Regeln für die automatische Gruppeneinteilung. 1)</li>
-<li>Konfiguriere die Ergebniskategorien. 1)</li>
-<li>Konfiguriere die Tie-Break Kriterien die angewendet werden, wenn Bogenschützen die gleiche Anzahl an Punkten erzielt haben.</li>
+<li>Konfiguriere die benutzerdefinierten <a href="#bowstyles">Bogenarten</a> und <a href="#agegroups">Altersklassen</a>, oder verwende die vordefinierten Werte. Es wird empfohlen, diesen Schritt vor der Konfiguration der Regeln für die Gruppeneinteilung und vor dem Erstellen der Ergebnis Kategorien durchzuführen.</li>
+<li>Konfiguriere die Regeln für die <a href="#grouping_rules">automatische Gruppeneinteilung</a>. 1)</li>
+<li>Konfiguriere die <a href="#result_categories">Ergebnis Kategorien</a>. 1)</li>
+<li>Konfiguriere die <a href="#tiebreak">Tie-Break Kriterien</a> die angewendet werden, wenn Bogenschützen die gleiche Anzahl an Punkten erzielt haben.</li>
 <li>Trage den 'Veranstalter' ein. Der eingetragene Veranstalter wird in Ergebnissen, Ausdrucken und exportierten PDF-Dokumenten angezeigt.</li>
 </ul>
 <li>Erstelle ein neues Turnier.</li>
