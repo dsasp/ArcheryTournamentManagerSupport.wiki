@@ -478,7 +478,7 @@ Hinweis: Wenn Du vorhast Anmeldungen aus einer csv-Datei zu importieren, musst D
 der csv-Datei ist egal. Die App wandelt die Werte automatisch in Grossbuchstaben um.
 
 
-### Altersklassen
+<h3 id="agegroups">Altersklassen</h3>
 
 Die in einem Turnier verwendeten Altersklassen. Bogenschützen werden genau einer Altersklasse zugeordnet.
 
