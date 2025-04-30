@@ -278,7 +278,7 @@ Archers taking part in a competition are organized into groups. The archers in a
 
 Each group has a number, i.e. the groups are called 'Group 1', Group 2, etc.
 
-The grouping can be done manually or you can do an automatic, rule-based grouping. You can also use a combination of both methods. Please note that you must perform the automatic group assignment before you create groups manually. The automatic group assignment is only available as long as no groups exist.
+The grouping can be done manually or you can do an automatic,  <a href="#grouping_rules">rule-based grouping</a>. You can also use a combination of both methods. Please note that you must perform the automatic group assignment before you create groups manually. The automatic group assignment is only available as long as no groups exist.
 
 You can move archers between groups by 'drag & drop'. The list on the right side of the groups screen (heading 'In no group') shows all archers that are not in any group. Use 'Drag & Drop' to move archers from the list to a group.
 
