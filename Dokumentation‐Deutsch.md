@@ -13,7 +13,7 @@ Eine Anwendung zur Verwaltung von Bogensport Turnieren
  <a href="#result_categories">Ergebniskategorien</a> definierst.</li>
 <li>Team-Unterstützung. Definiere Mannschaften und zeige die Mannschaftsergebnisse an.</li>
 <li><a href="#tiebreak">Tie-Break Unterstützung</a>. Konfiguriere Regeln für den Fall, dass Bogenschützen die gleiche Anzahl von Punkten erzielt haben.</li>
-<li>Ergebnisse sind für jeden Wettbewerb und als Gesamtergebnis des Turniers verfügbar.</li>
+<li><a href="#result">Ergebnisse</a> sind für jeden Wettbewerb und als Gesamtergebnis des Turniers verfügbar.</li>
 <li>Drucken und PDF-Export von Anmeldungen, Bogenschützengruppen und Ergebnissen.</li>
 <li><a href="#archiv">Archiviere Turniere</a> mit den zugehörigen Einstellungen und stelle diese bei Bedarf aus dem Archiv wieder her.</li>
 <li>Die App läuft auf MacOS-Geräten ab MacOS 13.5.</li>
@@ -393,8 +393,7 @@ Du kannst nur nach Vornamen oder nur nach Nachnamen suchen, oder Du kannst nach 
 
 Wenn Du die Gruppennummer des Bogenschützen kennst kannst Du direkt zur Gruppe gehen, die Gruppe öffnen und die erzielten Punkte eingeben.
 
-
-#### Ergebnis
+<h4 id="result">Ergebnis</h4>
 
 Es gibt ein Ergebnis für jeden Wettbewerb und ein Gesamtergebnis, wenn das Turnier mehrere Wettbewerbe umfasst. Die Platzierung im Gesamtergebnis ergibt sich aus der Summe der erzielten Punkte. Die Tie-Break Kriterien werden entsprechend angewendet falls erforderlich.
 
