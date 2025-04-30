@@ -59,7 +59,7 @@ Während des Anmeldevorgangs werden Name, Geschlecht, Altersklasse, die verwende
 Du kannst Bogenschützen einzeln anmelden oder Anmeldungen aus einer csv-Datei (Datei mit durch Komma getrennten Werten) importieren. Du kannst auch eine Kombination aus beide Verfahren verwenden.
 
 Die zu importierende csv-Datei muss ein festgelegtes Format haben. Details zum Format findest im Abschnitt
-'<a href="#import">Importieren von Anmeldungen</a>'.
+<a href="#import">Importieren von Anmeldungen</a>.
 
 Du kannst Bogenschützen jederzeit wieder vom Turnier abmelden. Abmelden entfernt die Bogenschützen aus allen Wettbewerben, Mannschaften und Ergebnissen des aktiven Turniers.
 
