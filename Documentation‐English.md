@@ -15,7 +15,7 @@ or manage a multi-day tournament with multiple competitions on each day.</li>
 <li>Configure tournament scoring. Use <a href="#result_categories">result categories</a> to define which archers are scored together. 
 The rules for this can be easily defined in the app.</li>
 <li>Team support. Define teams and display the team results.</li>
-<li>Tie-break support. Configure rules to apply when archers have the same number of points scored.</li>
+<li><a href="#tiebreak">Tie-break support</a>. Configure rules to apply when archers have the same number of points scored.</li>
 <li>Results are available for each competition and as an overall result of the tournament.</li>
 <li>Print and PDF export of registrations, archer groups and results.</li>
 <li>Archive tournaments and their settings and restore them from the archive.</li>
