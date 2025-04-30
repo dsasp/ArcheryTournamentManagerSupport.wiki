@@ -41,7 +41,7 @@ Check if it does what you need, then click 'Buy Pro Version' on the start screen
 
 <h2 id="tournament">Tournament</h2>
 
-A tournament consists of one or more tournament days. Each tournament day can comprise one or more <a href="#competitions</a>.
+A tournament consists of one or more tournament days. Each tournament day can comprise one or more <a href="#competitions>competitions</a>.
 A tournament also contains <a href="#registrations">registrations</a>, i.e. the archers who have registered for the tournament. 
 
 There is one <b>'active tournament'</b> at a time. The active tournament is the tournament you are working with. 
