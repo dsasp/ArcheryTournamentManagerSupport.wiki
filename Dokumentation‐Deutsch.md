@@ -368,7 +368,7 @@ Die Wertung eines Bogenschützen besteht aus drei Komponenten.
 <li>Tie-Break Kriterium 2</li>
 </ul>
 
-Die Tie-Break Kriterien werden für die Platzierung verwendet, wenn zwei oder mehr Bogenschützen die gleiche Anzahl an Punkten erzielt haben. Du kannst die Tie-Break Kriterien in den Einstellungen konfigurieren.
+Die <a href="#tiebreak">Tie-Break Kriterien</a> werden für die Platzierung verwendet, wenn zwei oder mehr Bogenschützen die gleiche Anzahl an Punkten erzielt haben. Du kannst die Tie-Break Kriterien in den <a href="#settings">Einstellungen</a> konfigurieren.
 
 Nach dem Schießen sammelst Du die Wertungsblätter ein und gibst die erzielten Punkte und die Werte der Tie-Break Kriterien auf dem Wertungsbildschirm ein.
 
