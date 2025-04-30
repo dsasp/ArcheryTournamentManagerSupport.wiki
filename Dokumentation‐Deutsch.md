@@ -490,9 +490,9 @@ berücksichtigt.
 Hinweis: Wenn Du Anmeldungen aus einer CSV-Datei importieren möchtest, musst Du sicherstellen, dass die Werte für die Altersklassen in der csv-Datei in den Einstellungen definiert werden bevor Du den Import startest. Achte dabei auf 
 Gross- und Kleinschreibung. Die in den Einstellungen definierte Altersklasse muss genau dem Wert in der Datei entsprechen.
 
-<h3 id="result_categories">Ergebniskategorien</h3>
+<h3 id="result_categories">Ergebnis Kategorien</h3>
 
-Ergebniskategorien legen fest, wie die Auswertung erfolgt. Die Kategorien bestimmen, welche Bogenschützen zusammen gewertet werden. Dies gilt sowohl für die Wettkampfergebnisse als auch für das Gesamtergebnis des Turniers.
+Ergebnis Kategorien legen fest, wie die Auswertung erfolgt. Die Kategorien bestimmen, welche Bogenschützen zusammen gewertet werden. Dies gilt sowohl für die Wettkampfergebnisse als auch für das Gesamtergebnis des Turniers.
 
 Die App verfügt über eine vordefinierte Ergebnis Kategorie mit dem Namen „Alle zusammen“. Diese Kategorie fasst alle Bogenschützen zusammen. Alle Bogenschützen, unabhängig von Geschlecht, Alter oder Bogenart, werden zusammen gewertet.
 Dies ist wahrscheinlich nicht was Du benötigst, aber Du kannst in der App ganz einfach eigene Kategorien definieren. 
