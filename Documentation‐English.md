@@ -192,7 +192,7 @@ The input values for gender in the csv file are converted to either “male”, 
 <p>
 Note 1):
 
-A red X for “Age group” and “Bow” means that the value in the file has not yet been configured in the settings. You must configure all values in the csv file for the age group and bow style in the settings before importing, or adjust the values in the file. Otherwise, the red X marks an invalid value.
+A red X for “Age group” and “Bow” means that the value in the file has not yet been configured in the settings. You must configure all values in the csv file for the age group and bow style in the <a href="#settings">App settings</a> before importing, or adjust the values in the file. Otherwise, the red X marks an invalid value.
 </p>
 
 
@@ -471,8 +471,7 @@ after rules/categories have been defined.
 </p>
 
 
-
-## App settings
+<h2 id="settings">App settings</h2>
 
 App settings are critical. They allow you to control key features of the app. 
 Take the time to read the information below. You need to understand how app settings work
