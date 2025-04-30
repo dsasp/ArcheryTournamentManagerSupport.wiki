@@ -429,16 +429,16 @@ The recommended sequence of steps to manage a tournament are:
 <ol>
 <li>Configure <a href="#settings">app settings</a>.</li>
   <ul>
-  <li>Configure custom bow styles and age groups, or use the built-in settings. It is recommended to perform this step before configuring grouping and evaluation rules.</li>
+  <li>Configure custom <a href="#bowstyles">bow styles</a> and <a href="#agegroups">age groups</a>, or use the built-in settings. It is recommended to perform this step before configuring grouping and evaluation rules.</li>
   <li>Configure rule(s) for automated group assignment. 1)</li>
-  <li>Configure result categories. 1)</li>
-  <li>Configure tie-break rules being applied when archers have same number of points scored.</li>
+  <li>Configure <a href="#result_categories">result categories</a>. 1)</li>
+  <li>Configure <a href="#tiebreak">tie-break rules</a> being applied when archers have same number of points scored.</li>
   <li>Set 'organized by'. Setting is show in results, printouts and exported PDF documents.
   </ul>
 <li>Create a new tournament.</li>
 <li>Configure tournament settings.</li>
 <li>Define tournament days and competitions on each day.</li>
-<li>Manage registrations.</li>
+<li>Manage <a href="#registrations">registrations</a>.</li>
 <li>Define teams.</li>
 </ol>
 
@@ -448,10 +448,10 @@ The following steps need to be done for each competition:
 
 <ol>
 <li>Define the archers participating in the competition.</li>
-<li>Assign archers to groups.</li>
-<li>Enter scores.</li>
-<li>Ensure result categories and tie-break rules are correct.</li>
-<li>Display the result.</li>
+<li>Assign archers to <a href="#groups">groups</a>.</li>
+<li>Enter <a href="#scores">scores</a>.</li>
+<li>Ensure result categories and <a href="#tiebreak">tie-break rules</a> are correct.</li>
+<li>Display the <a href="#result">result</a>.</li>
 </ol>
 
 <p>
