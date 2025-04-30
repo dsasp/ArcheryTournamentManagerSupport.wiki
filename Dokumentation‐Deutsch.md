@@ -10,7 +10,7 @@ Eine Anwendung zur Verwaltung von Bogensport Turnieren
 <li>Konfiguriere <a href="#bowstyles">Bogenarten</a> und <a href="#agegroups">Altersklassen</a> für das Turnier, oder verwende vordefinierte Werte.</li>
 <li>Gruppenverwaltung. Teile Bogenschützen manuell in <a href="#groups">Gruppen</a> ein oder verwende die <a href="#grouping_rules">automatische, regelbasierte Gruppeneinteilung</a>. Die Regeln für die Gruppeneinteilung können in der App definiert werden.</li>
 <li>Konfiguriere die Turnierauswertung. Du legst fest welche Bogenschützen gemeinsam gewertet werden indem Du
- <a href="#result_categories">Ergebniskategorien</a> definierst.</li>
+ <a href="#result_categories">Ergebnis Kategorien</a> definierst.</li>
 <li>Team-Unterstützung. Definiere Mannschaften und zeige die Mannschaftsergebnisse an.</li>
 <li><a href="#tiebreak">Tie-Break Unterstützung</a>. Konfiguriere Regeln für den Fall, dass Bogenschützen die gleiche Anzahl von Punkten erzielt haben.</li>
 <li><a href="#result">Ergebnisse</a> sind für jeden Wettbewerb und als Gesamtergebnis des Turniers verfügbar.</li>
