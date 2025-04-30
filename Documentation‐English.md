@@ -430,7 +430,7 @@ The overall result is available from the start screen.
 The recommended sequence of steps to manage a tournament are:
 
 <ol>
-<li>Configure app settings.</li>
+<li>Configure <a href="#settings">app settings</a>.</li>
   <ul>
   <li>Configure custom bow styles and age groups, or use the built-in settings. It is recommended to perform this step before configuring grouping and evaluation rules.</li>
   <li>Configure rule(s) for automated group assignment. 1)</li>
