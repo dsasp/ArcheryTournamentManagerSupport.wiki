@@ -90,8 +90,7 @@ You can use the search function to search for specific archers. Enter a search t
 
 You can display archers sorted by properties. To do this, click on the symbol for sorting (arrow up,arrow down) and select the type of sorting.
 
-
-#### Importing registrations
+<h4 id="import">Importing registrations</h4>
 
 You can import registrations from a csv file. The import function is available on the registration screen. Click on the import icon to open the import screen.
 
@@ -270,8 +269,7 @@ As part of your tournament, you have a competition in which only seniors (both, 
 </ul>
 The above steps can be repeated several times if necessary. This allows you to find archers with certain characteristics, and add them as participants to the competition. 
 
-
-#### Archer groups
+<h4 id="groups">Archer Groups</h4>
 
 Archers taking part in a competition are organized into groups. The archers in a group shoot together. All archers in the competition must be assigned to a group. Only archers who are in a group can be scored and will be part of the result.
 
@@ -350,7 +348,7 @@ You decided you don't want groups to start the round at stations 13, 14 and 15.
 <li>Click 'Done' to save your selection.</li> 
 </ul>
 
-#### Archer scores
+<h4 id="scores">Archer Scores</h4>
 
 An archer score consists of three components.
 
