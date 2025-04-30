@@ -494,13 +494,14 @@ Gross- und Kleinschreibung. Die in den Einstellungen definierte Altersklasse mus
 
 Ergebniskategorien legen fest, wie die Auswertung erfolgt. Die Kategorien bestimmen, welche Bogenschützen zusammen gewertet werden. Dies gilt sowohl für die Wettkampfergebnisse als auch für das Gesamtergebnis des Turniers.
 
-Die App verfügt über eine vordefinieret Ergebniskategorie mit dem Namen „Alle zusammen“. Diese Kategorie fasst alle Bogenschützen zusammen, d.h. alle Bogenschützen, unabhängig von Geschlecht, Alter oder Bogenart, werden zusammen gewertet. Dies ist wahrscheinlich nicht was Du benötigst, aber Du kannst in der App ganz einfach eigene Kategorien definieren. 
+Die App verfügt über eine vordefinierte Ergebnis Kategorie mit dem Namen „Alle zusammen“. Diese Kategorie fasst alle Bogenschützen zusammen. Alle Bogenschützen, unabhängig von Geschlecht, Alter oder Bogenart, werden zusammen gewertet.
+Dies ist wahrscheinlich nicht was Du benötigst, aber Du kannst in der App ganz einfach eigene Kategorien definieren. 
 
-Wichtig: Bogenschützen werden nur dann im Ergebnis angezeigt, wenn es eine Kategorie gibt, die der App mitteilt, dass der Bogenschütze in das Ergebnis aufgenommen werden soll. Stelle sicher, dass Du Ergebniskategorien für alle Kombinationen von Geschlecht, Altersklasse und Bogenart definiert hast.
+Wichtig: Bogenschützen werden nur dann im Ergebnis angezeigt, wenn es eine Kategorie gibt, die der App mitteilt, dass der Bogenschütze in das Ergebnis aufgenommen werden soll. Stelle sicher, dass Du Ergebnis Kategorien für alle Kombinationen von Geschlecht, Altersklasse und Bogenart definiert hast.
 
-#### Erstellen von Ergebniskategorien
+#### Erstellen von Ergebnis Kategorien
 
-Eine Ergebniskategorie hat die folgenden Eigenschaften
+Eine Ergebnis Kategorie hat die folgenden Eigenschaften
 
 <ul>
 <li>Name. Der Kategorie Name ist erforderlich. Lege einen sinnvollen Namen fest um die Kategorie später wiederzuerkennen. Der Name der Kategorie taucht als Überschrift im Ergebnis auf.</li>
@@ -511,18 +512,18 @@ Eine Ergebniskategorie hat die folgenden Eigenschaften
 
 Deine Auswahl für Geschlecht, Alter und Bogenart bestimmt, welche Bogenschützen zusammen gewertet werden.
 
-Hinweis: Die Ergebniskategorien entsprechen oft den Regel für die automatische Gruppeneinteilung (siehe unten), d.h. Du hast eine Reihe von Ergebniskategorien und eine Reihe von Regel für die Gruppeneinteilung mit ähnliche Kriterien für Geschlecht, Altersklasse und Bogenart. Wenn Du passende Kategorien und Regeln verwendest, werden Bogenschützen, die zusammen schießen, auch später in dieselbe Ergebniskategorie eingeordnet.
+Hinweis: Die Ergebnis Kategorien entsprechen oft den Regel für die automatische Gruppeneinteilung (siehe unten), d.h. Du hast eine Reihe von Ergebnis Kategorien und eine Reihe von Regel für die Gruppeneinteilung mit ähnliche Kriterien für Geschlecht, Altersklasse und Bogenart. Wenn Du passende Kategorien und Regeln verwendest, werden Bogenschützen, die zusammen schießen, auch später in derselben Kategorie gewertet.
 
-#### Reihenfolge der Ergebniskategorien
+#### Reihenfolge der Ergebnis Kategorien
 
-Sobald Du Deine Ergebniskategorien definiert hast, solltest Du sie passend anordnen. Die Reihenfolge bestimmt, wo die entsprechende Kategorie in einem Ergebnis erscheint. Die Kategorie, die oben steht, ist die erste Kategorie im Ergebnis.
+Sobald Du Deine Kategorien definiert hast, solltest Du sie passend anordnen. Die Reihenfolge bestimmt, wo die entsprechende Kategorie im Ergebnis erscheint. Die Kategorie, die oben steht, ist die erste Kategorie im Ergebnis.
 
 Du kannst die Kategorien, die Du in ein Ergebnis aufnehmen möchten, auf dem Ergebnisbildschirm auswählen. Am oberen Rand des Ergebnisbildschirms findest Du „Ergebnis Kategorien“. Klicke darauf und markieren die Kategorien, die Du in das Ergebnis aufnehmen möchtest.
 
-#### Beispiel für eine Ergebniskategorie
+#### Beispiel für eine Ergebnis Kategorie
 
-In diesem Beispiel wird davon ausgegangen, dass die Altersgruppen „Erwachsene“, „Senioren“ und die Bogenart „BHR“ existieren.
-Nehmen wir an, Du möchtest alle männlichen Bogenschützen in den Altersklassen „Erwachsene“ und „Senioren“ mit dem Bogentyp „BHR“ zusammen bewerten.
+In diesem Beispiel wird davon ausgegangen, dass die Altersklassen „Erwachsene“, „Senioren“ und die Bogenart „BHR“ existieren.
+Nehmen wir an, Du möchtest alle männlichen Bogenschützen in den Altersklassen „Erwachsene“ und „Senioren“ mit dem Bogentyp „BHR“ zusammen werten.
 
 <ul>
 <li>Rufen den Einstellungsbildschirm auf.</li>
