@@ -9,12 +9,12 @@ An application to manage archery tournaments.
 or manage a multi-day tournament with multiple competitions on each day.</li>
 <li>Define tournament days and competitions taking place on each day.</li>
 <li>Manage tournament <a href="#registrations">registrations</a>. Enter registrations individually and import registrations from a CSV file.</li>
-<li>Configure <a href="#settings">bow styles and age groups</a> for the tournament, or use the built-in options.</li>
-<li>Group management. Manually assign registered archers to groups or use the automatic, rule-based assignment of archers to groups. The <a href="#grouping_rules">rule(s) for automatic group assignment</a> can be easily defined in the app.</li>
+<li>Configure <a href="#bowstyles">bow styles</a> and <a href="#agegroups">age groups</a> for the tournament, or use the built-in options.</li>
+<li>Group management. Manually assign registered archers to <a href="#groups">groups</a> or use the automatic, rule-based assignment of archers to groups. The <a href="#grouping_rules">rule(s) for automatic group assignment</a> can be easily defined in the app.</li>
 <li>Configure tournament scoring. Use <a href="#result_categories">result categories</a> to define which archers are scored together. The categories can be easily defined in the app.</li>
 <li>Team support. Define teams and display the team results.</li>
 <li><a href="#tiebreak">Tie-break support</a>. Configure rules to apply when archers have the same number of points scored.</li>
-<li>Results are available for each competition and as an overall result of the tournament.</li>
+<li><a href="#result">Results</a> are available for each competition and as an overall result of the tournament.</li>
 <li>Print and PDF export of registrations, archer groups and results.</li>
 <li>Archive tournaments and their settings and restore them from the archive.</li>
 <li>App runs on MacOS devices.</li>
@@ -386,8 +386,7 @@ You can also search for start numbers.
 
 If you know the archer's group number you can go straight to the group, open the group and enter points scored.
 
-
-#### Result
+<h4 id="result">Result</h4>
 
 There is a result for each competition and there is an overall result if the tournament comprises more than
 one competition. Ranking in the overall result is done based on the sum of the points scored for each archer.
@@ -479,7 +478,7 @@ Manage app settings from the start screen. Click on 'Settings'.
 
 Note: access to app setting is also available from various other screens via the gearwheel icon.
 
-### Bow styles
+<h3 id="bowstyles">Bow styles</h3>
 
 The bow types/styles used in a tournament.
 
@@ -497,7 +496,7 @@ The spelling in the csv file does not matter. The app automatically converts the
 </p>
 
 
-<h3 id="age_groups">Age groups</h3>
+<h3 id="agegroups">Age groups</h3>
 
 The age groups used in a tournament. 
 
