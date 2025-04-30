@@ -279,7 +279,7 @@ Du hast, im Rahmen Deines Turniers, einen Wettbewerb an dem nur Senioren/Seniori
 Der obige Vorgang kann ggfs. mehrfach wiederholt werden. Damit lassen sich gezielt Bogenschützen mit bestimmten
 Eigenschaften in den Anmeldungen finden, und zum Wettbewerb hinzufügen.
 
-#### Gruppen 
+<h4 id="groups">Gruppen</h4>
 
 Bogenschützen, die an einem Wettbewerb teilnehmen, werden in Gruppen organisiert. Die Bogenschützen in einer Gruppe schiessen zusammen. Alle Bogenschützen, die an dem Wettbewerb teilnehmen, müssen einer Gruppe zugeordnet werden. Nur Bogenschützen, die in einer Gruppe sind, können gewertet werden und gehen in das Ergebnis ein.
 
