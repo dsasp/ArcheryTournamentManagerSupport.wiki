@@ -11,8 +11,8 @@ or manage a multi-day tournament with multiple competitions on each day.</li>
 <li>Manage tournament registrations. Enter registrations individually and import registrations from a CSV file.</li>
 <li>Configure bow styles and age groups for the tournament, or use the built-in options.</li>
 <li>Group management. Manually assign registered archers to groups or use the automatic, 
- <a href="#grouping_rules">rule-based</a>assignment of archers to groups. The rule(s) for automatic group assignment can be easily defined in the app.</li>
-<li>Configure tournament scoring. You define which archers are scored together. 
+ <a href="#grouping_rules">rule-based</a> assignment of archers to groups. The rule(s) for automatic group assignment can be easily defined in the app.</li>
+<li>Configure tournament scoring. Use <a href="#result_categories">result categories</a> to define which archers are scored together. 
 The rules for this can be easily defined in the app.</li>
 <li>Team support. Define teams and display the team results.</li>
 <li>Tie-break support. Configure rules to apply when archers have the same number of points scored.</li>
