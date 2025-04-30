@@ -84,8 +84,8 @@ Klicke dazu auf das Symbol für Sortierung (Pfeil nach oben, Pfeil nach unten), 
 Anmeldungen werden vom Startbildschirm aus verwaltet. Klicke auf der linken Seite auf 'Anmeldungen'.
 
 
+<h4 id="import">Importieren von Anmeldungen</h4>
 
-#### Importieren von Anmeldungen
 
 Du kannst Anmeldungen aus einer csv-Datei importieren. Die Import-Funktion ist auf dem Anmeldungen-Bildschirm verfügbar. Klicke auf das Import-Symbol um den Import-Bildschirm zu öffnen.
 
