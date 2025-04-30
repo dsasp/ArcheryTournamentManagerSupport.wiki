@@ -15,7 +15,7 @@ Eine Anwendung zur Verwaltung von Bogensport Turnieren
 <li><a href="#tiebreak">Tie-Break Unterstützung</a>. Konfiguriere Regeln für den Fall, dass Bogenschützen die gleiche Anzahl von Punkten erzielt haben.</li>
 <li>Ergebnisse sind für jeden Wettbewerb und als Gesamtergebnis des Turniers verfügbar.</li>
 <li>Drucken und PDF-Export von Anmeldungen, Bogenschützengruppen und Ergebnissen.</li>
-<li>Archiviere Turniere mit den zugehörigen Einstellungen und stelle diese bei Bedarf aus dem Archiv wieder her.</li>
+<li><a href="#archiv">Archivieren Turniere</a> mit den zugehörigen Einstellungen und stelle diese bei Bedarf aus dem Archiv wieder her.</li>
 <li>Die App läuft auf MacOS-Geräten ab MacOS 13.5.</li>
 </ul>
 
