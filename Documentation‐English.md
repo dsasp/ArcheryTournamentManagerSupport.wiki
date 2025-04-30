@@ -41,8 +41,7 @@ The free version has the the following limitations:
 You can buy the Pro version via 'in-app purchase'. Download and install the app from the App Store.
 Check if it does what you need, then click 'Buy Pro Version' on the start screen.
 
-
-## Tournament
+<h2 id="tournament">Tournament</h2>
 
 A tournament consists of one or more tournament days. Each tournament day can comprise one or more competitions.
 A tournament also contains registrations, i.e. the archers who have registered for the tournament. 
@@ -425,7 +424,8 @@ in case you want to check or update result categories.</li>
 
 The overall result is available from the start screen.
 
-## Steps to manage a tournament 
+
+<h2 id="steps">Steps to manage a tournament </h2>
 
 The recommended sequence of steps to manage a tournament are:
 
@@ -516,7 +516,8 @@ Please note that values are case-sensitive.
 The age group defined in the settings must correspond exactly to the value in the file.
 </p>
 
-### Result categories
+
+<h3 id="result_categories">Result categories</h3>
 
 Result categories define how scoring is done, i.e. the categories determine which archers are scored together. 
 This applies to competition results and to the overall tournament result. 
@@ -591,8 +592,7 @@ and bow style.
 Note: the app will show information at the bottom of the result screen if there are archers who have been registered
 for the competition but are not included in the result.
 
-
-### Grouping rules
+<h3 id="grouping_rules">Grouping rules</h3>
 
 Grouping rules determine how archers will be assigned to groups when using the automated group assignment
 feature of the app.
@@ -711,8 +711,7 @@ Select the competition you want to use, then start automated group assignment.
 Archers who comply with the rule are divided into groups in descending order according to their previous score, i.e. archers with the highest score are placed in the first group. The last group contains the archers with the lowest score. Within a group, the first archer has the highest score.
 </p>
 
-
-### Tie-breaking
+<h3 id="tiebreak">Tie-breaking</h3>
 
 There might be scenarios where multiple archers do have the same number of points scored.
 The app supports two criteria (tie-breakers) to define how to deal with such scenarios.
