@@ -227,7 +227,7 @@ Verwalte Wettbewerbe vom Startbildschirm aus.
 <li>Um Teilnehmer, Bogenschützen-Gruppen und erzielte Punkte zu verwalten und das Ergebnis eines Wettkampfes anzuzeigen, klicke links auf „Wettbewerbname“.</li>
 </ul>
 
-#### Teilnehmer festlegen
+<h4 id="participants">Teilnehmer festlegen</h4>
 
 Du musst die Teilnehmer eines Wettbewerbs festlegen. 
 Die Teilnehmer werden aus den vorhandenen Turnier Anmeldungen ausgewählt.
