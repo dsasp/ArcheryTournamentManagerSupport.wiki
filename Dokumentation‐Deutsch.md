@@ -35,6 +35,46 @@ Die kostenlose Version hat die folgenden Einschränkungen:
 
 Du kannst die Pro-Version über einen In-App-Kauf in der kostenlosen Version kaufen. Lade die App aus dem App Store herunter und installiere sie. Prüfe ob die App Deine Anforderungen erfüllt. Klicke für den Kauf auf dem Startbildschirm auf „Pro-Version kaufen“.
 
+
+<h2 id="steps">Schritte zur Verwaltung eines Turniers</h2>
+
+Die empfohlene Reihenfolge der Schritte zur Verwaltung eines Turniers ist:
+
+<ol>
+<li>Konfiguriere die <a href="#settings">Einstellungen</a>.</li>
+<ul>
+<li>Konfiguriere die benutzerdefinierten <a href="#bowstyles">Bogenarten</a> und <a href="#agegroups">Altersklassen</a>, oder verwende die vordefinierten Werte. Es wird empfohlen, diesen Schritt vor der Konfiguration der Regeln für die Gruppeneinteilung und vor dem Erstellen der Ergebnis Kategorien durchzuführen.</li>
+<li>Konfiguriere die Regeln für die <a href="#grouping_rules">automatische Gruppeneinteilung</a>. 1)</li>
+<li>Konfiguriere die <a href="#result_categories">Ergebnis Kategorien</a>. 1)</li>
+<li>Konfiguriere die <a href="#tiebreak">Tie-Break Kriterien</a> die angewendet werden, wenn Bogenschützen die gleiche Anzahl an Punkten erzielt haben.</li>
+<li>Trage den 'Veranstalter' ein. Der eingetragene Veranstalter wird in Ergebnissen, Ausdrucken und exportierten PDF-Dokumenten angezeigt.</li>
+</ul>
+<li>Erstelle ein neues Turnier.</li>
+<ul>
+<li>Konfiguriere die Turniereinstellungen (Turniername, Beschreibung, Start Datum).</li>
+<li>Definiere Turniertage und die Wettbewerbe an jedem Tag.</li>
+</ul>
+<li>Bearbeite die Turnier <a href="#registrations">Anmeldungen</a>.</li>
+<li>Definiere Mannschaften.</li>
+</ol>
+
+Die folgenden Schritte müssen für jeden Wettbewerb durchgeführt werden:
+
+<ol>
+<li>Wähle die am Wettbewerb <a href="#participants">teilnehmende Bogenschützen</a>.</li>
+<li>Erstelle die <a href="#groups">Gruppeneinteilung</a>.</li>
+<li>Gib die erzielten Punkte ein.</li>
+<li>Stelle sicher, dass die <a href="#result_categories">Ergebnis Kategorien</a> und die <a href="#tiebreak">Tie-Break Kriterien</a> korrekt sind.</li>
+<li>Zeige das <a href="#result">Ergebnis</a> an.</li>
+</ol>
+
+Bei einem mehrtägigen Turnier mit mehreren Wettbewerben kannst Du auch ein Gesamtergebnis anzeigen.
+
+Anmerkung 1): Stelle sicher, dass die Regeln für die Gruppeneinteilung und die Ergebniskategorien aktualisiert werden, wenn neue Altersgruppen oder neue Bogenarten hinzugefügt werden, nachdem die Regeln/Kategorien definiert wurden.
+
+
+
+
 <h2 id="tournament">Turnier</h2>
 
 Ein Turnier besteht aus einem oder mehreren Turniertagen. An jedem Turniertag kann es einen oder mehrere Wettbewerbe geben. Zu einem Turnier gehören auch Anmeldungen, d.h. die Bogenschützen die sich für das Turnier angemeldet haben.
@@ -426,41 +466,6 @@ Auf dem Ergebnisbildschirm kannst Du
 Das Gesamtergebnis des Turnier kannst Du vom Startbildschirm anzeigen lassen. Klicke dort auf 'Gesamtergebnis'.
 
 
-<h2 id="steps">Schritte zur Verwaltung eines Turniers</h2>
-
-Die empfohlene Reihenfolge der Schritte zur Verwaltung eines Turniers ist:
-
-<ol>
-<li>Konfiguriere die <a href="#settings">Einstellungen</a>.</li>
-<ul>
-<li>Konfiguriere die benutzerdefinierten <a href="#bowstyles">Bogenarten</a> und <a href="#agegroups">Altersklassen</a>, oder verwende die vordefinierten Werte. Es wird empfohlen, diesen Schritt vor der Konfiguration der Regeln für die Gruppeneinteilung und vor dem Erstellen der Ergebnis Kategorien durchzuführen.</li>
-<li>Konfiguriere die Regeln für die <a href="#grouping_rules">automatische Gruppeneinteilung</a>. 1)</li>
-<li>Konfiguriere die <a href="#result_categories">Ergebnis Kategorien</a>. 1)</li>
-<li>Konfiguriere die <a href="#tiebreak">Tie-Break Kriterien</a> die angewendet werden, wenn Bogenschützen die gleiche Anzahl an Punkten erzielt haben.</li>
-<li>Trage den 'Veranstalter' ein. Der eingetragene Veranstalter wird in Ergebnissen, Ausdrucken und exportierten PDF-Dokumenten angezeigt.</li>
-</ul>
-<li>Erstelle ein neues Turnier.</li>
-<ul>
-<li>Konfiguriere die Turniereinstellungen (Turniername, Beschreibung, Start Datum).</li>
-<li>Definiere Turniertage und die Wettbewerbe an jedem Tag.</li>
-</ul>
-<li>Bearbeite die Turnier <a href="#registrations">Anmeldungen</a>.</li>
-<li>Definiere Mannschaften.</li>
-</ol>
-
-Die folgenden Schritte müssen für jeden Wettbewerb durchgeführt werden:
-
-<ol>
-<li>Wähle die am Wettbewerb <a href="#participants">teilnehmende Bogenschützen</a>.</li>
-<li>Erstelle die <a href="#groups">Gruppeneinteilung</a>.</li>
-<li>Gib die erzielten Punkte ein.</li>
-<li>Stelle sicher, dass die <a href="#result_categories">Ergebnis Kategorien</a> und die <a href="#tiebreak">Tie-Break Kriterien</a> korrekt sind.</li>
-<li>Zeige das <a href="#result">Ergebnis</a> an.</li>
-</ol>
-
-Bei einem mehrtägigen Turnier mit mehreren Wettbewerben kannst Du auch ein Gesamtergebnis anzeigen.
-
-Anmerkung 1): Stelle sicher, dass die Regeln für die Gruppeneinteilung und die Ergebniskategorien aktualisiert werden, wenn neue Altersgruppen oder neue Bogenarten hinzugefügt werden, nachdem die Regeln/Kategorien definiert wurden.
 
 <h2 id="settings">Einstellungen</h2>
 
