@@ -39,6 +39,55 @@ The free version has the the following limitations:
 You can buy the Pro version via 'in-app purchase'. Download and install the app from the App Store.
 Check if it does what you need, then click 'Buy Pro Version' on the start screen.
 
+<h2 id="steps">Steps to manage a tournament </h2>
+
+Recommendation: read through this documentation before carrying out the steps below.
+
+The recommended sequence of steps to manage a tournament are:
+
+<ol>
+<li>Configure <a href="#settings">app settings</a>.</li>
+  <ul>
+  <li>Configure custom <a href="#bowstyles">bow styles</a> and <a href="#agegroups">age groups</a>, or use the built-in settings. It is recommended to perform this step before configuring grouping and evaluation rules.</li>
+  <li>Configure rule(s) for automated group assignment. 1)</li>
+  <li>Configure <a href="#result_categories">result categories</a>. 1)</li>
+  <li>Configure <a href="#tiebreak">tie-break rules</a> being applied when archers have same number of points scored.</li>
+  <li>Set 'organized by'. Setting is show in results, printouts and exported PDF documents.
+  </ul>
+<li>Create a new tournament.</li>
+<li>Configure tournament settings.</li>
+<li>Define tournament days and competitions on each day.</li>
+<li>Manage <a href="#registrations">registrations</a>.</li>
+<li>Define teams.</li>
+</ol>
+
+<p>
+The following steps need to be done for each competition:
+</p>
+
+<ol>
+<li>Define the <a href="#participants">archers participating</a> in the competition.</li>
+<li>Assign archers to <a href="#groups">groups</a>.</li>
+<li>Enter <a href="#scores">scores</a>.</li>
+<li>Ensure result categories and <a href="#tiebreak">tie-break rules</a> are correct.</li>
+<li>Display the <a href="#result">result</a>.</li>
+</ol>
+
+<p>
+For a multi-day / multi-competition tournament you can also
+</p>
+
+<ul>
+<li>Display the overall result</li>
+</ul>
+
+<p>
+Note 1): Make sure you update grouping rules and result categories if new age groups or new bow styles are added
+after rules/categories have been defined.
+</p>
+
+
+
 <h2 id="tournament">Tournament</h2>
 
 A tournament consists of one or more tournament days. Each tournament day can comprise one or more
@@ -420,51 +469,6 @@ in case you want to check or update result categories.</li>
 
 The overall result is available from the start screen.
 
-
-<h2 id="steps">Steps to manage a tournament </h2>
-
-The recommended sequence of steps to manage a tournament are:
-
-<ol>
-<li>Configure <a href="#settings">app settings</a>.</li>
-  <ul>
-  <li>Configure custom <a href="#bowstyles">bow styles</a> and <a href="#agegroups">age groups</a>, or use the built-in settings. It is recommended to perform this step before configuring grouping and evaluation rules.</li>
-  <li>Configure rule(s) for automated group assignment. 1)</li>
-  <li>Configure <a href="#result_categories">result categories</a>. 1)</li>
-  <li>Configure <a href="#tiebreak">tie-break rules</a> being applied when archers have same number of points scored.</li>
-  <li>Set 'organized by'. Setting is show in results, printouts and exported PDF documents.
-  </ul>
-<li>Create a new tournament.</li>
-<li>Configure tournament settings.</li>
-<li>Define tournament days and competitions on each day.</li>
-<li>Manage <a href="#registrations">registrations</a>.</li>
-<li>Define teams.</li>
-</ol>
-
-<p>
-The following steps need to be done for each competition:
-</p>
-
-<ol>
-<li>Define the <a href="#participants">archers participating</a> in the competition.</li>
-<li>Assign archers to <a href="#groups">groups</a>.</li>
-<li>Enter <a href="#scores">scores</a>.</li>
-<li>Ensure result categories and <a href="#tiebreak">tie-break rules</a> are correct.</li>
-<li>Display the <a href="#result">result</a>.</li>
-</ol>
-
-<p>
-For a multi-day / multi-competition tournament you can also
-</p>
-
-<ul>
-<li>Display the overall result</li>
-</ul>
-
-<p>
-Note 1): Make sure you update grouping rules and result categories if new age groups or new bow styles are added
-after rules/categories have been defined.
-</p>
 
 
 <h2 id="settings">App settings</h2>
