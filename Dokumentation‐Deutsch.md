@@ -197,9 +197,14 @@ Ein rotes X bei Geschlecht bedeutet, dass der Wert in der Datei keiner der oben 
 
 ### Mannschaften
 
-Du kannst Mannschaften erstellen und Bogenschützen zu diesen Mannschaften hinzufügen. Die Wettkampfergebnisse enthalten dann auch die Mannschaftsergebnisse. Das Mannschaftsergebnis ist die Summe der Ergebnisse der Teammitglieder. Ein Bogenschütze kann immer nur in einer Mannschaft sein. Die Teammitglieder können jedes Alter oder Geschlecht haben und jeden Bogentyp verwenden.
+Du kannst Mannschaften erstellen und Bogenschützen zu diesen Mannschaften hinzufügen. Die Wettkampfergebnisse enthalten dann auch die Mannschaftsergebnisse ( siehe auch Anmerkung 1 ). Das Mannschaftsergebnis ist die Summe der Ergebnisse der Teammitglieder. Ein Bogenschütze kann immer nur in einer Mannschaft sein. Die Teammitglieder können jedes Alter oder Geschlecht haben und jeden Bogentyp verwenden.
 
 Gehe zum Startbildschirm und klicke auf der linken Seite auf „Mannschaften“ um Mannschaften zu verwalten.
+
+
+Anmerkung 1): Um Mannschaftsergebnisse im Ergebnis anzuzeigen musst du die Ergebnis Kategorie 'Mannschaften' 
+markieren. Du musst diese spezielle Ergebnis Kategorie nicht erstellen, sie ist automatisch vorhanden sobald Mannschaften vorhanden sind.
+
 
 ### Turniertage
 
