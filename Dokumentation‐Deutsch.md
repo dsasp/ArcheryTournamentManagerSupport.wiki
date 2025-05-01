@@ -650,13 +650,13 @@ Bogenschützen, die der Regel entsprechen, werden nach ihrer zuvor erzielten Pun
 
 Es kann vorkommen, dass mehrere Bogenschützen die gleiche Punktzahl erreichen. Die App unterstützt zwei Kriterien (Tie-Break Kriterien), um zu definieren, wie mit solchen Szenarien umgegangen werden soll.
 
-Ein Tie-Break Kriterium ist eine positive Zahl. Du kannst die Anzahl der Fehlschüsse, die Anzahl der Schüsse mit höchstmöglicher Punktzahl, oder etwas anderes verwenden. 
+Ein Tie-Break Kriterium ist eine positive Zahl. Du kannst z.B. die Anzahl der Fehlschüsse, die Anzahl der Schüsse mit höchstmöglicher Punktzahl, oder etwas anderes verwenden. 
 
 Die App vergleicht zunächst die Gesamtpunktzahl um das Ergebnis eines Wettkampfs zu ermitteln. Wenn zwei oder mehr Bogenschützen die gleiche Punktzahl haben, wird „Kriterium 1“ herangezogen. Wenn es danach immer noch kein eindeutiges Ergebnis gibt, wird auch „Kriterium 2“ ausgewertet.
 
 Die Werte für die Kriterien werden auf dem Wertungsbildschirm zusammen mit den erzielten Punkte eingegeben.
 
-Du kannst für jeden Tie-Break Kriterium einen Namen festlegen. Die Länge des Namens ist auf 6 Zeichen begrenzt. Der Name wird auf dem Wertungsbildschirm und in den Ergebnissen angezeigt.
+Du kannst für jedes Tie-Break Kriterium einen Namen festlegen. Die Länge des Namens ist auf 6 Zeichen begrenzt. Der Name wird auf dem Wertungsbildschirm und in den Ergebnissen angezeigt.
 
 Optionen:
 <ul>
@@ -670,7 +670,7 @@ Auf dem Bildschirm für die Eingabe der Punkte werden die Tie-Break Kriterien ab
 <b>Beispiel:</b>
 
 <p>
-Du möchtest die Anzahl der Schüsse mit der höchstmöglichen Punktzahl (z.B. 20 Punkte) und die Anzahl der Fehlschüsse als Tie-Break Kriterien für Dein Turnier verwenden.
+Du möchtest die Anzahl der Treffer mit der höchstmöglichen Punktzahl (z.B. 20 Punkte) und die Anzahl der Fehlschüsse als Tie-Break Kriterien für Dein Turnier verwenden.
 </p>
 
 <ul>
