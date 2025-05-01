@@ -562,7 +562,7 @@ Du kannst die Gruppeneinteilung jederzeit manuell ändern nachdem die automatisc
 
 Verwende 'Drag & Drop' um Bogenschützen zwischen Gruppen zu verschieben. Um die Reihenfolge der Bogenschützen innerhalb einer Gruppe zu ändern, klicke auf das Bearbeitungssymbol für die Gruppe und ziehen die Bogenschützen dann per 'Drag & Drop' in die gewünschte Position innerhalb der Gruppe.
 
-Die automatische Gruppenzuweisung kann nur gestartet werden, wenn keine Gruppen vorhanden sind. Du musst alle bestehenden Gruppen löschen, um die automatische Gruppenzuordnung erneut zu starten.
+Die automatische Gruppenzuweisung kann nur gestartet werden, wenn noch keine Gruppen vorhanden sind. Du musst alle bestehenden Gruppen löschen, um die automatische Gruppenzuordnung erneut zu starten.
 
 #### Erstellen einer Regel für Gruppeneinteilung
 
@@ -574,10 +574,10 @@ Eine Regel für automatische Gruppeneinteilung hat die folgenden Parameter
 <li>Gruppengröße. Die maximale Anzahl von Bogenschützen in einer Gruppe.</li>
 <li>Geschlecht. Geschlecht der Bogenschützen. Wähle einen oder mehrere Werte.</li>
 <li>Alter. Altersklasse der Bogenschützen. Wähle einen oder mehrere Werte.</li>
-<li>Bogen. Bogenart des Bogenschützen. Wähle einen oder mehrere Werte.</li>
+<li>Bogen. Bogenart der Bogenschützen. Wähle einen oder mehrere Werte.</li>
 </ul>
 
-Die Auswahl für Geschlecht, Alter und Bogen bestimmt welche Bogenschützen bei der automatischen Gruppeneinteilung in eine Gruppe aufgenommen werden können. Die nach einer Regel automatisch erstellten Gruppen enthalten nur Bogenschützen mit diesen Eigenschaften.
+Die Auswahl für Geschlecht, Alter und Bogenart bestimmt welche Bogenschützen bei der automatischen Gruppeneinteilung in eine Gruppe aufgenommen werden können. Die nach einer Regel automatisch erstellten Gruppen enthalten nur Bogenschützen mit diesen Eigenschaften.
 
 #### Gruppierungsregel 'Zufällig'
 
@@ -588,7 +588,7 @@ Diese spezielle Gruppe kann nicht gelöscht werden und die Regel wird immer als 
 #### Beispiel für eine Gruppierungsregel
 
 In diesem Beispiel wird davon ausgegangen, dass die Altersklasse „Erwachsene“ und die Bogenarten „TR“ und „LB“ existieren.
-Angenommen, Du möchtest Gruppen mit weiblichen Bogenschützen mit der Altersgruppe „Erwachsene“ und dem Bogentyp „TR“ oder „LB“ erhalten.
+Du möchtest Gruppen mit weiblichen Bogenschützen in der Altersklasse „Erwachsene“ und der Bogenart „TR“ und „LB“ zusammenstellen.
 
 <ul>
 <li>Gehe zum Einstellungsbildschirm.</li>
