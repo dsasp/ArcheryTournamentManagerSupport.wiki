@@ -38,6 +38,8 @@ Du kannst die Pro-Version über einen In-App-Kauf in der kostenlosen Version kau
 
 <h2 id="steps">Schritte zur Verwaltung eines Turniers</h2>
 
+Bitte lies zuerst diese Dokumentation einmal durch bevor Du die unten aufgeführten Schritte ausführst.
+
 Die empfohlene Reihenfolge der Schritte zur Verwaltung eines Turniers ist:
 
 <ol>
