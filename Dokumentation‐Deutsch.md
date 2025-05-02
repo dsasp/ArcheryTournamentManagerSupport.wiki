@@ -510,8 +510,9 @@ Es wird für jede Kategorie ein Abschnitt mit den Platzierungen der Bogenschütz
 Der Kategorie Name wird als als Überschrift für den Abschnitt im Ergebnis verwendet. 
 Dies gilt sowohl für die Wettkampfergebnisse als auch für das Gesamtergebnis des Turniers.
 
-Die App verfügt über eine vordefinierte Ergebnis Kategorie mit dem Namen „Alle zusammen“. Diese Kategorie fasst alle Bogenschützen zusammen. Alle Bogenschützen, unabhängig von Geschlecht, Alter oder Bogenart, werden zusammen gewertet.
-Dies ist wahrscheinlich nicht was Du benötigst, aber Du kannst in der App ganz einfach eigene Kategorien definieren. 
+Die App verfügt über eine vordefinierte Ergebnis Kategorie mit dem Namen „Alle zusammen“. Diese Kategorie fasst alle Bogenschützen, unabhängig von Geschlecht, Alter oder Bogenart, in einer Wertungs Kategorie zusammen.
+Die vordefinierte Kategorie ist ein Beispiel und wahrscheinlich nicht was Du benötigst. 
+Du kannst in der App aber ganz einfach eigene Kategorien definieren. 
 
 <b>Wichtig: Bogenschützen werden nur dann im Ergebnis angezeigt, wenn es eine entsprechend Kategorie gibt. Stelle sicher, dass Du Ergebnis Kategorien für alle Kombinationen von Geschlecht, Altersklasse und Bogenart definiert hast.</b>
 
@@ -528,26 +529,27 @@ Eine Ergebnis Kategorie hat die folgenden Eigenschaften
 
 Deine Auswahl für Geschlecht, Alter und Bogenart bestimmt, welche Bogenschützen zusammen gewertet werden.
 
-Hinweis: Die Ergebnis Kategorien entsprechen oft den Regel für die automatische Gruppeneinteilung (siehe unten), d.h. Du hast eine Reihe von Ergebnis Kategorien und eine Reihe von Regel für die Gruppeneinteilung mit ähnliche Kriterien für Geschlecht, Altersklasse und Bogenart. Wenn Du passende Kategorien und Regeln verwendest, werden Bogenschützen, die zusammen schießen, auch später in derselben Kategorie gewertet.
+Hinweis: Die Ergebnis Kategorien entsprechen manchmal den Regel für die automatische Gruppeneinteilung, d.h. Du hast eine Reihe von Ergebnis Kategorien und eine Reihe von Regel für die Gruppeneinteilung mit ähnliche Kriterien für Geschlecht, Altersklasse und Bogenart. Wenn Du entsprechende Kategorien und Regeln verwendest, werden Bogenschützen, die zusammen schießen auch zusammen gewertet.
 
 #### Reihenfolge der Ergebnis Kategorien
 
-Sobald Du Deine Kategorien definiert hast, solltest Du sie passend anordnen. Die Reihenfolge bestimmt, wo die entsprechende Kategorie im Ergebnis erscheint. Die Kategorie, die oben steht, ist die erste Kategorie im Ergebnis.
+Sobald Du Deine Kategorien definiert hast, solltest Du sie passend anordnen. Die Reihenfolge bestimmt, wo die entsprechende Kategorie im Ergebnis erscheint. Die Kategorie, die oben steht, ist die erste Kategorie im Ergebnis. Die Reihenfolge
+der Kategorien kannst Du mit 'Drag & Drop" in den Einstellungen anpassen.
 
 Du kannst die Kategorien, die Du in ein Ergebnis aufnehmen möchten, auf dem Ergebnisbildschirm auswählen. Am oberen Rand des Ergebnisbildschirms findest Du „Ergebnis Kategorien“. Klicke darauf und markieren die Kategorien, die Du in das Ergebnis aufnehmen möchtest.
 
 #### Beispiel für eine Ergebnis Kategorie
 
-In diesem Beispiel wird davon ausgegangen, dass die Altersklassen „Erwachsene“, „Senioren“ und die Bogenart „BHR“ existieren.
-Nehmen wir an, Du möchtest alle männlichen Bogenschützen in den Altersklassen „Erwachsene“ und „Senioren“ mit dem Bogentyp „BHR“ zusammen werten.
+In diesem Beispiel wird davon ausgegangen, dass die Altersklassen „Erwachsen“, „Senioren“ und die Bogenart „BHR“ existieren.
+Nehmen wir an, Du möchtest alle männlichen Bogenschützen in den Altersklassen „Erwachsen“ und „Senioren“ mit dem Bogentyp „BHR“ zusammen werten.
 
 <ul>
 <li>Rufen den Einstellungsbildschirm auf.</li>
 <li>Klicke auf das Pluszeichen unter Ergebnis Kategorien. Es erscheint eine neue Kategorie mit dem Namen 'Neue Kategorie'.</li>
 <li>Klicke auf den Namen um die neue Kategorie zu bearbeiten.</li>
-<li>Gib den Namen der Kategorie ein, z.B. 'Erwachsene und Senioren - BHR'.</li>
+<li>Gib den Namen der Kategorie ein, z.B. 'Erwachsen und Senioren - BHR'.</li>
 <li>Wähle 'männlich' als Geschlecht.</li>
-<li>Wähle „Erwachsene“ und „Senioren“ als Alter.</li>
+<li>Wähle „Erwachsen“ und „Senioren“ als Alter.</li>
 <li>Wähle 'BHR' als Bogenart.</li>
 <li>Klicke auf „Fertig“, um Deine Eingaben zu speichern.</li>
 <li>Schiebe die neue Kategorie an die gewünschte Position.</li>
@@ -595,11 +597,11 @@ Die Auswahl für Geschlecht, Alter und Bogenart bestimmt welche Bogenschützen b
 
 Die App enthält eine vordefinierten Regel namens 'Zufällig'. Diese Regel führt eine zufällige Zuweisung von Bogenschützen zu Gruppen durch. Wenn sie angewendet wird, werden alle Bogenschützen, die an einem Wettkampf teilnehmen, automatisch einer Gruppe zugewiesen. Du kannst nur den Wert für die Gruppengröße einstellen. Die Bogenschützen werden nach dem Zufallsprinzip ausgewählt und Gruppen mit der angegebenen Größe zugewiesen.
 
-Diese spezielle Gruppe kann nicht gelöscht werden und die Regel wird immer als letzte Regeln angewendet. Du kannst die Regel auch nicht per 'Drag & Drop' vom Ende der Liste nach oben verschieben.
+Diese spezielle Regel kann nicht gelöscht werden und sie wird immer als letzte Regeln angewendet. Du kannst die Regel nicht per 'Drag & Drop' vom Ende der Liste nach oben verschieben.
 
 #### Beispiel für eine Gruppierungsregel
 
-In diesem Beispiel wird davon ausgegangen, dass die Altersklasse „Erwachsene“ und die Bogenarten „TR“ und „LB“ existieren.
+In diesem Beispiel wird davon ausgegangen, dass die Altersklasse „Erwachsen“ und die Bogenarten „TR“ und „LB“ existieren.
 Du möchtest Gruppen mit weiblichen Bogenschützen in der Altersklasse „Erwachsene“ und der Bogenart „TR“ und „LB“ zusammenstellen.
 
 <ul>
@@ -608,7 +610,7 @@ Du möchtest Gruppen mit weiblichen Bogenschützen in der Altersklasse „Erwach
 <li>Klicke auf den Namen um die Regel zu bearbeiten.</li>
 <li>Gib einen Namen für die Regel ein, z. B. 'Frauen - Erwachsene, TR & LB'.</li>
 <li>Wähle 'weiblich' als Geschlecht.</li>
-<li>Wähle „Erwachsene“ als Alter.</li>
+<li>Wähle „Erwachsen“ als Alter.</li>
 <li>Wähle „TR“ und „LB“ als Bogenart.</li>
 <li>Klicke auf „Fertig“, um die Regel zu speichern und den Einstellungsbildschirm zu schließen.</li>
 <li>Klicke nochmals auf „Fertig“, um den Einstellungsbildschirm zu verlassen.</li>
@@ -620,7 +622,7 @@ Die neue Regel erscheint nun auf dem Bildschirm, auf dem Du die automatische Zuo
 
 Sobald Du die Gruppierungsregeln definiert hast, solltest Du sie neu anordnen. Die Position legt die Reihenfolge fest, in der die Regeln angewendet werden. Die Regel ganz oben wird zuerst angewendet. 
 
-Die App wendet die erste Regel auf alle Bogenschützen an, die an einem Wettbewerb teilnehmen. Sobald dies abgeschlossen ist, wird die nächste Regel auf die verbleibenden Bogenschützen angewandt. Dieser Vorgang wird so lange wiederholt, bis alle Bogenschützen, die einer ausgewählten Regel entsprechen, zugeordnet wurden.
+<b>Die App wendet die erste Regel auf alle Bogenschützen an, die an einem Wettbewerb teilnehmen. Sobald dies abgeschlossen ist, wird die nächste Regel auf die verbleibenden Bogenschützen angewandt. Dieser Vorgang wird so lange wiederholt, bis alle Bogenschützen, die einer ausgewählten Regel entsprechen, zugeordnet wurden.</b>
 
 Das Anordnen kann in den Einstellungen oder unmittelbar vor dem Start der automatischen Gruppenzuweisung vorgenommen werden.
 
