@@ -548,29 +548,31 @@ When using corresponding categories and rules, archers shooting together will al
 #### Result category order
 
 Once you are done defining your result categories you should reorder them. The order defines where the corresponding
-category will appear in a result. The category at the top will be the first category in the result.
+category will appear in a result. The category at the top will be the first category in the result. You can reorder
+categories on the settings screen using 'drag & drop'.
 
 You can select the categories you want to include in a result on the result screen. 
-At the top of the result screen you will find 'Result Categories'.
-Click on it and check the categories you want to include in the result.
+At the top of the result screen you will find 'Result Categories'. Click on it. You will see a list of all categories that
+have been defined in settings. Check the categories you want to include in the result.
 
 #### Result category example
 
 <p>
-This example assumes age groups 'Adults', 'Senior' and bow type 'BHR' do exist.
+This example assumes age groups 'Adult', 'Senior' and bow type 'BHR' do exist.
 <br>
-Let's assume you want to score all male archers in age groups 'Adults' and 'Senior' using bow type 'BHR' together.
+Let's assume you want to score all male archers in age groups 'Adult' and 'Senior' using bow type 'BHR' together.
 </p>
 <ul>
 <li>Go to the settings screen.</li>
 <li>Click on the plus sign under Result Categories. This will add a new category called 'New category'.</li>
 <li>Click on the name to edit the new category.</li>
-<li>Enter rule name, e.g. 'Adults and Seniors - BHR'.</li>
+<li>Enter a category name, e.g. 'Adults and Seniors - BHR'.</li>
 <li>Select 'male' as gender.</li>
-<li>Select 'Adults' and 'Senior' as age.</li>
+<li>Select 'Adult' and 'Senior' as age.</li>
 <li>Select 'BHR' as bow style.</li>
 <li>Click 'Done' to save the category.</li>
-<li>Click 'Done' again to close the settings screen.</li>
+<li>Use 'drag & drop' to put the new category in the right place</li>
+<li>Click 'Done' to close the settings screen.</li>
 </ul>
 
 <p>
