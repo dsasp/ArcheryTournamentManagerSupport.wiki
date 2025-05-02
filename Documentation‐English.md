@@ -522,12 +522,10 @@ The age group defined in the settings must correspond exactly to the value in th
 Result categories define how scoring is done, i.e. the categories determine which archers are scored together. 
 This applies to competition results and to the overall tournament result. 
 
-The app comes with one built-in result category called 'All together'. This category does score all archers together, i.e. all archers regardless of gender, age or bow style will be in the same result category. 
-This is likely not what you want, but you can easily define custom categories in the app.
+The app comes with one built-in result category named 'All together'. This category puts all archers, regardless of gender, age or bow style, into one result category. This is an example for a result category and most likely
+not what you need, but you can easily define custom categories in the app.
 
-<b>Important: archers do only show in the result if there is a category which tells the app to
-include the archer in the result. Make sure you define result categories for all combinations of gender, age group
-and bow style.</b>
+<b>Important: archers do only show in the result if there is a category which includes the archer. Make sure you define result categories for all combinations of gender, age group and bow style used in the tournament.</b>
 
 
 #### Result category setup
