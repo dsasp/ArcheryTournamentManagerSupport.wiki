@@ -571,7 +571,7 @@ Let's assume you want to score all male archers in age groups 'Adult' and 'Senio
 <li>Select 'Adult' and 'Senior' as age.</li>
 <li>Select 'BHR' as bow style.</li>
 <li>Click 'Done' to save the category.</li>
-<li>Use 'drag & drop' to put the new category in the right place</li>
+<li>Use 'drag & drop' to reorder categories if needed</li>
 <li>Click 'Done' to close the settings screen.</li>
 </ul>
 
