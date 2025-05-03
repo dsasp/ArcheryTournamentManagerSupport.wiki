@@ -41,9 +41,9 @@ Check if it does what you need, then click 'Buy Pro Version' on the start screen
 
 <h2 id="steps">Steps to manage a tournament </h2>
 
-Recommendation: read through this documentation before carrying out the steps below.
+Notice: it is recommended to read through this documentation before carrying out the steps below.
 
-The recommended sequence of steps to manage a tournament are:
+The recommended steps to successfully manage a tournament are:
 
 <ol>
 <li>Configure <a href="#settings">app settings</a>.</li>
