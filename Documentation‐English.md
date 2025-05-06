@@ -777,7 +777,8 @@ The app offers the option of saving the active tournament with the settings vali
 
 You can also restore an archived tournament with its settings from the archive. The currently active tournament and the settings will be overwritten.
 
-Archive export/import is also available. Export the archive to a file, and import the archive from a file.
+Archive export/import is also supported. You can export the archive to a file, and import an archive from a file.
+Imported archive elements are marked with '(*)'. Existing archive elements remain unchanged. 
 
 The archive function is available on the start screen. 
 
