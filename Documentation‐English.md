@@ -16,8 +16,8 @@ or manage a multi-day tournament with multiple competitions on each day.</li>
 <li><a href="#tiebreak">Tie-break support</a>. Configure rules to apply when archers have the same number of points scored.</li>
 <li><a href="#result">Results</a> are available for each competition and as an overall result of the tournament.</li>
 <li>Print and PDF export of registrations, archer groups and results.</li>
-<li>Archive tournaments and their settings and restore them from the archive. You can export the archive to, or import archive 
-from a file.</li>
+<li>Archive tournaments and their settings and restore them from the archive. You can export the archive to a file, and
+import the archive from a file.</li>
 <li>App runs on MacOS devices.</li>
 </ul>
 
