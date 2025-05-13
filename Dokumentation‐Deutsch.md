@@ -405,6 +405,11 @@ Nehmen wir an es gibt 25 Stationen in einer Runde und 20 Gruppen mit Bogenschüt
 <li>Klicke auf „Fertig“, um die Auswahl zu speichern.</li>
 </ul>
 
+#### Gruppennummerierung zurücksetzen
+
+Du kannst die Gruppennummerierung zurücksetzen. Die vorhandenen Gruppen werden dadurch, beginnend mit Gruppennummer 1, neu durchnummeriert. Falls Du Gruppennummern von der Zuweisung ausgeschlossen hast (s.o.) werden diese ausgelassen.
+
+
 #### Wertung/Punkte 
 
 Die Wertung eines Bogenschützen besteht aus drei Komponenten.
