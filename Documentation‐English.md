@@ -404,11 +404,19 @@ You can move groups and the archers in them from one competition to another if r
 
 When moving, any scores already entered for the archers in the groups are cleared.
 
-Moved groups are always arranged in the target competition according to the groups that already exist there. The new group number in the target competition depends on the circumstances, but usually does not correspond to the original group number.
+Moved groups are always placed after any existing groups in the target competition according. The new group number in the target competition depends on the circumstances, but usually does not correspond to the original group number.
 
 Groups can only be moved if the archers in the groups to be moved are not yet participants in the target competition.
 
 To move groups, go to the start screen and click on the name of the competition on the left-hand side. Then click on Groups ‘Edit’. Click on the button that shows two person icons with an arrow pointing to the right. The screen for moving groups opens.
+
+<b>Example</b>
+
+Let's assume you are organizing a large tournament. There are so many archers that you have to divide them into two parallel competitions on each tournament day. You would first like to carry out the automatic grouping for all archers registered for the tournament, and then decided how the groups are to be divided between the two competitions.
+
+
+
+
 
 
 
