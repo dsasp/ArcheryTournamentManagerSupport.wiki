@@ -402,7 +402,7 @@ You decided you don't want groups to start the round at stations 13, 14 and 15.
 
 You can move groups and the archers in them from one competition to another if required.
 
-When moving, all scores for archers in the groups are reset.
+Moving groups does reset the scores of the archers in the groups being moved.
 
 Moved groups are always placed after existing groups in the target competition. The new group numbers in the target competition depend on the circumstances, but are usually not the original group numbers.
 
