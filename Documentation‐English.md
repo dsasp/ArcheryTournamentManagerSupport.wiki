@@ -402,11 +402,12 @@ You decided you don't want groups to start the round at stations 13, 14 and 15.
 
 You can move groups and the archers in them from one competition to another if required.
 
-When moving, any scores already entered for the archers in the groups are cleared.
+When moving, all scores for archers in the groups are reset.
 
-Moved groups are always placed after any existing groups in the target competition. The new group numbers in the target competition depend on the circumstances, but are usually not the original group numbers.
+Moved groups are always placed after existing groups in the target competition. The new group numbers in the target competition depend on the circumstances, but are usually not the original group numbers.
 
-Groups can only be moved if the archers in the groups to be moved are not yet participants in the target competition.
+Groups can only be moved if the archers in the groups to be moved are not yet participants in the target competition. The
+app will display a warning and moving groups will fail. 
 
 To move groups, go to the start screen and click on the name of the competition on the left-hand side. Then click on Groups ‘Edit’. Click on the button that shows two person icons with an arrow pointing to the right. The screen for moving groups opens.
 
