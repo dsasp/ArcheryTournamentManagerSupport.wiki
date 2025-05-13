@@ -411,13 +411,27 @@ Du kannst Gruppen mit den darin enthaltenen Bogenschützen bei Bedarf aus einem 
 Beim Verschieben werden eventuell bereits eingegebene Punkte der Bogenschützen zurückgesetzt.
 
 Verschobene Gruppen werden im Ziel Wettbewerb immer nach dort bereits vorhandenen Gruppen angeordnet.
-Die neue Gruppennummer hängt von den Umständen ab, entspricht aber meist nicht der ursprünglichen
+Die neue Gruppennummer im Ziel Wettbewerb hängt von den Umständen ab, entspricht aber meist nicht der ursprünglichen
 Gruppennummer.
 
 Gruppen können nur verschoben werden wenn die Bogenschützen in den zu verschiebenden Gruppen noch keine Teilnehmer
 des Ziel Wettbewerbs sind.
 
+<b>Beispiel</b>
 
+Nehmen wir an Du organisierst ein grosses Turnier und hast soviele Bogenschützen, dass Du sie an jedem Turniertag 
+in zwei parallel laufende Wettbewerbe aufteilen musst. 
+Du möchtest zunächst die automatische Gruppeneinteilung für alle Schützen gemeinsam vornehmen 
+und erst nach der Gruppeneinteilung entscheiden wie die Gruppen auf die beiden Wettbewerbe verteilt werden.
+
+<ul>
+<li>Stelle sicher das die beiden Wettbewerbe im Turnier angelegt sind.</li>
+<li>     </li>
+<li>     </li>
+<li>     </li>
+<li>     </li>
+<li>     </li>
+</ul>
 
 
 
