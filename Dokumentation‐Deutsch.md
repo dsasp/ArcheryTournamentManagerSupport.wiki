@@ -382,8 +382,6 @@ auf das 'Bearbeiten' Symbol der Gruppe.
 <b>Die Anzahl der Bogenschützen in einer Gruppe wird beim manuellen Verschieben von Bogenschützen in eine Gruppe nicht überprüft.</b>. Es liegt an Dir sicherzustellen, dass die Anzahl der Schützen in einer Gruppe in Ordnung ist. Die aktuelle Anzahl der Bogenschützen in der Gruppe wird rechts neben der Gruppennummer angezeigt.
 
 
-
-
 #### Gruppennummern von der Zuweisung ausschließen
 
 Die App erlaubt es Gruppennummern von der Schützenzuordnung auszuschließen.
@@ -404,6 +402,24 @@ Nehmen wir an es gibt 25 Stationen in einer Runde und 20 Gruppen mit Bogenschüt
 <li>Wähle die Gruppennummern 13, 14 und 15 durch Klicken aus.</li>
 <li>Klicke auf „Fertig“, um die Auswahl zu speichern.</li>
 </ul>
+
+
+#### Gruppen in einen anderen Wettbewerb verschieben
+
+Du kannst Gruppen mit den darin enthaltenen Bogenschützen bei Bedarf aus einem Wettbewerb in einen anderen Wettbewerb verschieben. 
+
+Beim Verschieben werden eventuell bereits eingegebene Punkte der Bogenschützen zurückgesetzt.
+
+Verschobene Gruppen werden im Ziel Wettbewerb immer nach dort bereits vorhandenen Gruppen angeordnet.
+Die neue Gruppennummer hängt von den Umständen ab, entspricht aber meist nicht der ursprünglichen
+Gruppennummer.
+
+Gruppen können nur verschoben werden wenn die Bogenschützen in den zu verschiebenden Gruppen noch keine Teilnehmer
+des Ziel Wettbewerbs sind.
+
+
+
+
 
 #### Gruppennummerierung zurücksetzen
 
