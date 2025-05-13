@@ -416,8 +416,11 @@ Let's assume you are organizing a large tournament. There are so many archers th
 
 
 
+#### Reset group numbering
 
+You can reset the group numbering. The existing groups are renumbered, starting with group number 1. If you have excluded some group numbers from archer assignment (see above), these will be omitted. The archers in the groups are not changed by this process.
 
+To reset the group numbering, click on the button with the numbered list at the top of the screen. Confirm the reset in the dialog box that appears.
 
 
 <h4 id="scores">Archer Scores</h4>
