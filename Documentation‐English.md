@@ -404,7 +404,7 @@ You can move groups and the archers in them from one competition to another if r
 
 When moving, any scores already entered for the archers in the groups are cleared.
 
-Moved groups are always placed after any existing groups in the target competition according. The new group number in the target competition depends on the circumstances, but usually does not correspond to the original group number.
+Moved groups are always placed after any existing groups in the target competition. The new group numbers in the target competition depend on the circumstances, but are usually not the original group numbers.
 
 Groups can only be moved if the archers in the groups to be moved are not yet participants in the target competition.
 
