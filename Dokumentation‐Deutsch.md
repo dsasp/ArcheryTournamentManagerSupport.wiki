@@ -430,17 +430,17 @@ nach der Gruppeneinteilung entscheiden wie die Gruppen auf die beiden Wettbewerb
 Für das folgende Beispiel nennen wir die beiden Wettbewerbe 'Runde-blau' und 'Runde-rot'.
 
 <ul>
-<li>Stelle sicher, dass beide Wettbewerbe im Turnier angelegt sind.</li>
+<li>Stelle sicher, dass beide Wettbewerbe im Turnier angelegt sind, aber noch keine Teilnehmer und Gruppen enthalten.</li>
 <li>Stelle sicher, dass alle Anmeldungen erfasst wurden.</li>
 <li>Stelle sicher, dass die benötigten Regeln für die automatische Gruppeneinteilung erstellt wurden.</li>
 <li>Gehe zum Startbildschirm und klicke links auf „Runde-blau“, klicke anschliessend auf Teilnehmer 'Bearbeiten'.</li>
-<li>Wähle alle Anmeldungen als Teilnehmer des Wettbewerbs. Schliessen den Teilnehmer-Bildschirm.</li>
+<li>Wähle alle Anmeldungen als Teilnehmer des Wettbewerbs. Schliesse den Teilnehmer-Bildschirm.</li>
 <li>Klicke auf Gruppen 'Bearbeiten' um den Gruppen-Bildschirm zu öffnen.</li>
 <li>Stelle sicher das keine Gruppen vorhanden sind.</li>
 <li>Starte die automatische Gruppeneinteilung mit den von Dir erstellten Regeln.</li>
 <li>Überprüfe die automatisch erstellten Gruppen und entscheide wie Du die Gruppen auf die Wettbewerbe aufteilen möchtest.</li>
 <li>Klicke auf die Schaltfläche unten die zwei Personensymbole mit einem Pfeil nach rechts zeigt. Der Bildschirm zum Verschieben von Gruppen öffnet sich.</li>
-<li>Markiere die Gruppen die Du nach 'Runde-rot' verschieben möchtest.</li>
+<li>Markiere alle Gruppen die Du nach 'Runde-rot' verschieben möchtest.</li>
 <li>Klicke auf 'Verschieben' und bestätige den Vorgang.</li>
 <li>Kontrolliere die Teilnehmer und Gruppen in 'Runde-rot'. Fertig.</li>
 </ul>
