@@ -414,6 +414,29 @@ To move groups, go to the start screen and click on the name of the competition 
 
 Let's assume you are organizing a large tournament. There are so many archers that you have to divide them into two parallel competitions on each tournament day. You would first like to carry out the automatic grouping for all archers registered for the tournament, and then decided how the groups are to be divided between the two competitions.
 
+For the following example, we will call the two competitions ‘Round-blue’ and ‘Round-red’.
+
+<ul>
+<li>Make sure that both competitions have been created in the tournament, but do not yet contain any participants or groups.</li>
+<li>Make sure that all registrations have been entered.</li>
+<li>Make sure that the required rules for automatic grouping have been created.</li>
+<li>Go to the start screen and click on “Round-blue” on the left, then click on Participants ‘Edit’.</li>
+<li>Add all registrations as participants to the competition. Close the participant screen.</li>
+<li>Click on Groups ‘Edit’ to open the groups screen.</li>
+<li>Make sure that there are no groups.</li>
+<li>Run the automatic grouping with the rules you created.</li>
+<li>Check the automatically created groups and decide how you want to divide the groups into the competitions.</li>
+<li>Click on the button at the bottom that shows two person icons with an arrow pointing to the right. The screen for moving groups opens.</li>
+<li>Select all the groups you want to move to ‘Round-red’.</li>
+<li>Click on ‘Move’ and confirm the action.</li>
+<li>Check the participants and groups in ‘Round-red’. Done.</li>
+</ul>
+
+
+
+
+
+
 
 
 #### Reset group numbering
