@@ -408,6 +408,9 @@ Nehmen wir an es gibt 25 Stationen in einer Runde und 20 Gruppen mit Bogenschüt
 #### Gruppennummerierung zurücksetzen
 
 Du kannst die Gruppennummerierung zurücksetzen. Die vorhandenen Gruppen werden dadurch, beginnend mit Gruppennummer 1, neu durchnummeriert. Falls Du Gruppennummern von der Zuweisung ausgeschlossen hast (s.o.) werden diese ausgelassen.
+Die Bogenschützen in den Gruppen werden durch den Vorgang nicht verändert.
+
+Klicke zum Zurücksetzen der Gruppennummerierung auf die Schaltfläche mit der nummerierten Liste am oberen Bildschirmrand. Bestätige im erscheinenden Dialogfenster das Zurücksetzen.
 
 
 #### Wertung/Punkte 
