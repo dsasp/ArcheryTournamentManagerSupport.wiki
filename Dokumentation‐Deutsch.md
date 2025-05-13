@@ -417,20 +417,32 @@ Gruppennummer.
 Gruppen können nur verschoben werden wenn die Bogenschützen in den zu verschiebenden Gruppen noch keine Teilnehmer
 des Ziel Wettbewerbs sind.
 
+Um Gruppen zu verschieben gehe zum Startbildschirm und klicke dort auf den Namen des Wettbewerbs auf der linken Seite. Klicke dann auf Gruppen 'Bearbeiten'. Klicke dann auf die Schaltfläche die zwei Personensymbole mit einem Pfeil nach rechts zeigt.
+Der Bildschirm zum Verschieben von Gruppen öffnet sich.
+
 <b>Beispiel</b>
 
 Nehmen wir an Du organisierst ein grosses Turnier und hast soviele Bogenschützen, dass Du sie an jedem Turniertag 
 in zwei parallel laufende Wettbewerbe aufteilen musst. 
-Du möchtest zunächst die automatische Gruppeneinteilung für alle Schützen gemeinsam vornehmen 
-und erst nach der Gruppeneinteilung entscheiden wie die Gruppen auf die beiden Wettbewerbe verteilt werden.
+Du möchtest zunächst die automatische Gruppeneinteilung für alle Schützen gemeinsam vornehmen, und erst 
+nach der Gruppeneinteilung entscheiden wie die Gruppen auf die beiden Wettbewerbe verteilt werden.
+
+Für das folgende Beispiel nennen wir die beiden Wettbewerbe 'Runde-blau' und 'Runde-rot'.
 
 <ul>
-<li>Stelle sicher das die beiden Wettbewerbe im Turnier angelegt sind.</li>
-<li>     </li>
-<li>     </li>
-<li>     </li>
-<li>     </li>
-<li>     </li>
+<li>Stelle sicher, dass beide Wettbewerbe im Turnier angelegt sind.</li>
+<li>Stelle sicher, dass alle Anmeldungen erfasst wurden.</li>
+<li>Stelle sicher, dass die benötigten Regeln für die automatische Gruppeneinteilung erstellt wurden.</li>
+<li>Gehe zum Startbildschirm und klicke links auf „Runde-blau“, klicke anschliessend auf Teilnehmer 'Bearbeiten'.</li>
+<li>Wähle alle Anmeldungen als Teilnehmer des Wettbewerbs. Schliessen den Teilnehmer-Bildschirm.</li>
+<li>Klicke auf Gruppen 'Bearbeiten' um den Gruppen-Bildschirm zu öffnen.</li>
+<li>Stelle sicher das keine Gruppen vorhanden sind.</li>
+<li>Starte die automatische Gruppeneinteilung mit den von Dir erstellten Regeln.</li>
+<li>Überprüfe die automatisch erstellten Gruppen und entscheide wie Du die Gruppen auf die Wettbewerbe aufteilen möchtest.</li>
+<li>Klicke auf die Schaltfläche unten die zwei Personensymbole mit einem Pfeil nach rechts zeigt. Der Bildschirm zum Verschieben von Gruppen öffnet sich.</li>
+<li>Markiere die Gruppen die Du nach 'Runde-rot' verschieben möchtest.</li>
+<li>Klicke auf 'Verschieben' und bestätige den Vorgang.</li>
+<li>Kontrolliere die Teilnehmer und Gruppen in 'Runde-rot'. Fertig.</li>
 </ul>
 
 
