@@ -336,7 +336,7 @@ Eigenschaften in den Anmeldungen finden, und zum Wettbewerb hinzufügen.
 <h4 id="groups">Gruppen</h4>
 
 Bogenschützen werden in Gruppen organisiert. Alle Bogenschützen die an einem Wettbewerb teilnehmen müssen einer Gruppe zugeordnet werden.
-<b>Nur Bogenschützen die in einer Gruppe angehören können gewertet werden und gehen in das Ergebnis ein.</b>
+<b>Nur Bogenschützen die einer Gruppe angehören können gewertet werden und gehen in das Ergebnis ein.</b>
 
 Jede Gruppe hat eine Nummer, d.h. die Gruppen heissen 'Gruppe 1', Gruppe 2, usw.
 
