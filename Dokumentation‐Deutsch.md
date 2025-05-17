@@ -334,7 +334,7 @@ Jede Gruppe hat eine Nummer, d.h. die Gruppen heissen 'Gruppe 1', Gruppe 2, usw.
 
 Die Gruppeneinteilung kann manuell erfolgen oder Du kannst eine automatische, regelbasierte Gruppeneinteilung durchführen. Du kannst auch eine Kombination aus beiden Verfahren verwenden. Bitte beachte, dass Du die automatische Gruppeneinteilung ausführen musst bevor Du manuell Gruppen erstellst. Die automatische Gruppenzuweisung ist nur verfügbar solange keine Gruppen vorhanden sind.
 
-Leere Gruppen können gelöscht werden.
+Leere Gruppen können einzeln gelöscht werden.
 
 Die App enthält eine vordefinierte Regel für eine zufällige automatische Gruppeneinteilung. Dies ist wahrscheinlich nicht das, was Du benötigst, aber Du kannst einfach eigene Regeln für die automatische Zuweisung von Schützen zu Gruppen definieren.
 
