@@ -350,18 +350,23 @@ Die Gruppeneinteilung erfolgt auf dem Gruppen-Bildschirm.
 Der Gruppen-Bildschirm besteht aus zwei Teilen. Die linke Seite des Bildschirms zeigt die vorhandenen Gruppen an.
 Die rechte Seite zeigt eine Liste der Bogenschützen die als Teilnehmer des Wettbewerbs definiert wurden aber noch keiner Gruppe zugewiesen sind.
 
-Mögliche Aktionen sind
+Mit den Schaltflächen am unteren Rand des Bildschirms kannst Du
 <ul>
 <li>Eine leere Gruppe manuell hinzufügen.</li>
-<li>Gruppen automatisch regel-basiert erstellen lassen. Die Funktion ist nur verfügbar solange noch keine Gruppen angelegt wurden.</li>
+<li>Gruppen automatisch, regelbasiert erstellen lassen. Die Funktion ist nur verfügbar solange noch keine Gruppen angelegt wurden.</li>
 <li>Gruppennummern von der Zuweisung ausschliessen. Die Funktion ist nur verfügbar solange noch keine Gruppen angelegt wurden.</li>
 <li>Gruppen, mit den Schützen in den Gruppen, in einen anderen Wettbewerb verschieben.</li>
 <li>Alle Gruppen löschen. Die Funktion löscht nur die Gruppeneinteilung. Die Bogenschützen in den Gruppen bleiben als Teilnehmer des Wettbewerbs erhalten.</li>
 <li>Bogenschützen die keiner Gruppe zugeordnet sind aus dem Wettbewerb entfernen.</li>
 </ul>
 
-Der Gruppen-Bildschirm unterstützt 'Drag & Drop" und hat
-eine Suchfunktion. 
+Du kannst ausserdem mit den Symbolen am oberen Rand des Bildschirms
+<ul>
+<li>Die Gruppennummerierung zurücksetzen. Die Gruppen werden dadurch neu, mit Gruppennummer 1 beginnend, durchnummeriert.</li>
+<li>Gruppen drucken</li>
+</ul>
+
+Der Gruppen-Bildschirm unterstützt auch 'Drag & Drop" und hat eine Suchfunktion. 
 
 <b>Suchfunktion</b>
 
