@@ -273,7 +273,7 @@ Manage competitions from the start screen.
 <li>to manage participants, archer groups, archer scores and to display the result of a competition click on 'competition name' on the left.</li>
 </ul>
 
-<h3 id="participants">Define participants</h3>
+<h4 id="participants">Define participants</h3>
 
 You must define the participants of a competition. Participants in a competition are selected from the existing tournament registrations.
 
