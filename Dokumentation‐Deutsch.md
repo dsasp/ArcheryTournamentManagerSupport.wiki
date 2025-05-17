@@ -366,7 +366,7 @@ Du kannst ausserdem mit den Symbolen am oberen Rand des Bildschirms
 <li>Gruppen drucken</li>
 </ul>
 
-Der Gruppen-Bildschirm unterstützt auch 'Drag & Drop" und hat eine Suchfunktion. 
+Der Gruppen-Bildschirm unterstützt 'Drag & Drop" und hat eine Suchfunktion. 
 
 <b>Suchfunktion</b>
 
