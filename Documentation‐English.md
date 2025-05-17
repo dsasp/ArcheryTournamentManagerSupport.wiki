@@ -330,7 +330,7 @@ You can move archers between groups by 'drag & drop'. The list on the right side
 
 The number of archers in a group is not checked when manually moving archers into a group. It is up to you to ensure that the number of archers in a group is correct. The current number of archers in the group is displayed to the right of the group number.
 
-You can remove groups if the group is empty.
+You can remove a group if the group is empty.
 
 The app come with one built-in rule for arbitrary automated group assignment. This is likely not what you want, but you
 can easily define rule(s) for automated assignment of archers to groups.
