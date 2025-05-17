@@ -342,17 +342,20 @@ Jede Gruppe hat eine Nummer, d.h. die Gruppen heissen 'Gruppe 1', Gruppe 2, usw.
 
 Die Gruppeneinteilung kann manuell erfolgen oder Du kannst eine automatische, regelbasierte Gruppeneinteilung durchführen. Du kannst auch eine Kombination beider Verfahren verwenden. Bitte beachte, dass Du die automatische Gruppeneinteilung ausführen musst bevor Du manuell Gruppen erstellst. Die automatische Gruppenzuweisung ist nur verfügbar solange keine Gruppen vorhanden sind.
 
-Leere Gruppen können einzeln gelöscht werden.
+Gruppen können entweder einzeln oder komplett gelöscht werden. Einzelne Gruppen können nur gelöscht werden wenn sie keine Bogenschützen enthalten. 
+
+Beim Löschen von Gruppen wird nur die Gruppeneinteilung gelöscht. Die Bogenschützen bleiben als Teilnehmer des
+Wettbewerbs erhalten.
 
 Die App enthält eine vordefinierte Regel für eine zufällige automatische Gruppeneinteilung. Du kannst eigene Regeln für die automatische Gruppeneinteilung von Bogenschützen in den Einstellungen definieren.
 
 Um Gruppen zu verwalten gehst Du zum Startbildschirm und klickst auf den Namen des Wettbewerbs auf der linken Seite.
-Danach auf Gruppen 'Bearbeiten' klicken um den Gruppen-Bildschirm zu öffnen.
+Klicke dann auf Gruppen 'Bearbeiten' um den Gruppen-Bildschirm zu öffnen.
 
 
 #### Gruppen-Bildschirm
 
-Die Gruppeneinteilung erfolgt auf dem Gruppen-Bildschirm. 
+Die Gruppeneinteilung/Gruppenverwaltung erfolgt auf dem Gruppen-Bildschirm. 
 
 Der Gruppen-Bildschirm besteht aus zwei Teilen. Die linke Seite des Bildschirms zeigt die vorhandenen Gruppen an.
 Die rechte Seite zeigt eine Liste der Bogenschützen die als Teilnehmer des Wettbewerbs definiert wurden aber noch keiner Gruppe zugewiesen sind.
