@@ -360,10 +360,12 @@ Mit den Schaltflächen am unteren Rand des Bildschirms kannst Du
 <li>Alle Bogenschützen die keiner Gruppe zugeordnet sind aus dem Wettbewerb entfernen.</li>
 </ul>
 
-Du kannst ausserdem mit den Symbolen am oberen Rand des Bildschirms
+Mit den Symbolen am oberen Rand des Bildschirms kannst Du
 <ul>
+<li>Zum Startbildschirm zurückkehren (Haus Symbol)</li>.
 <li>Die Gruppennummerierung zurücksetzen. Die Gruppen werden dadurch neu, mit Gruppennummer 1 beginnend, durchnummeriert.</li>
-<li>Gruppen drucken</li>
+<li>Gruppen drucken (Drucker Symbol).</li>
+<li>Den Einstellung-Bildschirm aufrufen (Zahnrad Symbol).</li>
 </ul>
 
 Der Gruppen-Bildschirm unterstützt 'Drag & Drop" und hat eine Suchfunktion. 
