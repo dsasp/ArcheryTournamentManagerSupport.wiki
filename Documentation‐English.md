@@ -335,7 +335,7 @@ You can remove a single group if the group is empty, or you can remove all group
 Removing groups only removes the assignment of archers to groups. The archers in the removed groups are still included in the list of participants in the competition.
 
 The app come with one built-in rule for arbitrary automated group assignment. 
-You can define rule(s) for automated assignment of archers to groups in the Settings.
+You can define your rule(s) for automated assignment of archers to groups in the Settings.
 
 Manage archer groups from the groups screen. 
 Go to the start screen and click on the competition name on the left to open the screen. Then click Groups 'Edit'.
