@@ -335,20 +335,20 @@ Eigenschaften in den Anmeldungen finden, und zum Wettbewerb hinzufügen.
 
 <h4 id="groups">Gruppen</h4>
 
-Bogenschützen, die an einem Wettbewerb teilnehmen, werden in Gruppen organisiert. Die Bogenschützen in einer Gruppe schiessen zusammen. Alle Bogenschützen, die an dem Wettbewerb teilnehmen, müssen einer Gruppe zugeordnet werden. Nur Bogenschützen, die in einer Gruppe sind, können gewertet werden und gehen in das Ergebnis ein.
+Bogenschützen werden in Gruppen organisiert. Alle Bogenschützen die an einem Wettbewerb teilnehmen müssen einer Gruppe zugeordnet werden.
+<b>Nur Bogenschützen die in einer Gruppe angehören können gewertet werden und gehen in das Ergebnis ein.</b>
 
 Jede Gruppe hat eine Nummer, d.h. die Gruppen heissen 'Gruppe 1', Gruppe 2, usw.
 
-Die Gruppeneinteilung kann manuell erfolgen oder Du kannst eine automatische, regelbasierte Gruppeneinteilung durchführen. Du kannst auch eine Kombination aus beiden Verfahren verwenden. Bitte beachte, dass Du die automatische Gruppeneinteilung ausführen musst bevor Du manuell Gruppen erstellst. Die automatische Gruppenzuweisung ist nur verfügbar solange keine Gruppen vorhanden sind.
+Die Gruppeneinteilung kann manuell erfolgen oder Du kannst eine automatische, regelbasierte Gruppeneinteilung durchführen. Du kannst auch eine Kombination beider Verfahren verwenden. Bitte beachte, dass Du die automatische Gruppeneinteilung ausführen musst bevor Du manuell Gruppen erstellst. Die automatische Gruppenzuweisung ist nur verfügbar solange keine Gruppen vorhanden sind.
 
 Leere Gruppen können einzeln gelöscht werden.
 
-Die App enthält eine vordefinierte Regel für eine zufällige automatische Gruppeneinteilung. Dies ist wahrscheinlich nicht das, was Du benötigst, aber Du kannst einfach eigene Regeln für die automatische Zuweisung von Schützen zu Gruppen definieren.
+Die App enthält eine vordefinierte Regel für eine zufällige automatische Gruppeneinteilung. Du kannst eigene Regeln für die automatische Gruppeneinteilung von Bogenschützen in den Einstellungen definieren.
 
 Um Gruppen zu verwalten gehst Du zum Startbildschirm und klickst auf den Namen des Wettbewerbs auf der linken Seite.
 Danach auf Gruppen 'Bearbeiten' klicken um den Gruppen-Bildschirm zu öffnen.
- 
-Die Regeln für die automatische Gruppeneinteilung werden in 'Einstellungen' definiert.
+
 
 #### Gruppen-Bildschirm
 
