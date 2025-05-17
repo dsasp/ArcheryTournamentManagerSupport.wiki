@@ -340,7 +340,30 @@ Go to the start screen and click on the competition name on the left to open the
 
 #### Groups screen
 
-Groups are managed from the groups screen. The groups screen supports “drag & drop” and has a search function.
+Groups are managed from the groups screen. 
+
+The group screen consists of two parts. The left-hand side of the screen shows the existing groups. The right-hand side shows a list of archers who have been defined as participants in the competition but have not yet been assigned to a group.
+
+With the buttons at the bottom of the screen you can
+<ul>
+<li>Add a new, empty group manually.</li>
+<li>Run automated, rule-based grouping. This function is only available as long as no groups have been created.</li>
+<li>Exclude group numbers from the assignment. The function is only available as long as no groups have been created.</li>
+<li>Move groups, including archers in the groups, to another competition.</li>
+<li>Delete all groups. This function only deletes the group assignment. The archers in the groups remain as participants in the competition.</li>
+<li>Remove all archers who are not assigned to a group from the competition.</li>
+</ul>
+
+You can use the icons at the top of the screen to
+<ul>
+<li>Return to the start screen (house icon).</li>
+<li>Reset the group numbering. The groups are then renumbered starting with group number 1.</li>
+<li>Print groups (printer icon).</li>
+<li>Open the settings screen (gear wheel icon).</li>
+</ul>
+
+
+The groups screen supports “drag & drop” and has a search function.
 
 <b>Search function</b>
 
