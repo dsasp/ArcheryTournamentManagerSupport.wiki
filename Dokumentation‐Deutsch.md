@@ -348,7 +348,7 @@ Die Regeln für die automatische Gruppeneinteilung werden in 'Einstellungen' def
 Die Gruppeneinteilung erfolgt auf dem Gruppen-Bildschirm. 
 
 Der Gruppen-Bildschirm besteht aus zwei Teilen. Die linke Seite des Bildschirms zeigt die vorhandenen Gruppen an.
-Die rechte Seite zeigt eine Liste der Bogenschützen die Teilnehmer des Wettbewerbs sind aber noch keiner Gruppe zugewiesen wurden.
+Die rechte Seite zeigt eine Liste der Bogenschützen die als Teilnehmer des Wettbewerbs definiert wurden aber noch keiner Gruppe zugewiesen sind.
 
 Mögliche Aktionen sind
 <ul>
