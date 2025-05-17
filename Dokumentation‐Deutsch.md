@@ -357,7 +357,7 @@ Mit den Schaltflächen am unteren Rand des Bildschirms kannst Du
 <li>Gruppennummern von der Zuweisung ausschliessen. Die Funktion ist nur verfügbar solange noch keine Gruppen angelegt wurden.</li>
 <li>Gruppen, mit den Schützen in den Gruppen, in einen anderen Wettbewerb verschieben.</li>
 <li>Alle Gruppen löschen. Die Funktion löscht nur die Gruppeneinteilung. Die Bogenschützen in den Gruppen bleiben als Teilnehmer des Wettbewerbs erhalten.</li>
-<li>Bogenschützen die keiner Gruppe zugeordnet sind aus dem Wettbewerb entfernen.</li>
+<li>Alle Bogenschützen die keiner Gruppe zugeordnet sind aus dem Wettbewerb entfernen.</li>
 </ul>
 
 Du kannst ausserdem mit den Symbolen am oberen Rand des Bildschirms
