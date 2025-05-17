@@ -320,9 +320,9 @@ The above steps can be repeated several times if necessary. This allows you to f
 
 <h4 id="groups">Archer Groups</h4>
 
-Archers taking part in a competition are organized into groups. The archers in a group shoot together. All archers in the competition must be assigned to a group. Only archers who are in a group can be scored and will be part of the result.
+Archers taking part in a competition are organized into groups. The archers in a group shoot together. All archers in the competition must be assigned to a group. <b>Only archers who are in a group can be scored and will be part of the result.</b>
 
-Each group has a number, i.e. the groups are called 'Group 1', Group 2, etc.
+Each group has a number, i.e. the groups are named 'Group 1', Group 2, etc.
 
 The grouping can be done manually or you can do an automatic,  <a href="#grouping_rules">rule-based grouping</a>. You can also use a combination of both methods. Please note that you must perform the automatic group assignment before you create groups manually. The automatic group assignment is only available as long as no groups exist.
 
@@ -330,7 +330,9 @@ You can move archers between groups by 'drag & drop'. The list on the right side
 
 The number of archers in a group is not checked when manually moving archers into a group. It is up to you to ensure that the number of archers in a group is correct. The current number of archers in the group is displayed to the right of the group number.
 
-You can remove a group if the group is empty.
+You can remove a single group if the group is empty, or you can remove all groups at once.
+
+Removing groups only removes the assignment of archers to groups. The archers in the removed groups are still included in the list of participants in the competition.
 
 The app come with one built-in rule for arbitrary automated group assignment. This is likely not what you want, but you
 can easily define rule(s) for automated assignment of archers to groups.
