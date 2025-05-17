@@ -362,7 +362,7 @@ Mit den Schaltflächen am unteren Rand des Bildschirms kannst Du
 
 Mit den Symbolen am oberen Rand des Bildschirms kannst Du
 <ul>
-<li>Zum Startbildschirm zurückkehren (Haus Symbol)</li>.
+<li>Zum Startbildschirm zurückkehren (Haus Symbol)</li>
 <li>Die Gruppennummerierung zurücksetzen. Die Gruppen werden dadurch neu, mit Gruppennummer 1 beginnend, durchnummeriert.</li>
 <li>Gruppen drucken (Drucker Symbol).</li>
 <li>Den Einstellung-Bildschirm aufrufen (Zahnrad Symbol).</li>
