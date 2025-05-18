@@ -622,7 +622,7 @@ Hinweis: Die Ergebnis Kategorien entsprechen manchmal den Regel für die automat
 Sobald Du Deine Kategorien definiert hast, solltest Du sie passend anordnen. Die Reihenfolge bestimmt, wo die entsprechende Kategorie im Ergebnis erscheint. Die Kategorie, die oben steht, ist die erste Kategorie im Ergebnis. Die Reihenfolge
 der Kategorien kannst Du mit 'Drag & Drop" in den Einstellungen anpassen.
 
-Du kannst die Kategorien, die Du in ein Ergebnis aufnehmen möchten, auf dem Ergebnisbildschirm auswählen. Am oberen Rand des Ergebnisbildschirms findest Du „Ergebnis Kategorien“. Klicke darauf und markieren alle Kategorien, die im Ergebnis sehen möchtest.
+Du kannst die Kategorien, die Du in ein Ergebnis aufnehmen möchten, auf dem Ergebnisbildschirm auswählen. Am oberen Rand des Ergebnisbildschirms findest Du „Ergebnis Kategorien“. Klicke darauf und markieren alle Kategorien die im Ergebnis enthalten sein sollen.
 
 #### Beispiel für eine Ergebnis Kategorie
 
