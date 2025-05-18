@@ -545,7 +545,7 @@ Auf dem Ergebnisbildschirm kannst Du
 <li>Die Kategorien auswählen die im Ergebnis erscheinen sollen. Klicke oben auf 'Ergebnis Kategorien' und markiere alle Kategorien, die Du im Ergebnis sehen möchtest.</li>
 <li>Das Ergebnis anzeigen.</li>
 <li>Das Ergebnis drucken. Klicke auf das Druckersymbol.</li>
-<li>Das Ergebnis als PDF-Datei exportieren. Klicke auf das Druckersymbol und wähle im Druckdialog „PDF - Als PDF speichern“.</li>
+<li>Das Ergebnis als PDF-Datei exportieren. Klicke auf das Druckersymbol und wähle im Druckdialog „PDF - Als PDF speichern“. Dort kannst Du bei Bedarf auch den Namen der PDF Datei anpassen.</li>
 <li>Bogenschützen im Ergebnis suchen. Gib einen Suchbegriff in das Suchtextfeld oben rechts ein.</li>
 <li>Das Ergebnis teilen. Klicke auf das Teilen Symbol.</li>
 <li>Die Bildschirm für Einstellungen öffnen indem Du auf das Zahnradsymbol klickst. Das ist nützlich wenn Du Ergebnis-Kategorien bearbeiten oder kontrollieren möchtest.</li>
