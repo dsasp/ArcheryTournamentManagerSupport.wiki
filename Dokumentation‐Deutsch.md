@@ -81,7 +81,7 @@ Anmerkung 1): Stelle sicher, dass die Regeln für die Gruppeneinteilung und die 
 
 Ein Turnier besteht aus einem oder mehreren Turniertagen. An jedem Turniertag kann es einen oder mehrere Wettbewerbe geben. Zu einem Turnier gehören auch Anmeldungen, d.h. die Bogenschützen die sich für das Turnier angemeldet haben.
 
-Es gibt in der App immer genau ein „aktives Turnier“. Das aktive Turnier ist das Turnier, mit dem Du in der App gerade arbeitest. 
+Es gibt in der App immer genau ein „aktives Turnier“. Das aktive Turnier ist das Turnier mit dem Du in der App gerade arbeitest. 
 
 <b>Das aktive Turnier wird automatisch gesichert wenn Du die App schließt.</b> Wenn die App wieder geöffnet wird, wird der Zustand des aktiven Turniers zum Zeitpunkt des Schließens wiederhergestellt.
 
