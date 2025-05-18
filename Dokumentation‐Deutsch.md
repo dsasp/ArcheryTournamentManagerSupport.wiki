@@ -278,15 +278,15 @@ Verwalte Wettbewerbe vom Startbildschirm aus.
 <h4 id="participants">Teilnehmer festlegen</h4>
 
 Du musst die Teilnehmer für jeden Wettbewerb festlegen. 
-Die Teilnehmer eines Wettbewerbs werden aus den Turnier Anmeldungen ausgewählt.
+Die Teilnehmer eines Wettbewerbs werden aus den vorhandenen Turnier Anmeldungen ausgewählt.
 
 Gehe zum Startbildschirm und klicke links auf „Wettbewerbname“, klicke anschliessend auf Teilnehmer 'Bearbeiten'.
 
 Der Bildschirm zur Verwaltung der Teilnehmer zeigt alle für das Turnier angemeldeten Bogenschützen. 
 Vor dem Namen der Bogenschützen ist entweder ein grünes oder ein rotes Personensymbol zu sehen.
 <ul>
-<li>Das grüne Personensymbol bedeutet der Bogenschütze nimmt am Wettbewerb teil</li>
-<li>Das rote Personensymbol bedeutet der Bogenschütze ist für das Turnier angemeldet aber nicht als Teilnehmer des Wettbewerbs ausgewählt.</li>
+<li>Das grüne Personensymbol bedeutet der Bogenschütze ist Teilnehmer des Wettbewerbs.</li>
+<li>Das rote Personensymbol bedeutet der Bogenschütze ist kein Teilnehmer des Wettbewerbs.</li>
 </ul>
 
 Klicke auf den Namen um einen Bogenschützen auszuwählen. Halte die Befehlstaste (command-Taste) gedrückt und klicke auf mehrere Namen, um mehrere Bogenschützen auszuwählen. Durch Klick auf 'Alles auswählen' kannst Du alle angemeldeten Bogenschützen auf einmal auswählen.
