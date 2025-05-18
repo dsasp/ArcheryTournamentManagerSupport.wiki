@@ -105,6 +105,8 @@ Die zu importierende csv-Datei muss ein festgelegtes Format haben. Details zum F
 
 Du kannst Bogenschützen jederzeit wieder vom Turnier abmelden. Abmelden entfernt die Bogenschützen aus allen Wettbewerben, Mannschaften und Ergebnissen des aktiven Turniers.
 
+Anmeldungen werden vom Startbildschirm aus verwaltet. Klicke auf der linken Seite auf 'Anmeldungen'.
+
 #### Startnummer
 
 Jeder Bogenschütze erhält bei der Anmeldung eine eindeutige Startnummer.
@@ -124,7 +126,7 @@ Du kannst dir Bogenschützen nach Eigenschaften sortiert anzeigen lassen.
 Klicke dazu auf das Symbol für Sortierung (Pfeil nach oben, Pfeil nach unten), und wähle die Art der Sortierung aus
 
 
-Anmeldungen werden vom Startbildschirm aus verwaltet. Klicke auf der linken Seite auf 'Anmeldungen'.
+
 
 
 <h4 id="import">Importieren von Anmeldungen</h4>
