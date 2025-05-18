@@ -289,13 +289,16 @@ Vor dem Namen der Bogenschützen ist entweder ein grünes oder ein rotes Persone
 <li>Das rote Personensymbol bedeutet der Bogenschütze ist für das Turnier angemeldet aber nicht als Teilnehmer des Wettbewerbs ausgewählt.</li>
 </ul>
 
-Klicke auf den Namen um einen Bogenschützen auszuwählen. Halte die Befehlstaste (command-Taste) gedrückt und klicke auf mehrere Namen, um mehrere Bogenschützen auszuwählen. 
+Klicke auf den Namen um einen Bogenschützen auszuwählen. Halte die Befehlstaste (command-Taste) gedrückt und klicke auf mehrere Namen, um mehrere Bogenschützen auszuwählen. Durch Klick auf 'Alles auswählen' kannst Du alle angemeldeten Bogenschützen auf einmal auswählen.
 
 Klicke auf das Personensymbol mit dem „+“-Zeichen, um die ausgewählten Bogenschützen zum Wettbewerb hinzuzufügen. 
 
-Klicke auf das Personensymbol mit dem „-“-Zeichen, um ausgewählte Schützen aus dem Wettbewerb zu entfernen. 
+Klicke auf das Personensymbol mit dem „-“-Zeichen, um die ausgewählten Bogenschützen aus dem Wettbewerb zu entfernen. 1)
 
 Klicke auf „Fertig“, um Deine Auswahl zu sichern und den Bildschirm zu schließen.
+
+
+Anmerkung 1): Um alle Teilnehmer zu entfernen klicke auf 'Alles auswählen' und dann auf das Personensymbol mit dem „-“-Zeichen. 
 
 <b>Suchfunktion</b>
 
