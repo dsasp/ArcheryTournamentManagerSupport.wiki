@@ -90,7 +90,7 @@ Das aktive Turnier kann archiviert werden, und Du kannst das aktive Turnier aus 
 Verwaltet wird das aktive Turnier vom Startbildschirm aus.
 Auf der rechten Seite des Startbildschirms werden wichtige Informationen des gerade aktiven Turniers angezeigt. Der Bereich auf der linken Seite des Startbildschirms bietet direkten Zugriff auf Elemente des aktiven Turniers und andere wichtige Funktionen.
 
-Klicke auf der linken Seite auf „Turnier“ um grundlegenden Turniereinstellungen festzulegen und die Turniertage mit Wettbewerben zu konfigurieren.
+Klicke auf der linken Seite auf „Turnier“ um grundlegenden Turniereinstellungen festzulegen und Turniertage mit Wettbewerben zu konfigurieren.
 
 <h3 id="registrations">Anmeldungen</h3>
 
