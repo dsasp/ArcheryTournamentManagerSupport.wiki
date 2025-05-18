@@ -379,7 +379,7 @@ Mit den Symbolen am oberen Rand des Bildschirms kannst Du
 <li>Zum Startbildschirm zurückkehren (Haus Symbol)</li>
 <li>Die Gruppennummerierung zurücksetzen. Die Gruppen werden dadurch neu, mit Gruppennummer 1 beginnend, durchnummeriert.</li>
 <li>Gruppen drucken (Drucker Symbol).</li>
-<li>Den Einstellung-Bildschirm aufrufen (Zahnrad Symbol).</li>
+<li>Die <a href="#settings">Einstellungen</a> aufrufen (Zahnrad Symbol).</li>
 </ul>
 
 Der Gruppen-Bildschirm unterstützt 'Drag & Drop" und hat eine Suchfunktion. 
