@@ -298,7 +298,7 @@ Klicke auf das Personensymbol mit dem „-“-Zeichen, um die ausgewählten Boge
 Klicke auf „Fertig“, um Deine Auswahl zu sichern und den Bildschirm zu schließen.
 
 
-Anmerkung 1): Um alle Teilnehmer zu entfernen klicke auf 'Alles auswählen' und dann auf das Personensymbol mit dem „-“-Zeichen. 
+Anmerkung 1): Um alle Teilnehmer zu entfernen klicke auf 'Alles auswählen' und dann auf das Personensymbol mit dem „-“ Zeichen. 
 
 <b>Suchfunktion</b>
 
