@@ -122,9 +122,8 @@ Mit der Suchfunktion kannst du gezielt nach Schützen suchen. Gib einen Suchbegr
 
 #### Anmeldungen Sortieren
 
-Du kannst dir Bogenschützen nach Eigenschaften sortiert anzeigen lassen.
+Du kannst angemeldete Bogenschützen nach Eigenschaften sortiert anzeigen lassen.
 Klicke dazu auf das Symbol für Sortierung (Pfeil nach oben, Pfeil nach unten), und wähle die Art der Sortierung aus
-
 
 
 
