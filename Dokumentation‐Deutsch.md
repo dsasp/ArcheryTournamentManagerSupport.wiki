@@ -111,16 +111,16 @@ Anmeldungen werden vom Startbildschirm aus verwaltet. Klicke auf der linken Seit
 
 Jeder Bogenschütze erhält bei der Anmeldung eine eindeutige Startnummer.
 
-Die App weist die Startnummer automatisch zu wenn Bogenschützen einzeln registriert werden. Automatisch zugewiesene Startnummern sind mindestens 3-stellig (101, 102, ...).
+Die App weist die Startnummer automatisch zu wenn Bogenschützen einzeln registriert werden. Automatisch zugewiesene Startnummern sind 3-stellig (101, 102, ...).
 
 Falls Du Anmeldungen aus einer csv-Datei importierst hängt die Vergabe der Startnummern von verschiedenen Bedingungen ab (siehe <a href="#import">Importieren von Anmeldungen</a>).
 
 
-#### Suchen
+#### Anmeldungen Durchsuchen
 
 Mit der Suchfunktion kannst du gezielt nach Schützen suchen. Gib einen Suchbegriff (Startnummer, Vorname, Nachname, Bogenart, Altersklasse, oder Verein) in das Suchfeld ein. Klicke auf X um den Suchbegriff zu löschen.
 
-#### Sortieren
+#### Anmeldungen Sortieren
 
 Du kannst dir Bogenschützen nach Eigenschaften sortiert anzeigen lassen.
 Klicke dazu auf das Symbol für Sortierung (Pfeil nach oben, Pfeil nach unten), und wähle die Art der Sortierung aus
