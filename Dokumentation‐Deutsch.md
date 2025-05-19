@@ -444,7 +444,7 @@ Nehmen wir an es gibt 25 Stationen in einer Runde und 20 Gruppen mit Bogenschüt
 
 Du kannst Gruppen mit den darin enthaltenen Bogenschützen bei Bedarf aus einem Wettbewerb in einen anderen Wettbewerb verschieben. 
 
-Beim Verschieben werden eventuell bereits eingegebene Punkte der Bogenschützen zurückgesetzt.
+Bitte beachten, beim Verschieben werden eventuell bereits eingegebene Punkte der Bogenschützen zurückgesetzt.
 
 Verschobene Gruppen werden im Ziel Wettbewerb immer nach dort bereits vorhandenen Gruppen angeordnet.
 Die zugewiesenen Gruppennummern der verschobenen Gruppen im Ziel Wettbewerb hängen davon ab ob/wieviele Gruppen im Ziel Wettbewerb bereits angelegt sind.
