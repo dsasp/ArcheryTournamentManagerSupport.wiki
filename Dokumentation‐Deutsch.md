@@ -797,6 +797,8 @@ Gib einen optionalen Veranstaltername ein. Der Name wird auf gedruckten Dokument
 
 <h2 id="archive">Archiv</h2>
 
+Die Archivfunktion ist nur in der Pro-Version verfügbar.
+
 Die App bietet die Möglichkeit das aktive Turnier mit den zum Zeitpunkt der Archivierung gültigen Einstellungen ins Archiv zu sichern. Das Archiv kann als Datei exportiert werden.
 
 Du kannst ein archiviertes Turnier mit allen Einstellungen später wieder aus dem Archiv laden. Das gerade aktive Turnier und die Einstellungen werden dabei überschrieben. 
@@ -804,10 +806,7 @@ Du kannst ein archiviertes Turnier mit allen Einstellungen später wieder aus de
 Der Inhalt des Archivs kann aus einer zuvor exportierten Datei geladen werden. Durch den Import werden neue, zusätzliche Archiv Einträge angelegt. Bereits im Archiv vorhandene Einträge bleiben erhalten. 
 Importierte Einträge sind mit '(*)' nach dem Namen markiert. 
 
-Die Archivfunktion ist nur in der Pro-Version verfügbar.
-
-
-Die Archiv-Funktion ist auf dem Startbildschirm verfügbar. 
+Die Archiv-Funktion erreichst Du vom Startbildschirm. 
 
 Klicke auf 'Turnier archivieren' um den aktuellen Zustand des aktive Turnier mit aktuellen Einstellungen zu archivieren.
 
