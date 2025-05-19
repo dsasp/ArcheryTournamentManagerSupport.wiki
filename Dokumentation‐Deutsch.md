@@ -447,8 +447,7 @@ Du kannst Gruppen mit den darin enthaltenen Bogenschützen bei Bedarf aus einem 
 Beim Verschieben werden eventuell bereits eingegebene Punkte der Bogenschützen zurückgesetzt.
 
 Verschobene Gruppen werden im Ziel Wettbewerb immer nach dort bereits vorhandenen Gruppen angeordnet.
-Die neue Gruppennummer im Ziel Wettbewerb hängt von den Umständen ab, entspricht aber meist nicht der ursprünglichen
-Gruppennummer.
+Die zugewiesenen Gruppennummern der verschobenen Gruppen im Ziel Wettbewerb hängen davon ab ob/wieviele Gruppen im Ziel Wettbewerb bereits angelegt sind.
 
 Gruppen können nur verschoben werden wenn die Bogenschützen in den zu verschiebenden Gruppen noch keine Teilnehmer
 des Ziel Wettbewerbs sind.
