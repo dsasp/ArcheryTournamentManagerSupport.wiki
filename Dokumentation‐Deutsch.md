@@ -476,7 +476,7 @@ Für das folgende Beispiel nennen wir die beiden Wettbewerbe 'Runde-blau' und 'R
 <li>Überprüfe die automatisch erstellten Gruppen und entscheide wie Du die Gruppen auf die Wettbewerbe aufteilen möchtest.</li>
 <li>Klicke auf die Schaltfläche unten die zwei Personensymbole mit einem Pfeil nach rechts zeigt. Der Bildschirm zum Verschieben von Gruppen öffnet sich.</li>
 <li>Markiere alle Gruppen die Du nach 'Runde-rot' verschieben möchtest.</li>
-<li>Wähle den Ziel Wettbewerb aus.</li>
+<li>Wähle den 'Runde-rot' als Ziel Wettbewerb aus.</li>
 <li>Klicke auf 'Verschieben' und bestätige den Vorgang.</li>
 <li>Kontrolliere die Teilnehmer und Gruppen in 'Runde-rot'. Fertig.</li>
 </ul>
