@@ -453,7 +453,8 @@ For the following example, we will call the two competitions ‘Round-blue’ an
 <li>Run the automatic grouping with the rules you created.</li>
 <li>Check the automatically created groups and decide how you want to divide the groups into the competitions.</li>
 <li>Click on the button at the bottom that shows two person icons with an arrow pointing to the right. The screen for moving groups opens.</li>
-<li>Select the groups you want to move to ‘Round-red’.</li>
+<li>Select the groups you want to move.</li>
+<li>Select 'Round-red' as target competition.</li>
 <li>Click on ‘Move’ and confirm the action.</li>
 <li>Check the participants and groups in ‘Round-red’. Done.</li>
 </ul>
