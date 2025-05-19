@@ -725,6 +725,8 @@ Stelle sicher, dass
 <li>Bogenart und Altersklasse durch eine Regel abgedeckt sind</li>
 </ul>
 
+Nicht in Gruppen eingeteilte Bogenschützen können, falls gewünscht/erforderlich, aus dem Wettbewerb entfernt werden. Klicke dazu auf das Mülleimer-Symbol mit dem Bogenschützen rechts unten.
+
 #### Erweiterte Einstellungen für Gruppeneinteilung
 
 Die erweiterten Einstellungen für automatische Gruppeneinteilung sind nicht unter Einstellungen verfügbar.
@@ -813,10 +815,10 @@ Klicke auf 'Archiv', suche den Eintrag den die wiederherstellen möchtest und kl
 
 ## Drucken / PDF-Export
 
-Die App erlaubt das Drucken von Anmeldungen, Gruppen, und Ergebnissen. 
+Die App erlaubt das Drucken von Anmeldungen, Gruppen und Ergebnissen. 
 Es wird ein Druckersymbol angezeigt wenn Informationen gedruckt werden können.
 
-Du kannst den Druckdialog verwenden um Daten als PDF-Datei zu exportieren anstatt sie zu drucken. Klicke im Druckdialog auf PDF, dann 'Als PDF sichern..'. Ändere ggfs. den Namen der Datei und den Ort an dem die Datei gespeichert werden soll, dann auf 'Sichern' klicken. Die Dateiendung '.pdf' darf nicht verändert werden.
+Verwende den Druckdialog um Daten als PDF-Datei zu exportieren anstatt sie zu drucken. Klicke im Druckdialog auf PDF, dann 'Als PDF sichern..'. Ändere ggfs. den Namen der Datei und den Ort an dem die Datei gespeichert werden soll, dann auf 'Sichern' klicken. Die Dateiendung '.pdf' darf nicht verändert werden.
 
 Hinweis: Überprüfe vor dem Drucken das Papierformat in den Einstellungen. Stelle sicher, dass das Papierformat richtig eingestellt ist.
 
