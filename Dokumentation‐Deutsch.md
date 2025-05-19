@@ -821,7 +821,7 @@ Hinweis: Überprüfe vor dem Drucken das Papierformat in den Einstellungen. Stel
 
 # Informationen zum Datenschutz
 
-Alle Daten werden lokal auf dem Gerät gespeichert. Wenn Sie die App entfernen, werden alle Benutzerdaten gelöscht. Es findet keine automatische Übertragung von Daten auf andere Geräte statt. Die App kann offline genutzt werden, aber In-App-Käufe und der Zugriff auf die Dokumentation erfordern einen Internetzugang.
+Alle Daten werden lokal auf dem Gerät gespeichert. Beim Entfernen der App werden alle Benutzerdaten gelöscht. Es findet keine automatische Übertragung von Daten auf andere Geräte statt. Die App kann offline genutzt werden, In-App-Käufe und der Zugriff auf die Dokumentation erfordern aber eine Internetverbindung.
 
 # Fragen, Probleme melden, Verbesserungsvorschläge
 
