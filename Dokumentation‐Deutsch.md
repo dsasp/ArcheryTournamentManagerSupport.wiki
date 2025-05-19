@@ -813,9 +813,10 @@ Klicke auf 'Archiv', suche den Eintrag den die wiederherstellen möchtest und kl
 
 ## Drucken / PDF-Export
 
-Die App unterstützt das Drucken von Anmeldungen, Gruppen, Ergebnisse für einen Wettbewerb, und das Drucken des Gesamtergebnisses. Es wird ein Druckersymbol angezeigt wenn Informationen gedruckt werden können.
+Die App erlaubt das Drucken von Anmeldungen, Gruppen, und Ergebnissen. 
+Es wird ein Druckersymbol angezeigt wenn Informationen gedruckt werden können.
 
-Du kannst den Druckdialog verwenden um Daten als PDF-Datei zu exportieren anstatt sie zu drucken.
+Du kannst den Druckdialog verwenden um Daten als PDF-Datei zu exportieren anstatt sie zu drucken. Klicke im Druckdialog auf PDF, dann 'Als PDF sichern..'. Ändere ggfs. den Namen der Datei und den Ort an dem die Datei gespeichert werden soll, dann auf 'Sichern' klicken. Die Dateiendung '.pdf' darf nicht verändert werden.
 
 Hinweis: Überprüfe vor dem Drucken das Papierformat in den Einstellungen. Stelle sicher, dass das Papierformat richtig eingestellt ist.
 
