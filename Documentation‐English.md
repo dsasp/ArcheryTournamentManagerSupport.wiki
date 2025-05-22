@@ -895,7 +895,7 @@ If reporting an issue, please make sure to put the following information into th
 <ul>
 <li>Description of issue along w/ a description of the scenario (flow of actions) causing the issue.</li>
 </li>App version (see About screen)</li>
-<li>MacOS version and type of you Apple computer</li>
+<li>MacOS version and type of your Apple computer</li>
 </ul>
  
 
