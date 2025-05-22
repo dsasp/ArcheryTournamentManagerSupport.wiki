@@ -297,7 +297,7 @@ Use a filter to display only archers with certain characteristics.
 
 This is useful if you only want archers with certain characteristics to take part in the competition.
 
-To set a filter, click on the 'filter' icon (3 horizontal lines) at the top, then select the appropriate characteristics on the next screen. Then click on 'Apply'. Only archers with the selected characteristics will be displayed. 
+To set a filter, click on the 'filter' icon (3 horizontal lines) at the top, select the appropriate characteristics on the next screen. When done click 'Apply' to apply the filter. Only archers with the selected characteristics will be displayed. 
 
 To reset the filter, click on 'Clear filter' icon.
 
