@@ -835,7 +835,7 @@ Es gibt zwei Möglichkeiten Problem zu melden, Fragen zur App zu stellen oder Vo
 <li>Öffne einen Issue in diesem GitHub repository (falls du dich mit GitHub auskennst)</li>
 </ul>
 
-Falls du ein Problem meldest stelle bitte sicher das folgende Information in der E-Mail / im Issue enthalten ist:
+Falls du ein Problem meldest stelle bitte sicher, dass folgende Information in der E-Mail / im Issue enthalten ist:
 
 <ul>
 <li>Beschreibung des Problems mit einer Beschreibung der Schritte/Aktionen die zum Problem geführt haben.</li>
