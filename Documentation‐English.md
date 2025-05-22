@@ -283,7 +283,7 @@ The participants screen shows the archers registered for the tournament. The gre
 
 Click on the name to select an archer. Hold down the command key and click on several names to select several archers. Then click on the person icon with the “+” sign to add the selected archers to the competition.
 
-Click on the person icon with the “-” sign to remove selected archers from the competition. Click on “Done” to close the screen.
+Click on the person icon with the “-” sign to remove selected archers from the competition. Click on “Done” to save your updates and close the screen.
 
 <b>Search funktion</b>
 
