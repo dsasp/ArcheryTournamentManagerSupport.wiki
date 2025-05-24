@@ -26,7 +26,7 @@ import the archive from a file.</li>
 ## App Versions
 
 The app is available from the Apple App Store.
-[Get Archery Tournament Manager from the App Store](https://apps.apple.com/us/app/archery-tournament-manager/id6741187426?mt=12)
+[Get Archery Tournament Manager from the App Store](https://apps.apple.com/us/app/archery-tournament-manager/id6741187426)
 
 There are two versions of the application. The free, limited version and the Pro version.
 
