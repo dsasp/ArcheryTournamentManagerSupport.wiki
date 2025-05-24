@@ -21,6 +21,10 @@ Eine Anwendung zur Verwaltung von Bogensport Turnieren
 
 ## App Versionen
 
+Die App gibt es im Apple App Store.
+[Bogensport Turnier Manager im App Store](https://apps.apple.com/de/app/bogensport-turnier-manager/id6741187426?mt=12)
+
+
 Es gibt zwei Versionen der Anwendung. Die kostenlose, eingeschränkte Version und die Pro Version.
 
 Die kostenlose Version der App ermöglicht es Dir die App vor dem Kauf auszuprobieren. Wenn Du die App aus dem App Store herunterlädst und installierst hast Du die kostenlose Version. 
