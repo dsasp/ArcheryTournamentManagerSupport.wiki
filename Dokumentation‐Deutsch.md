@@ -535,7 +535,7 @@ Wenn Du die Gruppennummer des Bogenschützen kennst kannst Du direkt zur Gruppe 
 
 Es gibt ein Ergebnis für jeden Wettbewerb und ein Gesamtergebnis, wenn das Turnier mehrere Wettbewerbe umfasst. Die Platzierung im Gesamtergebnis ergibt sich aus der Summe der erzielten Punkte. Die Tie-Break Kriterien werden entsprechend angewendet falls erforderlich.
 
-Jedes Ergebnis besteht aus einer Reihe von <a href="#result_categories">benutzerdefinierte Ergebnis Kategorien</a>. Ergebnis Kategorien legen fest welche Bogenschützen zusammen gewertet werden, z.B. „Senioren - BHR & TR“ oder „Frauen - LB & HB“. 
+Jedes Ergebnis besteht aus einer Reihe von <a href="#result_categories">benutzerdefinierten Ergebnis Kategorien</a>. Ergebnis Kategorien legen fest welche Bogenschützen zusammen gewertet werden, z.B. „Senioren - BHR & TR“ oder „Frauen - LB & HB“. 
 Die Ergebnis Kategorien werden in den <a href="#settings">Einstellungen</a> definiert. 
 Der Name der Kategorie taucht als Überschrift vor der zugehörigen Rangliste im Ergebnis auf.
 
