@@ -19,6 +19,7 @@ or manage a multi-day tournament with multiple competitions on each day.</li>
 <li>Archive tournaments and their settings and restore them from the archive. You can export the archive to a file, and
 import the archive from a file.</li>
 <li>App runs on MacOS devices.</li>
+<li>App requires no internet connection to run. However, access to online documentation and in-app-purchase require your device is connected to the internet.</li>
 </ul>
 
 
