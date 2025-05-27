@@ -325,7 +325,7 @@ The above steps can be repeated several times if necessary. This allows you to f
 
 Archers taking part in a competition are organized into groups. The archers in a group shoot together. All archers in the competition must be assigned to a group. <b>Only archers who are in a group can be scored and will be part of the result.</b>
 
-Each group has a number, i.e. the groups are named 'Group 1', Group 2, etc.
+Each group has a number, i.e. the groups are named 'Group 1', 'Group 2', etc.
 
 The grouping can be done manually or you can do an automatic,  <a href="#grouping_rules">rule-based grouping</a>. You can also use a combination of both methods. Please note that you must perform the automatic group assignment before you create groups manually. The automatic group assignment is only available as long as no groups exist.
 
@@ -430,7 +430,7 @@ You decided you don't want groups to start the round at stations 13, 14 and 15.
 
 You can move groups and the archers in them from one competition to another if required.
 
-Moving groups does reset the scores of the archers in the groups being moved.
+<b>Important, moving groups does reset the scores of the archers in the groups being moved.</b>
 
 Moved groups are always placed after existing groups in the target competition. The new group numbers in the target competition depend on the circumstances, but are usually not the original group numbers.
 
