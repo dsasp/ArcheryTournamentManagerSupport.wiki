@@ -763,7 +763,7 @@ Die App vergleicht zunächst die Gesamtpunktzahl um das Ergebnis eines Wettkampf
 
 Die Werte für die Kriterien werden auf dem Wertungsbildschirm zusammen mit den erzielten Punkte eingegeben.
 
-Du kannst für jedes Tie-Break Kriterium einen Namen festlegen. Die Länge des Namens ist auf 6 Zeichen begrenzt. Der Name wird auf dem Wertungsbildschirm und in den Ergebnissen angezeigt.
+Du kannst für jedes Tie-Break Kriterium einen Namen festlegen. Die Länge des Namens ist auf 6 Zeichen begrenzt. Der Name wird auf dem Wertungsbildschirm und in den Ergebnissen angezeigt. Die Namen der beiden Kriterien sind auf 'TB1' und 'TB2' voreingestellt. Du kannst die Namen ändern.
 
 Optionen:
 <ul>
