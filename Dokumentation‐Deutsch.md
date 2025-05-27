@@ -16,8 +16,8 @@ Eine Anwendung zur Verwaltung von Bogensport Turnieren
 <li><a href="#result">Ergebnisse</a> sind für jeden Wettbewerb und als Gesamtergebnis des Turniers verfügbar.</li>
 <li>Drucken und PDF-Export von Anmeldungen, Bogenschützengruppen und Ergebnissen.</li>
 <li><a href="#archiv">Archiviere Turniere</a> mit den zugehörigen Einstellungen und stelle diese bei Bedarf aus dem Archiv wieder her. Das Archiv kann als Datei exportiert werden und Du kannst ein Archiv aus einer Datei importieren.</li>
-<li>Die App läuft auf MacOS-Geräten ab MacOS 13.5.</li>
-<li>Für die Ausführung der App ist keine Internetverbindung erforderlich. Für den Zugriff auf die Online-Dokumentation und den In-App-Kauf muss das Gerät jedoch mit dem Internet verbunden sein.</li>
+<li>Die App läuft auf MacOS-Geräten ab MacOS 13.5.
+Für die Ausführung der App ist keine Internetverbindung erforderlich. Für den Zugriff auf die Online-Dokumentation und den In-App-Kauf muss das Gerät jedoch mit dem Internet verbunden sein.</li>
 </ul>
 
 ## App Versionen
