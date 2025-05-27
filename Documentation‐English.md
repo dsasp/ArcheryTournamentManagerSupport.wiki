@@ -800,14 +800,14 @@ A tie-breaker is a positive number.
 You can use the number of misses, the number of shots w/ highest possible score, or something else. 
 
 The app first compares the total number of points to obtain the result of a competition. 
-If two or more archers have the same number of points, 'Tie-breaker 1' is scored. 
+If two or more archers have the same number of points, 'Tie-breaker 1' is evaluated. 
 If there is still no clear result, 'Tie-breaker 2' is also evaluated. 
 
 Tie-breaker values are entered on the scoring screen, i.e. you enter them when entering points scored.
 There are two columns for tie-break values on the scoring screen and in each result screen. 
 The default column header is 'TB1' and 'TB2'. You can customize the headings (see below). 
 
-You can set a name for each tie-breaker. Name length is limited to 6 character. 
+You can set a name for each tie-breaker. The default names are 'TB1' and 'TB2'. You can change the names. Name length is limited to 6 character. 
 
 The name is displayed on the scoring screen and in results.
 
