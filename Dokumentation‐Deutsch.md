@@ -90,7 +90,7 @@ Es gibt in der App immer genau ein „aktives Turnier“. Das aktive Turnier ist
 
 <b>Das aktive Turnier wird automatisch gesichert wenn Du die App schließt.</b> Wenn die App wieder geöffnet wird, wird der Zustand des aktiven Turniers zum Zeitpunkt des Schließens wiederhergestellt.
 
-Das aktive Turnier kann archiviert werden, und Du kannst das aktive Turnier aus dem Archiv wiederherstellen. Archiveinträge enthalten die Turnierdaten und die zum Zeitpunkt der Archivierung gültigen Einstellungen.
+Das aktive Turnier kann archiviert werden, und Du kannst das aktive Turnier aus dem Archiv wiederherstellen. Archiveinträge enthalten die vollständigen Turnierdaten und die zum Zeitpunkt der Archivierung gültigen Einstellungen.
 
 Verwaltet wird das aktive Turnier vom Startbildschirm aus.
 Auf der rechten Seite des Startbildschirms werden wichtige Informationen des gerade aktiven Turniers angezeigt. Der Bereich auf der linken Seite des Startbildschirms bietet direkten Zugriff auf Elemente des aktiven Turniers und andere wichtige Funktionen.
