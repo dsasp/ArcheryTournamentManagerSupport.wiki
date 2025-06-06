@@ -18,7 +18,7 @@ Diese Dokumentation beschreibt <b>Bogensport Turnier Manager Version 1.1.0</b>.
 <li><a href="#result">Ergebnisse</a> sind für jeden Wettbewerb und als Gesamtergebnis des Turniers verfügbar.</li>
 <li>Drucken von Anmeldungen, Bogenschützengruppen und Ergebnissen.</li>
 <li>Export von Anmeldungen, Bogenschützengruppen und Ergebnissen als PDF Datei.</li>
-<li>Export von Ergebnissen als CSV Datei.</li>
+<li>Export von Ergebnissen als CSV-Datei.</li>
 <li><a href="#archiv">Archiviere Turniere</a> mit den zugehörigen Einstellungen und stelle diese bei Bedarf aus dem Archiv wieder her. Das Archiv kann als Datei exportiert werden und Du kannst ein Archiv aus einer Datei importieren.</li>
 <li>Die App läuft auf Geräten mit MacOS Betriebssystem ab MacOS 13.5.
 Für die Ausführung der App ist keine Internetverbindung erforderlich. Für den Zugriff auf die Online-Dokumentation und den In-App-Kauf muss das Gerät jedoch mit dem Internet verbunden sein.</li>
