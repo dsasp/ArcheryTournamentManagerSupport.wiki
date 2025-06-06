@@ -2,6 +2,8 @@
 
 An application to manage archery tournaments.
 
+This documentation describes <b>Archery Tournament Manager Version 1.1.0</b>.
+
 ## Features
 
 <ul>
@@ -15,7 +17,9 @@ or manage a multi-day tournament with multiple competitions on each day.</li>
 <li><a href="#teams">Team support</a>. Define teams and display the team results.</li>
 <li><a href="#tiebreak">Tie-break support</a>. Configure rules to apply when archers have the same number of points scored.</li>
 <li><a href="#result">Results</a> are available for each competition and as an overall result of the tournament.</li>
-<li>Print and PDF export of registrations, archer groups and results.</li>
+<li>Print registrations, archer groups and results.</li>
+<li>Export registrations, archer groups and results as PDF file.</li>
+<li>Export results as CSV (comma-separated-values) file. CSV file can be imported into a spreadsheet app.</li>
 <li>Archive tournaments and their settings and restore them from the archive. You can export the archive to a file, and
 import the archive from a file.</li>
 <li>The app runs on MacOS devices and requires no internet connection to run. However, access to online documentation and in-app-purchase require your device is connected to the internet.</li>
