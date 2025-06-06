@@ -546,7 +546,8 @@ check the categories you want to include.</li>
 <li>Print the result. Click on the printer icon.</li>
 <li>Export the result as PDF file. Click on the printer icon, in the print dialog select save as PDF.</li>
 <li>Find archers in the result. Enter a search term in the search text field on the top right.</li>
-<li>Share the result</li>
+<li>Share the result.</li>
+<li>Export the result as csv file.</li>
 <li>Open the settings screen by clicking on the gearwheel icon. This is useful 
 in case you want to check or update result categories.</li>
 </ul>
