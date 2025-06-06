@@ -1,4 +1,3 @@
-# Archery Tournament Manager - Change history
 
 ## V1.0.0
 
