@@ -2,7 +2,7 @@
 
 An application to manage archery tournaments.
 
-This documentation describes <b>Archery Tournament Manager Version 1.1.0</b>.
+This documentation describes <b>Archery Tournament Manager Version 1.1.1</b>.
 
 ## Features
 
@@ -256,6 +256,10 @@ You can create teams and add archers to these teams. Competition results will in
 The team score is the sum of the team member scores.
 An archer can only be in one team at a time.
 Team members can be of any age or gender, and can use any bow type. 
+
+Use the search function to search for teams and team members. Enter the search term in the search field at the top right. Click on the ‘X’ to delete the search term.
+
+You can use the sort function (icon with the double up/down arrow) to display the teams in alphabetical order.
 
 Manage teams from the start screen. Click on 'Teams' on the left.
 
