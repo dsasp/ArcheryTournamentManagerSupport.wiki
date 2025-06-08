@@ -252,7 +252,7 @@ A red X for “Age group” and “Bow” means that the value in the file has n
 
 <h3 id="teams">Teams</h3>
 
-You can create teams and add archers to these teams. Competition results will include the team results. 
+You can create teams and add archers to these teams. Competition results will include the team results ( see 1) ). 
 The team score is the sum of the team member scores.
 An archer can only be in one team at a time.
 Team members can be of any age or gender, and can use any bow type. 
@@ -262,6 +262,9 @@ Use the search function to search for teams and team members. Enter the search t
 You can use the sort function (icon with the double up/down arrow) to display the teams in alphabetical order.
 
 Manage teams from the start screen. Click on 'Teams' on the left.
+
+Note 1): To include team results in the result you have to checkmark result category 'Teams'. 
+You do not have to create this special result category, it is automatically available as soon as teams are available.
 
 <h3 id="tournament_day">Tournament day</h3>
 
