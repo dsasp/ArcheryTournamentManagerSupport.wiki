@@ -5,7 +5,7 @@ Initial release
 
 ## V1.1.0
 
-### Features
+### New features
 - Support export of results (tournament and competitions) as csv file
 - Improve printing of team results. Team members now showing in result printout/pdf file
 
@@ -14,8 +14,5 @@ Initial release
 
 ## V1.1.1
 
-### Features
+### New features
 - Improved team support. Teams can now be searched and sorted. 
-
-### Bug fixes
-- none
