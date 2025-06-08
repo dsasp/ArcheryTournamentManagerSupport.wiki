@@ -11,3 +11,11 @@ Initial release
 
 ### Bug fixes
 - Issue with printing / PDF export of results for teams only fixed
+
+## V1.1.1
+
+### Features
+- Improved team support. Teams can now be searched and sorted. 
+
+### Bug fixes
+- none
