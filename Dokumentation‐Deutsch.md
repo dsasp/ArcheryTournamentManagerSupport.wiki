@@ -2,7 +2,7 @@
 
 Eine Anwendung zur Verwaltung von Bogensport Turnieren
 
-Diese Dokumentation beschreibt <b>Bogensport Turnier Manager Version 1.1.0</b>.
+Diese Dokumentation beschreibt <b>Bogensport Turnier Manager Version 1.1.1</b>.
 
 ## Merkmale
 <ul>
@@ -250,6 +250,10 @@ Ein rotes X bei Geschlecht bedeutet, dass der Wert in der Datei keiner der oben 
 ### Mannschaften
 
 Du kannst Mannschaften erstellen und Bogenschützen zu diesen Mannschaften hinzufügen. Die Wettkampfergebnisse enthalten dann auch die Mannschaftsergebnisse ( siehe auch Anmerkung 1 ). Das Mannschaftsergebnis ist die Summe der Ergebnisse der Teammitglieder. Ein Bogenschütze kann immer nur in einer Mannschaft sein. Die Teammitglieder können jedes Alter oder Geschlecht haben und jeden Bogentyp verwenden.
+
+Verwende die Suchfunktion um nach Mannschaften und Mannschaftsmitgliedern zu suchen. Gib den Suchbegriff in das Suchfeld oben rechts ein. Klicke auf das 'X' um den Suchbegriff zu löschen.
+
+Mit der Sortierfunktion (Symbol mit dem Doppel-Pfeil nach oben/nach unten) kannst Du die Mannschaften alphabetisch sortiert anzeigen lassen.
 
 Gehe zum Startbildschirm und klicke auf der linken Seite auf „Mannschaften“ um Mannschaften zu verwalten.
 
