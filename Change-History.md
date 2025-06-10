@@ -16,3 +16,8 @@ Initial release
 
 ### New features
 - Improved team support. Teams can now be searched and sorted. 
+
+## V1.1.2
+
+### New features
+- Search function in result refatored/improved. 
