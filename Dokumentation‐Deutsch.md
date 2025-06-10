@@ -2,7 +2,7 @@
 
 Eine Anwendung zur Verwaltung von Bogensport Turnieren
 
-Diese Dokumentation beschreibt <b>Bogensport Turnier Manager Version 1.1.1</b>.
+Diese Dokumentation beschreibt <b>Bogensport Turnier Manager Version 1.1.2</b>.
 
 ## Merkmale
 <ul>
@@ -562,7 +562,8 @@ Auf dem Ergebnisbildschirm kannst Du
 <li>Das Ergebnis als PDF-Datei exportieren. Klicke auf das Druckersymbol und wähle im Druckdialog „PDF - Als PDF speichern“. Dort kannst Du bei Bedarf auch den Namen der PDF Datei anpassen.</li>
 <li>Das Ergebnis teilen. Klicke auf das Teilen Symbol.</li>
 <li>Das Ergebnis als CSV Datei exportieren. Klicke auf das mit 'csv' markierte Teilen Symbol.</li>
-<li>Bogenschützen im Ergebnis suchen. Gib einen Suchbegriff in das Suchtextfeld oben rechts ein.</li>
+<li>Bogenschützen und Mannschaften im Ergebnis suchen. Gib einen Suchbegriff in das Suchtextfeld oben rechts ein. Klicke auf das X 
+um den Suchbegriff zu löschen.</li>
 </ul>
 
 Das Gesamtergebnis des Turnier kannst Du vom Startbildschirm anzeigen lassen. Klicke dort auf 'Gesamtergebnis'.
