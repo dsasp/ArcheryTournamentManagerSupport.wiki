@@ -549,7 +549,7 @@ The result screen displays the selected result categories.
 
 The icons on the title bar of the screen allow to:
 <ul>
-<li>Navigate to the start screen by clicking on the house symbol</li>
+<li>Navigate to the start screen by clicking on the house symbol.</li>
 <li>Select result categories to be included in result. Click on 'Result Categories' at the top and
 check the categories you want to include.</li>
 <li>Open the settings screen by clicking on the gearwheel icon. This is useful 
@@ -558,7 +558,8 @@ in case you want to check or update result categories.</li>
 <li>Export the result as PDF file. Click on the printer icon, in the print dialog select PDF - save as PDF.</li>
 <li>Share the result.</li>
 <li>Export the result as csv file.</li>
-<li>Find archers and teams in the result. Enter a search term in the search text field on the top right.</li>
+<li>Find archers and teams in the result. Enter a search term into the search text field on the top right. Click on X
+to clear the search.</li>
 </ul>
 
 The overall result is available from the start screen.
