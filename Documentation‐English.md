@@ -545,18 +545,20 @@ a category will not show in the result.
 You can view the competition result from the competition result screen. 
 Go to the start screen and click on the competition name on the left. Then click Result 'Show'.
 
-On the result screen you can
+The result screen displays the selected result categories.
+
+The icons on the title bar of the screen allow to:
 <ul>
-<li>Select categories to be included in result. Click on 'Result Categories' at the top and
+<li>Navigate to the start screen by clicking on the house symbol</li>
+<li>Select result categories to be included in result. Click on 'Result Categories' at the top and
 check the categories you want to include.</li>
-<li>Display the result.</li>
-<li>Print the result. Click on the printer icon.</li>
-<li>Export the result as PDF file. Click on the printer icon, in the print dialog select save as PDF.</li>
-<li>Find archers in the result. Enter a search term in the search text field on the top right.</li>
-<li>Share the result.</li>
-<li>Export the result as csv file.</li>
 <li>Open the settings screen by clicking on the gearwheel icon. This is useful 
 in case you want to check or update result categories.</li>
+<li>Print the result. Click on the printer icon.</li>
+<li>Export the result as PDF file. Click on the printer icon, in the print dialog select PDF - save as PDF.</li>
+<li>Share the result.</li>
+<li>Export the result as csv file.</li>
+<li>Find archers and teams in the result. Enter a search term in the search text field on the top right.</li>
 </ul>
 
 The overall result is available from the start screen.
