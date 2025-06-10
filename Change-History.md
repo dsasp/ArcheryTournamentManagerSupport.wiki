@@ -20,4 +20,4 @@ Initial release
 ## V1.1.2
 
 ### New features
-- Search function in result refatored/improved. 
+- Seaching results has been refactored/improved. 
