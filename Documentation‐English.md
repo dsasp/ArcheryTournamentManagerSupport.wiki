@@ -2,7 +2,7 @@
 
 An application to manage archery tournaments.
 
-This documentation describes <b>Archery Tournament Manager Version 1.1.1</b>.
+This documentation describes <b>Archery Tournament Manager Version 1.1.2</b>.
 
 ## Features
 
