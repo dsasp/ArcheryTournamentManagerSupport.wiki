@@ -1,4 +1,4 @@
-# Bogensport Turnier Manager
+# Bogensport Turnier Manager (nicht mehr verfügbar)
 
 Eine Anwendung zur Verwaltung von Bogensport Turnieren
 
