@@ -1,4 +1,4 @@
-# Archery Tournament Manager
+# Archery Tournament Manager (no longer available)
 
 An application to manage archery tournaments.
 
